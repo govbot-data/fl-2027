@@ -1,0 +1,238 @@
+Title: 
+Official Title: 
+Source: versions - H 41 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+1 A bill to be entitled
+2 An act relating to public waters; amending s. 373.118,
+3 F.S.; prohibiting local governments and special
+4 districts from applying for a permit to establish or
+5 maintain a public mooring field under certain
+6 circumstances; providing applicability; amending s.
+7 514.023, F.S.; requiring, rather than authorizing, the
+8 Department of Health to adopt and enforce certain
+9 rules; providing minimum requirements for such rules;
+10 requiring counties, municipalities, special districts,
+11 and, under certain circumstances, the state to issue
+12 within a specified timeframe health advisories under
+13 certain circumstances; removing the preemption to the
+14 state of certain health advisories; requiring
+15 counties, municipalities, special districts, and,
+16 under certain circumstances, the state to provide the
+17 Department of Environmental Protection and local
+18 affiliates of national television networks certain
+19 notification within a specified timeframe; requiring
+20 counties, municipalities, special districts, and,
+21 under certain circumstances, the state to close
+22 certain beach waters and public bathing places;
+23 requiring a closure to remain in effect for a
+24 specified amount of time; requiring counties,
+25 municipalities, special districts, and certain owners
+Page 1 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+26 to provide specified entities certain notification
+27 under certain circumstances; requiring the department,
+28 in coordination with the Department of Environmental
+29 Protection and the Fish and Wildlife Conservation
+30 Commission, to adopt by rule a health advisory sign
+31 for a specified purpose; providing requirements for
+32 such sign; requiring counties, municipalities, special
+33 districts, and the Department of Environmental
+34 Protection to post and maintain health advisory signs;
+35 requiring health advisory signs to be posted at
+36 certain locations for a specified period; providing an
+37 effective date.
+38
+39 Be It Enacted by the Legislature of the State of Florida:
+40
+41 Section 1. Subsection (4) of section 373.118, Florida
+42 Statutes, is amended to read:
+43 373.118 General permits; delegation.—
+44 (4)(a) The department shall adopt by rule one or more
+45 general permits for local governments to construct, operate, and
+46 maintain public mooring fields, public boat ramps, including
+47 associated courtesy docks, and associated parking facilities
+48 located in uplands. Such general permits adopted by rule shall
+49 include provisions to ensure compliance with part IV of this
+50 chapter, subsection (1), and the criteria necessary to include
+Page 2 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+51 the general permits in a state programmatic general permit
+52 issued by the United States Army Corps of Engineers under s. 404
+53 of the Clean Water Act, Pub. L. No. 92-500, as amended, 33
+54 U.S.C. ss. 1251 et seq. A facility authorized under such general
+55 permits is exempt from review as a development of regional
+56 impact if the facility complies with the comprehensive plan of
+57 the applicable local government. Such facilities shall be
+58 consistent with the local government manatee protection plan
+59 required pursuant to chapter 379. Mooring fields authorized
+60 under such general permits may not exceed 100 vessels. All
+61 facilities permitted under this section shall be constructed,
+62 maintained, and operated in perpetuity for the exclusive use of
+63 the general public. The department is authorized to have
+64 delegation of authority from the Board of Trustees of the
+65 Internal Improvement Trust Fund to issue leases for mooring
+66 fields that meet the requirements of such general permits. The
+67 department shall initiate the rulemaking process within 60 days
+68 after the effective date of this act.
+69 (b) Notwithstanding any provision of law to the contrary,
+70 a county, municipality, or special district may not apply for a
+71 permit to establish or maintain a mooring field outside of its
+72 territorial boundaries. Notwithstanding any provision of law to
+73 the contrary, a county may not apply for a permit to establish
+74 or maintain a mooring field within an incorporated area. This
+75 paragraph does not apply to a mooring field that has been
+Page 3 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+76 approved by all jurisdictional local governments or that has
+77 been issued a final, nonappealable permit by the department
+78 before December 31, 2026.
+79 Section 2. Section 514.023, Florida Statutes, is amended
+80 to read:
+81 514.023 Sampling of beach waters; and public bathing
+82 places; health advisories and signage.—
+83 (1) As used in this section, the term "beach waters" means
+84 the waters along the coastal and intracoastal beaches and shores
+85 of this the state, and includes salt water and brackish water.
+86 (2) The department shall may adopt and enforce rules to
+87 protect the health, safety, and welfare of persons using the
+88 beach waters and public bathing places of this the state. The
+89 rules must:
+90 (a) Establish health standards and prescribe procedures
+91 and timeframes for bacteriological sampling of beach waters and
+92 public bathing places.
+93 (b) Require owners of beach waters and public bathing
+94 places to notify the department within 24 hours after a test
+95 result indicates that a sample of the beach waters or water in a
+96 public bathing place fails to meet standards established by the
+97 department.
+98 (c) Prescribe minimum sanitation standards relating to
+99 discharge that is disposed of in beach waters or the water at a
+100 public bathing place.
+Page 4 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+101 (3) A county, municipality, or special district, or the
+102 state if the affected beach waters and public bathing places are
+103 owned by this state, must The department may issue, within 24
+104 hours after a sampling or the next business day, whichever
+105 occurs first, health advisories if the quality of beach waters
+106 or a public bathing place fails to meet standards established by
+107 the department. The issuance of health advisories related to the
+108 results of bacteriological sampling of beach waters is preempted
+109 to the state.
+110 (4)(a) When a county, municipality, or special district,
+111 or the state if the affected beach waters and public bathing
+112 places are owned by this state, the department issues a health
+113 advisory against swimming in beach waters or a public bathing
+114 place on the basis of finding elevated levels of fecal coliform,
+115 Escherichia coli, or enterococci bacteria in a water sample, the
+116 department shall concurrently notify the municipality or county,
+117 municipality, or special district in which the affected beach
+118 waters or public bathing places are located, or the state,
+119 whichever has jurisdiction, must notify, within 24 hours after a
+120 sampling or the next business day, whichever occurs first, and
+121 the local office of the Department of Environmental Protection
+122 and the local affiliates of national television networks in the
+123 affected area, of the advisory.
+124 (b) The county, municipality, or special district, or the
+125 state if the affected beach waters and public bathing places are
+Page 5 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+126 owned by this state, in which the affected beach waters or
+127 public bathing place is located must close the beach waters or
+128 public bathing places that fail to meet the department's
+129 standards if a closure is deemed necessary to protect the
+130 health, safety, and welfare of the public. A closure remains in
+131 effect until the quality of the beach waters or public bathing
+132 place is restored and complies with the department's standards
+133 and the county, municipality, special district, or state, as
+134 applicable, has removed any related health advisories that it
+135 issued.
+136 (5) Within 24 hours after the incident or the next
+137 business day, whichever occurs first:
+138 (a) A county, municipality, or special district must
+139 notify the department of any incident that makes the water
+140 quality of beach waters or public bathing places within its
+141 jurisdiction unsafe.
+142 (b) An owner of a public boat dock, marina, or pier must
+143 notify the appropriate county, municipality, or special district
+144 of any incident that makes the water quality of the beach waters
+145 in which the public dock, marina, or pier is located unsafe.
+146 (6) The local office of the Department of Environmental
+147 Protection shall promptly investigate wastewater treatment
+148 facilities located within 1 mile of the affected beach waters or
+149 public bathing place to determine if a facility experienced an
+150 incident that may have contributed to the contamination and
+Page 6 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+151 provide the results of the investigation in writing or by
+152 electronic means to the municipality or county, municipality, or
+153 special district, as applicable.
+154 (7)(a) The department shall adopt by rule a health
+155 advisory sign that must be posted in certain locations when a
+156 county, municipality, special district, or the state issues a
+157 health advisory against swimming in affected beach waters or
+158 public bathing places due to elevated levels of fecal coliform,
+159 Escherichia coli, or enterococci bacteria in the water. The
+160 department shall coordinate with the Department of Environmental
+161 Protection and the Fish and Wildlife Conservation Commission as
+162 necessary to implement the signage requirements in this
+163 subsection.
+164 (b) The health advisory sign must be at least 16.5 inches
+165 by 30 inches in diameter.
+166 (c) The county, municipality, or special district in which
+167 the affected beach waters or public bathing place is located is
+168 responsible for posting and maintaining the health advisory
+169 signs around the affected beach waters and public bathing places
+170 owned by the county, municipality, or special district.
+171 (d) The Department of Environmental Protection is
+172 responsible for posting and maintaining the health advisory
+173 signs around the affected beach waters and public bathing places
+174 owned by this state.
+175 (e) A health advisory sign must be posted at each beach
+Page 7 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 41 2027
+176 access point and in conspicuous areas around the affected beach
+177 waters or public bathing place. A health advisory sign must
+178 remain posted until subsequent testing of the water demonstrates
+179 that the bacteria levels meet the standards established by the
+180 department and the health advisory is no longer in effect.
+181 Section 3. This act shall take effect upon becoming a law.
+Page 8 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb41-00

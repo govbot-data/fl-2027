@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - H 27 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 27 2027
+1 A bill to be entitled
+2 An act relating to persons designated as first
+3 responders; amending s. 112.1815, F.S.; revising the
+4 definition of the term "first responder" to include
+5 911 public safety telecommunicators; providing an
+6 effective date.
+7
+8 Be It Enacted by the Legislature of the State of Florida:
+9
+10 Section 1. Subsection (1) of section 112.1815, Florida
+11 Statutes, is amended to read:
+12 112.1815 First responders Firefighters, paramedics,
+13 emergency medical technicians, and law enforcement officers;
+14 special provisions for employment-related accidents and
+15 injuries.—
+16 (1) The term "first responder" as used in this section
+17 means:
+18 (a) A law enforcement officer as defined in s. 943.10(1);
+19 s. 943.10,
+20 (b) A firefighter as defined in s. 633.102(9); s. 633.102,
+21 or
+22 (c) An emergency medical technician or a paramedic as
+23 those terms are defined in s. 401.23; or
+24 (d) A 911 public safety telecommunicator as defined in s.
+25 401.465(1)
+Page 1 of 2
+CODING: Words stricken are deletions; words underlined are additions.
+hb27-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 27 2027
+26
+27 employed by state or local government as a full-time paid
+28 employee, a part-time paid employee, or an unpaid volunteer. A
+29 volunteer law enforcement officer, firefighter, or emergency
+30 medical technician or paramedic engaged by the state or a local
+31 government is also considered a first responder of the state or
+32 local government for purposes of this section.
+33 Section 2. This act shall take effect July 1, 2027.
+Page 2 of 2
+CODING: Words stricken are deletions; words underlined are additions.
+hb27-00

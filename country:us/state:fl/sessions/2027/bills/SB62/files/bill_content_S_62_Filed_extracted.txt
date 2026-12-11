@@ -1,0 +1,10 @@
+Title: Senate Bill 62 (2027) - The Florida Senate
+Official Title: 
+Source: versions - S 62 Filed
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Senate Bill 62 (2027) - The Florida Senate Florida Senate - 2027 SB 62 By Senator Sharief 35-00031-27 202762__ Page 1 of 1 CODING : Words stricken are deletions; words underlined are additions. 1 A bill to be entitled 2 An act relating to commercial motor vehicle lane 3 restrictions; amending s. 316.091, F.S.; prohibiting 4 certain commercial motor vehicles from operating on 5 certain lanes; providing an exception; providing an 6 effective date. 7 8 Be It Enacted by the Legislature of the State of Florida: 9 10 Section 1. Present subsection (7) of section 316.091, 11 Florida Statutes, is redesignated as subsection (8), and a new 12 subsection (7) is added to that section, to read: 13 316.091 Limited access facilities; interstate highways; use 14 restricted.— 15 (7) A commercial motor vehicle used to transport cargo may 16 not operate on the furthermost left-hand lane of a limited 17 access facility or interstate highway when traveling upon any 18 portion of the facility or highway which has three or more lanes 19 allowing movement in the same direction except when such vehicle 20 is preparing for an exit from the furthermost left-hand lane. 21 Section 2. This act shall take effect July 1, 2027.

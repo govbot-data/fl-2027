@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - H 49 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 49 2027
+1 A bill to be entitled
+2 An act relating to booking officer duties related to
+3 minor children of arrested persons; providing a short
+4 title; creating s. 901.45, F.S.; defining the terms
+5 "guardian" and "minor child"; requiring a booking
+6 officer to ask certain questions of arrested persons
+7 during the booking process and take certain actions
+8 relating to the arrested person's minor children;
+9 specifying that certain statements made by an arrested
+10 person may not be used as evidence in a trial;
+11 providing an exception; providing an effective date.
+12
+13 Be It Enacted by the Legislature of the State of Florida:
+14
+15 Section 1. This act may be cited as the "Child Protection
+16 at Time of Parental Arrest Act."
+17 Section 2. Section 901.45, Florida Statutes, is created to
+18 read:
+19 901.45 Booking officer duties relating to minor children
+20 of arrested persons.—
+21 (1) As used in this section, the term:
+22 (a) "Guardian" means a parent, relative, caregiver, or
+23 other person legally designated by a court to be responsible for
+24 the safety and welfare of a minor child.
+25 (b) "Minor child" means an unmarried person under the age
+Page 1 of 3
+CODING: Words stricken are deletions; words underlined are additions.
+hb49-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 49 2027
+26 of 18 years who has not been emancipated by order of the court
+27 and who is the legal or biological child of an arrested person.
+28 (2) In addition to any other duty, when a booking officer
+29 is committing an arrested person to custody, the booking officer
+30 must ask the arrested person if he or she is the guardian of a
+31 minor child.
+32 (3) If the arrested person states that he or she is the
+33 guardian of a minor child, the booking officer must ask the
+34 person, in the same or similar wording, the following questions
+35 and take the following actions:
+36 (a) Is the minor child safe with a responsible guardian?
+37 (b) Do I need to contact someone to confirm the care of
+38 the minor child?
+39 (c) Verify the minor child's safety and current placement
+40 or location.
+41 (d) Notify the central abuse hotline, if the booking
+42 officer knows or suspects that the minor child is in need of
+43 supervision and care and has no guardian or responsible adult
+44 who is immediately known and available to provide such
+45 supervision and care.
+46 (4) Any statement made by an arrested person to a booking
+47 officer for the purpose of answering any question required under
+48 this section may not be used as evidence in any civil or
+49 criminal trial. However, subject to the applicable rules of
+50 evidence, a law enforcement officer may testify as to any such
+Page 2 of 3
+CODING: Words stricken are deletions; words underlined are additions.
+hb49-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 49 2027
+51 statement if the arrested person's privilege against self-
+52 incrimination is not violated.
+53 Section 3. This act shall take effect July 1, 2027.
+Page 3 of 3
+CODING: Words stricken are deletions; words underlined are additions.
+hb49-00

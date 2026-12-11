@@ -1,0 +1,2688 @@
+Title: 
+Official Title: 
+Source: versions - H 33 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1 A bill to be entitled
+2 An act relating to suits against the government;
+3 amending s. 768.28, F.S.; increasing the statutory
+4 limits on liability for tort claims against the state
+5 and its agencies and subdivisions; authorizing a
+6 subdivision of the state to settle a claim in excess
+7 of the statutory limit without further action by the
+8 Legislature regardless of insurance coverage limits;
+9 prohibiting an insurance policy from conditioning
+10 payment of benefits on the enactment of a claim bill;
+11 specifying that the limitations in effect on the date
+12 the claim accrues apply to that claim; revising the
+13 period within which certain claims must be presented
+14 to certain entities; revising exceptions relating to
+15 instituting actions on tort claims against the state
+16 or one of its agencies or subdivisions; revising the
+17 period after which the failure of certain entities to
+18 make final disposition of a claim shall be deemed a
+19 final denial of the claim for certain purposes;
+20 revising the statute of limitations for tort claims
+21 against the state or one of its agencies or
+22 subdivisions and exceptions thereto; providing
+23 applicability; amending s. 944.713, F.S., conforming
+24 provisions to changes made by the act; providing
+25 applicability; reenacting ss. 45.061(5), 95.11(6)(f),
+Page 1 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+26 110.504(4), 111.071(1)(a), 125.01015(2)(b),
+27 163.01(3)(h) and (15)(k), 190.043, 213.015(13),
+28 252.51, 252.89, 252.944, 260.0125(2), 284.31, 284.38,
+29 322.13(1)(b), 337.19(1), 341.302(17), 343.811(3),
+30 351.03(4)(c), 373.1395(6), 375.251(3)(a), 381.0056(9),
+31 393.075(3), 394.9085(7), 395.1055(11)(g),
+32 403.706(17)(c), 409.175(15)(b), 409.993(1), (2)(a),
+33 and (3)(a), 420.504(8), 455.221(3), 455.32(5),
+34 456.009(3), 456.076(15)(a), 471.038(3),
+35 472.006(11)(b), 497.167(7), 513.118(2), 548.046(1),
+36 556.106(8), 589.19(4)(e), 627.7491(3) and (4),
+37 723.0611(2)(c), 760.11(5), 766.1115(4), 766.112(2),
+38 768.1355(3), 768.1382(7), 768.295(4), 946.5026,
+39 946.514(3), 961.06 (8), 984.09(3), 1002.33(12)(h),
+40 1002.333(6)(b), 1002.34(17), 1002.37(2),
+41 1002.55(3)(l), 1002.83(10), 1002.88(1)(p), 1006.24(1),
+42 and 1006.261(2)(b), F.S., relating to offers of
+43 settlement, limitations other than for the recovery of
+44 real property, volunteer benefits, payment of
+45 judgments or settlements against certain public
+46 officers or employees, office of the sheriff, the
+47 Florida Interlocal Cooperation Act of 1969, suits
+48 against community development districts, taxpayer
+49 rights, liability, tort liability relating to the
+50 Florida Emergency Planning and Community Right-to-Know
+Page 2 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+51 Act, tort liability relating to the Florida Accidental
+52 Release Prevention and Risk Management Planning Act,
+53 limitation on liability of private landowners whose
+54 property is designated as part of the statewide system
+55 of greenways and trails, scope and types of coverages,
+56 effect of waiver of sovereign immunity, driver license
+57 examiners, suits by and against the Department of
+58 Transportation, rail program, power to assume
+59 indemnification and insurance obligations, railroad-
+60 highway grade-crossing warning signs and signals,
+61 limitation on liability of water management district
+62 with respect to areas made available to the public for
+63 recreational purposes without charge, limitation on
+64 liability of persons making available to public
+65 certain areas for recreational purposes without
+66 charge, school health services program, general
+67 liability coverage, behavioral provider liability,
+68 rules and enforcement, local government solid waste
+69 responsibilities, licensure of family foster homes,
+70 residential child-caring agencies, and child-placing
+71 agencies, lead agencies and subcontractor liability,
+72 the Florida Housing Finance Corporation, legal and
+73 investigative services, the Management Privatization
+74 Act, legal and investigative services, impaired
+75 practitioner programs, the Florida Engineers
+Page 3 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+76 Management Corporation, the Department of Agriculture
+77 and Consumer Services, administrative matters, conduct
+78 on premises, refusal of service, physician's
+79 attendance at match, liability of the member operator,
+80 excavator, and system, creation of certain state
+81 forests, naming of certain state forests, Operation
+82 Outdoor Freedom Program, official law enforcement
+83 vehicles, motor vehicle insurance requirements, the
+84 Florida Mobile Home Relocation Corporation,
+85 administrative and civil remedies, construction,
+86 health care providers, creation of agency relationship
+87 with governmental contractors, comparative fault, the
+88 Florida Volunteer Protection Act, streetlights,
+89 security lights, and other similar illumination,
+90 limitation on liability, Strategic Lawsuits Against
+91 Public Participation (SLAPP) prohibited, sovereign
+92 immunity in tort actions, liability of corporation for
+93 inmate injuries, compensation for wrongful
+94 incarceration, punishment for contempt of court,
+95 alternative sanctions, charter schools, persistently
+96 low-performing schools, charter technical career
+97 centers, the Florida Virtual School, school-year
+98 prekindergarten program delivered by private
+99 prekindergarten providers, early learning coalitions,
+100 school readiness program provider standards,
+Page 4 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+101 eligibility to deliver the school readiness program,
+102 tort liability, liability insurance, and use of school
+103 buses for public purposes, respectively, to
+104 incorporate changes made by the act; providing an
+105 effective date.
+106
+107 Be It Enacted by the Legislature of the State of Florida:
+108
+109 Section 1. Subsection (5), paragraphs (a) and (d) of
+110 subsection (6), and subsection (14) of section 768.28, Florida
+111 Statutes, are amended to read:
+112 768.28 Waiver of sovereign immunity in tort actions;
+113 recovery limits; civil liability for damages caused during a
+114 riot; limitation on attorney fees; statute of limitations;
+115 exclusions; indemnification; risk management programs.—
+116 (5)(a) The state and its agencies and subdivisions shall
+117 be liable for tort claims in the same manner and to the same
+118 extent as a private individual under like circumstances, but
+119 liability shall not include punitive damages or interest for the
+120 period before judgment. Neither the state nor its agencies or
+121 subdivisions shall be liable to pay a claim or a judgment that
+122 by any one person which exceeds the limits in paragraph (b).
+123 (b)1. If the cause of action accrued before October 1,
+124 2027, the limitations are as follows:
+125 a. For a claim or judgment by any one person, $200,000.
+Page 5 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+126 b. For multiple claims or judgments, or portions thereof,
+127 which arise out of the same incident or occurrence, a total of
+128 $300,000.
+129 2. If the cause of action accrued on or after October 1,
+130 2027, but before October 1, 2032, the limitations are as
+131 follows:
+132 a. For a claim or judgment by any one person, $500,000.
+133 b. For multiple claims or judgments, or portions thereof,
+134 which arise out of the same incident or occurrence, a total of
+135 $1 million.
+136 3. If the cause of action accrued on or after October 1,
+137 2032, the limitations are as follows:
+138 a. For a claim or judgment by any one person, $600,000.
+139 b. For multiple claims or judgments, or portions thereof,
+140 which arise out of the same incident or occurrence, a total of
+141 $1.2 million sum of $200,000 or any claim or judgment, or
+142 portions thereof, which, when totaled with all other claims or
+143 judgments paid by the state or its agencies or subdivisions
+144 arising out of the same incident or occurrence, exceeds the sum
+145 of $300,000.
+146 (c) However, a judgment or judgments may be claimed and
+147 rendered in excess of these amounts and may be settled and paid
+148 pursuant to this act up to the limitations provided under
+149 paragraph (b) $200,000 or $300,000, as the case may be; and that
+150 portion of the judgment that exceeds these amounts may be
+Page 6 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+151 reported to the Legislature, and but may be paid in part or in
+152 whole only by further act of the Legislature.
+153 (d) Notwithstanding the limited waiver of sovereign
+154 immunity provided in paragraphs (a) and (b):
+155 1. herein, The state or an agency or subdivision thereof
+156 may agree, within the limits of insurance coverage provided, to
+157 settle a claim made or a judgment rendered against it in excess
+158 of the waiver provided in paragraph (b) without further action
+159 by the Legislature.
+160 2. A subdivision of the state may agree to settle a claim
+161 made or a judgment rendered against it in excess of the waiver
+162 provided in paragraph (b) without further action by the
+163 Legislature.
+164
+165 However, but the state or an agency or subdivision thereof shall
+166 not be deemed to have waived any defense of sovereign immunity
+167 or to have increased the limits of its liability as a result of
+168 its obtaining insurance coverage for tortious acts in excess of
+169 the $200,000 or $300,000 waiver provided in paragraph (b).
+170 Beginning October 1, 2027, an insurance policy may not be
+171 delivered or issued for delivery to the state or any agency or
+172 subdivision thereof with a provision that conditions liability
+173 coverage or the payment of insurance benefits, in whole or in
+174 part, on the enactment of a claim bill. Any such provision is
+175 null and void above.
+Page 7 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+176 (e) The limitations of liability set forth in this
+177 subsection shall apply to the state and its agencies and
+178 subdivisions whether or not the state or its agencies or
+179 subdivisions possessed sovereign immunity before July 1, 1974.
+180 (f)(b) A municipality has a duty to allow the municipal
+181 law enforcement agency to respond appropriately to protect
+182 persons and property during a riot or an unlawful assembly based
+183 on the availability of adequate equipment to its municipal law
+184 enforcement officers and relevant state and federal laws. If the
+185 governing body of a municipality or a person authorized by the
+186 governing body of the municipality breaches that duty, the
+187 municipality is civilly liable for any damages, including
+188 damages arising from personal injury, wrongful death, or
+189 property damages proximately caused by the municipality's breach
+190 of duty. The sovereign immunity recovery limits in paragraph (b)
+191 (a) do not apply to an action under this paragraph.
+192 (g) When determining liability limits for a claim, the
+193 limitations of liability in effect on the date the claim accrues
+194 shall apply to the claim.
+195 (6)(a) An action may not be instituted on a claim against
+196 the state or one of its agencies or subdivisions unless the
+197 claimant presents the claim in writing to the appropriate
+198 agency, and also, except as to any claim against a municipality,
+199 county, or the Florida Space Authority, presents such claim in
+200 writing to the Department of Financial Services, within 18
+Page 8 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+201 months 3 years after such claim accrues and the Department of
+202 Financial Services or the appropriate agency denies the claim in
+203 writing; except that, if:
+204 1. Such claim is for contribution pursuant to s. 768.31,
+205 it must be so presented within 6 months after the judgment
+206 against the tortfeasor seeking contribution has become final by
+207 lapse of time for appeal or after appellate review or, if there
+208 is no such judgment, within 6 months after the tortfeasor
+209 seeking contribution has either discharged the common liability
+210 by payment or agreed, while the action is pending against her or
+211 him, to discharge the common liability; or
+212 2. Such action arises from a violation of s. 794.011
+213 involving a victim who was under the age of 16 years at the time
+214 of the act, the claimant may present the claim in writing at any
+215 time. This subparagraph applies to any such action other than an
+216 action that would have been time barred on or before October 1,
+217 2027 is for wrongful death, the claimant must present the claim
+218 in writing to the Department of Financial Services within 2
+219 years after the claim accrues.
+220 (d) For purposes of this section, complete, accurate, and
+221 timely compliance with the requirements of paragraph (c) shall
+222 occur prior to settlement payment, close of discovery or
+223 commencement of trial, whichever is sooner; provided the ability
+224 to plead setoff is not precluded by the delay. This setoff shall
+225 apply only against that part of the settlement or judgment
+Page 9 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+226 payable to the claimant, minus claimant's reasonable attorney
+227 attorney's fees and costs. Incomplete or inaccurate disclosure
+228 of unpaid adjudicated claims due the state, its agency, officer,
+229 or subdivision, may be excused by the court upon a showing by
+230 the preponderance of the evidence of the claimant's lack of
+231 knowledge of an adjudicated claim and reasonable inquiry by, or
+232 on behalf of, the claimant to obtain the information from public
+233 records. Unless the appropriate agency had actual notice of the
+234 information required to be disclosed by paragraph (c) in time to
+235 assert a setoff, an unexcused failure to disclose shall, upon
+236 hearing and order of court, cause the claimant to be liable for
+237 double the original undisclosed judgment and, upon further
+238 motion, the court shall enter judgment for the agency in that
+239 amount. Except as provided otherwise in this subsection, the
+240 failure of the Department of Financial Services or the
+241 appropriate agency to make final disposition of a claim within 4
+242 6 months after it is filed shall be deemed a final denial of the
+243 claim for purposes of this section. For purposes of this
+244 subsection, in medical malpractice actions and in wrongful death
+245 actions, the failure of the Department of Financial Services or
+246 the appropriate agency to make final disposition of a claim
+247 within 90 days after it is filed shall be deemed a final denial
+248 of the claim. The statute of limitations for medical malpractice
+249 actions and wrongful death actions is tolled as to all
+250 prospective defendants for the period of time taken by the
+Page 10 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+251 Department of Financial Services or the appropriate agency to
+252 deny the claim. The provisions of this subsection do not apply
+253 to such claims as may be asserted by counterclaim pursuant to s.
+254 768.14.
+255 (14) Every claim against the state or one of its agencies
+256 or subdivisions for damages for a negligent or wrongful act or
+257 omission pursuant to this section shall be forever barred unless
+258 the civil action is commenced by filing a complaint in the court
+259 of appropriate jurisdiction:
+260 (a) Within 2 4 years for an action founded on negligence.
+261 (b) Within the limitations provided in s. 768.31(4) for an
+262 action for contribution.
+263 (c) Within the limitations provided in s. 95.11(5) for an
+264 action for damages arising from medical malpractice or wrongful
+265 death.
+266 (d) At any time for an action arising from an act
+267 constituting a violation of s. 794.011 involving a victim who
+268 was under the age of 16 years at the time of the act. This
+269 paragraph applies to any such action other than an action that
+270 would have been time barred on or before October 1, 2027.
+271 (e) Within 4 years for any other action not specified in
+272 this subsection after such claim accrues; except that an action
+273 for contribution must be commenced within the limitations
+274 provided in s. 768.31(4), and an action for damages arising from
+275 medical malpractice or wrongful death must be commenced within
+Page 11 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+276 the limitations for such actions in s. 95.11(5).
+277 Section 2. Subsection (2) of section 944.713, Florida
+278 Statutes, is amended to read:
+279 944.713 Insurance against liability.—
+280 (2) The contract shall provide for indemnification of the
+281 state by the private vendor for any liabilities incurred up to
+282 the limits provided under s. 768.28(5). The contract shall
+283 provide that the private vendor, or the insurer of the private
+284 vendor, is liable to pay any claim or judgment for any one
+285 person which does not exceed the applicable maximum amount
+286 provided in s. 768.28(5) the sum of $100,000 or any claim or
+287 judgment, or portions thereof, which, when totaled with all
+288 other claims or judgments arising out of the same incident or
+289 occurrence, does not exceed the sum of $200,000. In addition,
+290 the contractor must agree to defend, hold harmless, and
+291 indemnify the department against any and all actions, claims,
+292 damages and losses, including costs and attorney attorney's
+293 fees.
+294 Section 3. Except as otherwise expressly provided in this
+295 act, this act shall apply to causes of action accruing after the
+296 effective date of this act.
+297 Section 4. For the purpose of incorporating the amendment
+298 made by this act to section 768.28, Florida Statutes, in a
+299 reference thereto, subsection (5) of section 45.061, Florida
+300 Statutes, is reenacted to read:
+Page 12 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+301 45.061 Offers of settlement.—
+302 (5) Sanctions authorized under this section may be imposed
+303 notwithstanding any limitation on recovery of costs or expenses
+304 which may be provided by contract or in other provisions of
+305 Florida law. This section shall not be construed to waive the
+306 limits of sovereign immunity set forth in s. 768.28.
+307 Section 5. For the purpose of incorporating the amendment
+308 made by this act to section 768.28, Florida Statutes, in a
+309 reference thereto, paragraph (f) of subsection (6) of section
+310 95.11, Florida Statutes, is reenacted to read:
+311 95.11 Limitations other than for the recovery of real
+312 property.—Actions other than for recovery of real property shall
+313 be commenced as follows:
+314 (6) WITHIN ONE YEAR.—
+315 (f) Except for actions described in subsection (9), or a
+316 petition challenging a criminal conviction, all petitions;
+317 extraordinary writs; tort actions, including those under s.
+318 768.28(14); or other actions which concern any condition of
+319 confinement of a prisoner filed by or on behalf of a prisoner as
+320 defined in s. 57.085. Any petition, writ, or action brought
+321 under this paragraph must be commenced within 1 year after the
+322 time the incident, conduct, or conditions occurred or within 1
+323 year after the time the incident, conduct, or conditions were
+324 discovered, or should have been discovered.
+325 Section 6. For the purpose of incorporating the amendment
+Page 13 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+326 made by this act to section 768.28, Florida Statutes, in a
+327 reference thereto, subsection (4) of section 110.504, Florida
+328 Statutes, is reenacted to read:
+329 110.504 Volunteer benefits.—
+330 (4) Volunteers shall be covered by state liability
+331 protection in accordance with the definition of a volunteer and
+332 the provisions of s. 768.28.
+333 Section 7. For the purpose of incorporating the amendment
+334 made by this act to section 768.28, Florida Statutes, in a
+335 reference thereto, paragraph (a) of subsection (1) of section
+336 111.071, Florida Statutes, is reenacted to read:
+337 111.071 Payment of judgments or settlements against
+338 certain public officers or employees.—
+339 (1) Any county, municipality, political subdivision, or
+340 agency of the state which has been excluded from participation
+341 in the Insurance Risk Management Trust Fund is authorized to
+342 expend available funds to pay:
+343 (a) Any final judgment, including damages, costs, and
+344 attorney's fees, arising from a complaint for damages or injury
+345 suffered as a result of any act or omission of action of any
+346 officer, employee, or agent in a civil or civil rights lawsuit
+347 described in s. 111.07. If the civil action arises under s.
+348 768.28 as a tort claim, the limitations and provisions of s.
+349 768.28 governing payment shall apply. If the action is a civil
+350 rights action arising under 42 U.S.C. s. 1983, or similar
+Page 14 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+351 federal statutes, payments for the full amount of the judgment
+352 may be made unless the officer, employee, or agent has been
+353 determined in the final judgment to have caused the harm
+354 intentionally.
+355 Section 8. For the purpose of incorporating the amendment
+356 made by this act to section 768.28, Florida Statutes, in a
+357 reference thereto, paragraph (b) of subsection (2) of section
+358 125.01015, Florida Statutes, is reenacted to read:
+359 125.01015 Office of the sheriff.—
+360 (2) To ensure the successful transfer of the exclusive
+361 policing responsibility and authority to the sheriff in a
+362 county, as defined in s. 125.011(1), the board of county
+363 commissioners shall:
+364 (b) After the election of the sheriff is certified:
+365 1. Provide funding for all of the necessary staff and
+366 office space for the sheriff-elect to establish an independent
+367 office of the sheriff, so that the office may effectively
+368 operate and perform all of the functions required by general law
+369 when the sheriff-elect takes office.
+370 2. Provide funding for the sheriff-elect to select any
+371 necessary insurances not provided by the county through the
+372 interlocal agreement required under sub-subparagraph 6.d. to
+373 allow the sheriff to effectively operate and perform all of the
+374 functions required by general law when he or she takes office.
+375 3. Provide funding for the sheriff-elect to establish bank
+Page 15 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+376 and other accounts, as necessary, in his or her official
+377 capacity as sheriff, so that such accounts become operational
+378 when he or she takes office.
+379 4. Unless otherwise transferable based on existing surety
+380 bonds for the sheriff's deputies, provide funding for and
+381 facilitate procurement of the required surety bonds for deputy
+382 sheriffs pursuant to s. 30.09, so that such bonds are in place
+383 when the sheriff-elect takes office.
+384 5. Prepare and deliver to the office of the sheriff all
+385 documents, property, and other items listed in subsection (4).
+386 6. Notwithstanding any provision to the contrary, for a
+387 term commencing on January 7, 2025, and ending on or after
+388 September 30, 2028, provide the sheriff-elect taking office
+389 with, and require the sheriff-elect taking office to use, not
+390 less than the substantially and materially same support
+391 services, facilities, office space, and information technology
+392 infrastructure provided to county offices or departments
+393 performing the duties to be performed by the sheriff-elect upon
+394 taking office in the 1-year period before he or she takes
+395 office.
+396 a. As used in this subparagraph, the term "support
+397 services" includes:
+398 (I) Property and facilities, and the management and
+399 maintenance for such property and facilities.
+400 (II) Communications infrastructure, including telephone
+Page 16 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+401 and Internet connectivity.
+402 (III) Risk management, including processing, adjusting,
+403 and payment of all claims and demands, including those made
+404 under s. 768.28. The county shall provide the sheriff with all
+405 required general liability, property, and other insurance
+406 coverage through its self-insurance program, a self-insurance
+407 risk pool, or commercial insurance. If the county provides
+408 insurance through a self-insurance program, the county must also
+409 provide the sheriff with commercial stop-loss coverage in an
+410 amount and with a self-insured retention agreed upon by the
+411 sheriff and the county.
+412 (IV) Legal representation and advice through the office of
+413 the county attorney for all claims, demands, and causes of
+414 action brought against the sheriff, his or her deputies, or
+415 other personnel in their official and individual capacities,
+416 while acting in their official and individual capacities,
+417 including any required outside counsel due to conflicts of
+418 interest. This sub-sub-subparagraph does not prohibit the
+419 sheriff from employing or retaining his or her own legal
+420 representation as he or she deems necessary.
+421 (V) Purchasing and procurement services using procedures
+422 under the laws and ordinances applicable to the county for
+423 purchases requiring competitive procurement.
+424 (VI) Budget and fiscal software and budget development
+425 services.
+Page 17 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+426 (VII) Human resource services, including, but not limited
+427 to, facilitation of the hiring process, including employee
+428 applicant screening and employee applicant background checks,
+429 and employee benefit administration. The county may provide
+430 human resource services to the sheriff. However, the sheriff is
+431 the employer of his or her employees, and the sheriff retains
+432 full and complete control and authority over the hiring of his
+433 or her employees and the terms and conditions of employment,
+434 including employee discipline and termination of employment. The
+435 provision of human resource services by the county to the
+436 sheriff does not create a joint-employer relationship. The
+437 sheriff's employees shall remain members of the county's health
+438 insurance and workers' compensation plans for at least the term
+439 set forth in this subparagraph.
+440 (VIII) Fleet management, including procurement of all
+441 vehicles and other mobile assets such as boats and aircraft, and
+442 all vehicle repair and maintenance.
+443 b. As used in this subparagraph, the term "information
+444 technology infrastructure" includes:
+445 (I) All hardware, including computers.
+446 (II) Budget and fiscal software, including payroll and
+447 purchasing software.
+448 (III) Computer-aided dispatch.
+449 c. Under a cost allocation plan agreed to by the county
+450 and the sheriff, the sheriff shall pay the county for such
+Page 18 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+451 support services and information technology infrastructure from
+452 his or her general fund budget, except for any support services
+453 and information technology infrastructure costs that general law
+454 otherwise and expressly requires the county to fund outside the
+455 sheriff's budget.
+456 d. To satisfy compliance with this subsection and to
+457 establish the office of the sheriff in a manner that minimizes
+458 unnecessary financial expenditures, the county and the sheriff
+459 shall execute an interlocal agreement addressing the
+460 requirements of this subsection and other expenditures,
+461 including an appropriate phase-in period for identification of
+462 the sheriff's assets with the sheriff's markings to minimize the
+463 cost to taxpayers. The interlocal agreement shall have a term
+464 that ends no earlier than September 30, 2028, and may be
+465 amended, renewed, extended, or newly adopted at any time
+466 following the expiration or termination of the agreement. After
+467 the initial period ending no earlier than September 30, 2028, an
+468 interlocal agreement may be entered into between the county and
+469 the sheriff which provides for the same or different
+470 requirements as set forth in this subsection.
+471 Section 9. For the purpose of incorporating the amendment
+472 made by this act to section 768.28, Florida Statutes, in a
+473 reference thereto, paragraph (h) of subsection (3) and paragraph
+474 (k) of subsection (15) of section 163.01, Florida Statutes, are
+475 reenacted to read:
+Page 19 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+476 163.01 Florida Interlocal Cooperation Act of 1969.—
+477 (3) As used in this section:
+478 (h) "Local government liability pool" means a reciprocal
+479 insurer as defined in s. 629.011 or any self-insurance program
+480 created pursuant to s. 768.28(16), formed and controlled by
+481 counties or municipalities of this state to provide liability
+482 insurance coverage for counties, municipalities, or other public
+483 agencies of this state, which pool may contract with other
+484 parties for the purpose of providing claims administration,
+485 processing, accounting, and other administrative facilities.
+486 (15) Notwithstanding any other provision of this section
+487 or of any other law except s. 361.14, any public agency of this
+488 state which is an electric utility, or any separate legal entity
+489 created pursuant to the provisions of this section, the
+490 membership of which consists only of electric utilities, and
+491 which exercises or proposes to exercise the powers granted by
+492 part II of chapter 361, the Joint Power Act, may exercise any or
+493 all of the following powers:
+494 (k) The limitations on waiver in the provisions of s.
+495 768.28 or any other law to the contrary notwithstanding, the
+496 Legislature, in accordance with s. 13, Art. X of the State
+497 Constitution, hereby declares that any such legal entity or any
+498 public agency of this state that participates in any electric
+499 project waives its sovereign immunity to:
+500 1. All other persons participating therein; and
+Page 20 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+501 2. Any person in any manner contracting with a legal
+502 entity of which any such public agency is a member, with
+503 relation to:
+504 a. Ownership, operation, or any other activity set forth
+505 in sub-subparagraph (b)2.d. with relation to any electric
+506 project; or
+507 b. The supplying or purchasing of services, output,
+508 capacity, energy, or any combination thereof.
+509 Section 10. For the purpose of incorporating the amendment
+510 made by this act to section 768.28, Florida Statutes, in a
+511 reference thereto, section 190.043, Florida Statutes, is
+512 reenacted to read:
+513 190.043 Suits against the district.—Any suit or action
+514 brought or maintained against the district for damages arising
+515 out of tort, including, without limitation, any claim arising
+516 upon account of an act causing an injury or loss of property,
+517 personal injury, or death, shall be subject to the limitations
+518 provided in s. 768.28.
+519 Section 11. For the purpose of incorporating the amendment
+520 made by this act to section 768.28, Florida Statutes, in a
+521 reference thereto, subsection (13) of section 213.015, Florida
+522 Statutes, is reenacted to read:
+523 213.015 Taxpayer rights.—There is created a Florida
+524 Taxpayer's Bill of Rights to guarantee that the rights, privacy,
+525 and property of Florida taxpayers are adequately safeguarded and
+Page 21 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+526 protected during tax assessment, collection, and enforcement
+527 processes administered under the revenue laws of this state. The
+528 Taxpayer's Bill of Rights compiles, in one document, brief but
+529 comprehensive statements which explain, in simple, nontechnical
+530 terms, the rights and obligations of the Department of Revenue
+531 and taxpayers. Section 192.0105 provides additional rights
+532 afforded to payors of property taxes and assessments. The rights
+533 afforded taxpayers to ensure that their privacy and property are
+534 safeguarded and protected during tax assessment and collection
+535 are available only insofar as they are implemented in other
+536 parts of the Florida Statutes or rules of the Department of
+537 Revenue. The rights so guaranteed Florida taxpayers in the
+538 Florida Statutes and the departmental rules are:
+539 (13) The right to an action at law within the limitations
+540 of s. 768.28, relating to sovereign immunity, to recover damages
+541 against the state or the Department of Revenue for injury caused
+542 by the wrongful or negligent act or omission of a department
+543 officer or employee (see s. 768.28).
+544 Section 12. For the purpose of incorporating the amendment
+545 made by this act to section 768.28, Florida Statutes, in a
+546 reference thereto, section 252.51, Florida Statutes, is
+547 reenacted to read:
+548 252.51 Liability.—Any person or organization, public or
+549 private, owning or controlling real estate or other premises who
+550 voluntarily and without compensation, other than payment or
+Page 22 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+551 reimbursement of costs and expenses, grants a license or
+552 privilege or otherwise permits the designation by the local
+553 emergency management agency or use of the whole or any part of
+554 such real estate or premises for the purpose of sheltering
+555 persons during an actual, impending, mock, or practice
+556 emergency, together with her or his successor in interest, if
+557 any, shall not be liable for the death of, or injury to, any
+558 person on or about such real estate or premises during the
+559 actual, impending, mock, or practice emergency, or for loss of,
+560 or damage to, the property of such person, solely by reason or
+561 as a result of such license, privilege, designation, or use,
+562 unless the gross negligence or the willful and wanton misconduct
+563 of such person owning or controlling such real estate or
+564 premises or her or his successor in interest is the proximate
+565 cause of such death, injury, loss, or damage occurring during
+566 such sheltering period. Any such person or organization who
+567 provides such shelter space for compensation shall be deemed to
+568 be an instrumentality of the state or its applicable agency or
+569 subdivision for the purposes of s. 768.28.
+570 Section 13. For the purpose of incorporating the amendment
+571 made by this act to section 768.28, Florida Statutes, in a
+572 reference thereto, section 252.89, Florida Statutes, is
+573 reenacted to read:
+574 252.89 Tort liability.—The commission and the committees
+575 shall be state agencies, and the members of the commission and
+Page 23 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+576 committees shall be officers, employees, or agents of the state
+577 for the purposes of s. 768.28.
+578 Section 14. For the purpose of incorporating the amendment
+579 made by this act to section 768.28, Florida Statutes, in a
+580 reference thereto, section 252.944, Florida Statutes, is
+581 reenacted to read:
+582 252.944 Tort liability.—The commission and the committees
+583 are state agencies, and the members of the commission and
+584 committees are officers, employees, or agents of the state for
+585 the purpose of s. 768.28.
+586 Section 15. For the purpose of incorporating the amendment
+587 made by this act to section 768.28, Florida Statutes, in a
+588 reference thereto, subsection (2) of section 260.0125, Florida
+589 Statutes, is reenacted to read:
+590 260.0125 Limitation on liability of private landowners
+591 whose property is designated as part of the statewide system of
+592 greenways and trails.—
+593 (2) Any private landowner who consents to designation of
+594 his or her land as part of the statewide system of greenways and
+595 trails pursuant to s. 260.016(2)(d) without compensation shall
+596 be considered a volunteer, as defined in s. 110.501, and shall
+597 be covered by state liability protection pursuant to s. 768.28,
+598 including s. 768.28(9).
+599 Section 16. For the purpose of incorporating the amendment
+600 made by this act to section 768.28, Florida Statutes, in a
+Page 24 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+601 reference thereto, section 284.31, Florida Statutes, is
+602 reenacted to read:
+603 284.31 Scope and types of coverages; separate accounts.—
+604 The Insurance Risk Management Trust Fund must, unless
+605 specifically excluded by the Department of Financial Services,
+606 cover all departments of the State of Florida and their
+607 employees, agents, and volunteers and must provide separate
+608 accounts for workers' compensation, general liability, fleet
+609 automotive liability, federal civil rights actions under 42
+610 U.S.C. s. 1983 or similar federal statutes, state agency
+611 firefighter cancer benefits payable under s. 112.1816(2), and
+612 court-awarded attorney fees in other proceedings against the
+613 state except for such awards in eminent domain or for inverse
+614 condemnation or for awards by the Public Employees Relations
+615 Commission. Unless specifically excluded by the Department of
+616 Financial Services, the Insurance Risk Management Trust Fund
+617 must provide fleet automotive liability coverage to motor
+618 vehicles titled to the state, or to any department of the state,
+619 when such motor vehicles are used by community transportation
+620 coordinators performing, under contract to the appropriate
+621 department of the state, services for the transportation
+622 disadvantaged under part I of chapter 427. Such fleet automotive
+623 liability coverage is primary and is subject to s. 768.28 and
+624 parts II and III of chapter 284, and applicable rules adopted
+625 thereunder, and the terms and conditions of the certificate of
+Page 25 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+626 coverage issued by the Department of Financial Services.
+627 Section 17. For the purpose of incorporating the amendment
+628 made by this act to section 768.28, Florida Statutes, in a
+629 reference thereto, section 284.38, Florida Statutes, is
+630 reenacted to read:
+631 284.38 Waiver of sovereign immunity; effect.—The insurance
+632 programs developed herein shall provide limits as established by
+633 the provisions of s. 768.28 if a tort claim. The limits provided
+634 in s. 768.28 shall not apply to a civil rights action arising
+635 under 42 U.S.C. s. 1983 or similar federal statute. Payment of a
+636 pending or future claim or judgment arising under any of said
+637 statutes may be made upon this act becoming a law, unless the
+638 officer, employee, or agent has been determined in the final
+639 judgment to have caused the harm intentionally; however, the
+640 fund is authorized to pay all other court-ordered attorney's
+641 fees as provided under s. 284.31.
+642 Section 18. For the purpose of incorporating the amendment
+643 made by this act to section 768.28, Florida Statutes, in a
+644 reference thereto, paragraph (b) of subsection (1) of section
+645 322.13, Florida Statutes, is reenacted to read:
+646 322.13 Driver license examiners.—
+647 (1)
+648 (b) Those persons serving as driver license examiners are
+649 not liable for actions taken within the scope of their
+650 employment or designation, except as provided by s. 768.28.
+Page 26 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+651 Section 19. For the purpose of incorporating the amendment
+652 made by this act to section 768.28, Florida Statutes, in a
+653 reference thereto, subsection (1) of section 337.19, Florida
+654 Statutes, is reenacted to read:
+655 337.19 Suits by and against department; limitation of
+656 actions; forum.—
+657 (1) Suits at law and in equity may be brought and
+658 maintained by and against the department on any contract claim
+659 arising from breach of an express provision or an implied
+660 covenant of a written agreement or a written directive issued by
+661 the department pursuant to the written agreement. In any such
+662 suit, the department and the contractor shall have all of the
+663 same rights and obligations as a private person under a like
+664 contract except that no liability may be based on an oral
+665 modification of either the written contract or written
+666 directive. Nothing herein shall be construed to waive the
+667 sovereign immunity of the state and its political subdivisions
+668 from equitable claims and equitable remedies. Notwithstanding
+669 anything to the contrary contained in this section, no employee
+670 or agent of the department may be held personally liable to an
+671 extent greater than that pursuant to s. 768.28 provided that no
+672 suit sounding in tort shall be maintained against the
+673 department.
+674 Section 20. For the purpose of incorporating the amendment
+675 made by this act to section 768.28, Florida Statutes, in a
+Page 27 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+676 reference thereto, subsection (17) of section 341.302, Florida
+677 Statutes, is reenacted to read:
+678 341.302 Rail program; duties and responsibilities of the
+679 department.—The department, in conjunction with other
+680 governmental entities, including the rail enterprise and the
+681 private sector, shall develop and implement a rail program of
+682 statewide application designed to ensure the proper maintenance,
+683 safety, revitalization, and expansion of the rail system to
+684 assure its continued and increased availability to respond to
+685 statewide mobility needs. Within the resources provided pursuant
+686 to chapter 216, and as authorized under federal law, the
+687 department shall:
+688 (17) In conjunction with the acquisition, ownership,
+689 construction, operation, maintenance, and management of a rail
+690 corridor, have the authority to:
+691 (a) Assume obligations pursuant to the following:
+692 1.a. The department may assume the obligation by contract
+693 to forever protect, defend, indemnify, and hold harmless the
+694 freight rail operator, or its successors, from whom the
+695 department has acquired a real property interest in the rail
+696 corridor, and that freight rail operator's officers, agents, and
+697 employees, from and against any liability, cost, and expense,
+698 including, but not limited to, commuter rail passengers and rail
+699 corridor invitees in the rail corridor, regardless of whether
+700 the loss, damage, destruction, injury, or death giving rise to
+Page 28 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+701 any such liability, cost, or expense is caused in whole or in
+702 part, and to whatever nature or degree, by the fault, failure,
+703 negligence, misconduct, nonfeasance, or misfeasance of such
+704 freight rail operator, its successors, or its officers, agents,
+705 and employees, or any other person or persons whomsoever; or
+706 b. The department may assume the obligation by contract to
+707 forever protect, defend, indemnify, and hold harmless National
+708 Railroad Passenger Corporation, or its successors, and officers,
+709 agents, and employees of National Railroad Passenger
+710 Corporation, from and against any liability, cost, and expense,
+711 including, but not limited to, commuter rail passengers and rail
+712 corridor invitees in the rail corridor, regardless of whether
+713 the loss, damage, destruction, injury, or death giving rise to
+714 any such liability, cost, or expense is caused in whole or in
+715 part, and to whatever nature or degree, by the fault, failure,
+716 negligence, misconduct, nonfeasance, or misfeasance of National
+717 Railroad Passenger Corporation, its successors, or its officers,
+718 agents, and employees, or any other person or persons
+719 whomsoever.
+720 2. The assumption of liability of the department by
+721 contract pursuant to sub-subparagraph 1.a. or sub-subparagraph
+722 1.b. may not in any instance exceed the following parameters of
+723 allocation of risk:
+724 a. The department may be solely responsible for any loss,
+725 injury, or damage to commuter rail passengers, or rail corridor
+Page 29 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+726 invitees, or trespassers, regardless of circumstances or cause,
+727 subject to sub-subparagraph b. and subparagraphs 3., 4., 5., and
+728 6.
+729 b.(I) In the event of a limited covered accident, the
+730 authority of the department to protect, defend, and indemnify
+731 the freight operator for all liability, cost, and expense,
+732 including punitive or exemplary damages, in excess of the
+733 deductible or self-insurance retention fund established under
+734 paragraph (b) and actually in force at the time of the limited
+735 covered accident exists only if the freight operator agrees,
+736 with respect to the limited covered accident, to protect,
+737 defend, and indemnify the department for the amount of the
+738 deductible or self-insurance retention fund established under
+739 paragraph (b) and actually in force at the time of the limited
+740 covered accident.
+741 (II) In the event of a limited covered accident, the
+742 authority of the department to protect, defend, and indemnify
+743 National Railroad Passenger Corporation for all liability, cost,
+744 and expense, including punitive or exemplary damages, in excess
+745 of the deductible or self-insurance retention fund established
+746 under paragraph (b) and actually in force at the time of the
+747 limited covered accident exists only if National Railroad
+748 Passenger Corporation agrees, with respect to the limited
+749 covered accident, to protect, defend, and indemnify the
+750 department for the amount of the deductible or self-insurance
+Page 30 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+751 retention fund established under paragraph (b) and actually in
+752 force at the time of the limited covered accident.
+753 3. When only one train is involved in an incident, the
+754 department may be solely responsible for any loss, injury, or
+755 damage if the train is a department train or other train
+756 pursuant to subparagraph 4., but only if:
+757 a. When an incident occurs with only a freight train
+758 involved, including incidents with trespassers or at grade
+759 crossings, the freight rail operator is solely responsible for
+760 any loss, injury, or damage, except for commuter rail passengers
+761 and rail corridor invitees; or
+762 b. When an incident occurs with only a National Railroad
+763 Passenger Corporation train involved, including incidents with
+764 trespassers or at grade crossings, National Railroad Passenger
+765 Corporation is solely responsible for any loss, injury, or
+766 damage, except for commuter rail passengers and rail corridor
+767 invitees.
+768 4. For the purposes of this subsection:
+769 a. Any train involved in an incident that is neither the
+770 department's train nor the freight rail operator's train,
+771 hereinafter referred to in this subsection as an "other train,"
+772 may be treated as a department train, solely for purposes of any
+773 allocation of liability between the department and the freight
+774 rail operator only, but only if the department and the freight
+775 rail operator share responsibility equally as to third parties
+Page 31 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+776 outside the rail corridor who incur loss, injury, or damage as a
+777 result of any incident involving both a department train and a
+778 freight rail operator train, and the allocation as between the
+779 department and the freight rail operator, regardless of whether
+780 the other train is treated as a department train, shall remain
+781 one-half each as to third parties outside the rail corridor who
+782 incur loss, injury, or damage as a result of the incident. The
+783 involvement of any other train shall not alter the sharing of
+784 equal responsibility as to third parties outside the rail
+785 corridor who incur loss, injury, or damage as a result of the
+786 incident; or
+787 b. Any train involved in an incident that is neither the
+788 department's train nor the National Railroad Passenger
+789 Corporation's train, hereinafter referred to in this subsection
+790 as an "other train," may be treated as a department train,
+791 solely for purposes of any allocation of liability between the
+792 department and National Railroad Passenger Corporation only, but
+793 only if the department and National Railroad Passenger
+794 Corporation share responsibility equally as to third parties
+795 outside the rail corridor who incur loss, injury, or damage as a
+796 result of any incident involving both a department train and a
+797 National Railroad Passenger Corporation train, and the
+798 allocation as between the department and National Railroad
+799 Passenger Corporation, regardless of whether the other train is
+800 treated as a department train, shall remain one-half each as to
+Page 32 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+801 third parties outside the rail corridor who incur loss, injury,
+802 or damage as a result of the incident. The involvement of any
+803 other train shall not alter the sharing of equal responsibility
+804 as to third parties outside the rail corridor who incur loss,
+805 injury, or damage as a result of the incident.
+806 5. When more than one train is involved in an incident:
+807 a.(I) If only a department train and freight rail
+808 operator's train, or only an other train as described in sub-
+809 subparagraph 4.a. and a freight rail operator's train, are
+810 involved in an incident, the department may be responsible for
+811 its property and all of its people, all commuter rail
+812 passengers, and rail corridor invitees, but only if the freight
+813 rail operator is responsible for its property and all of its
+814 people, and the department and the freight rail operator each
+815 share one-half responsibility as to trespassers or third parties
+816 outside the rail corridor who incur loss, injury, or damage as a
+817 result of the incident; or
+818 (II) If only a department train and a National Railroad
+819 Passenger Corporation train, or only an other train as described
+820 in sub-subparagraph 4.b. and a National Railroad Passenger
+821 Corporation train, are involved in an incident, the department
+822 may be responsible for its property and all of its people, all
+823 commuter rail passengers, and rail corridor invitees, but only
+824 if National Railroad Passenger Corporation is responsible for
+825 its property and all of its people, all National Railroad
+Page 33 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+826 Passenger Corporation's rail passengers, and the department and
+827 National Railroad Passenger Corporation each share one-half
+828 responsibility as to trespassers or third parties outside the
+829 rail corridor who incur loss, injury, or damage as a result of
+830 the incident.
+831 b.(I) If a department train, a freight rail operator
+832 train, and any other train are involved in an incident, the
+833 allocation of liability between the department and the freight
+834 rail operator, regardless of whether the other train is treated
+835 as a department train, shall remain one-half each as to third
+836 parties outside the rail corridor who incur loss, injury, or
+837 damage as a result of the incident; the involvement of any other
+838 train shall not alter the sharing of equal responsibility as to
+839 third parties outside the rail corridor who incur loss, injury,
+840 or damage as a result of the incident; and, if the owner,
+841 operator, or insurer of the other train makes any payment to
+842 injured third parties outside the rail corridor who incur loss,
+843 injury, or damage as a result of the incident, the allocation of
+844 credit between the department and the freight rail operator as
+845 to such payment shall not in any case reduce the freight rail
+846 operator's third-party-sharing allocation of one-half under this
+847 paragraph to less than one-third of the total third party
+848 liability; or
+849 (II) If a department train, a National Railroad Passenger
+850 Corporation train, and any other train are involved in an
+Page 34 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+851 incident, the allocation of liability between the department and
+852 National Railroad Passenger Corporation, regardless of whether
+853 the other train is treated as a department train, shall remain
+854 one-half each as to third parties outside the rail corridor who
+855 incur loss, injury, or damage as a result of the incident; the
+856 involvement of any other train shall not alter the sharing of
+857 equal responsibility as to third parties outside the rail
+858 corridor who incur loss, injury, or damage as a result of the
+859 incident; and, if the owner, operator, or insurer of the other
+860 train makes any payment to injured third parties outside the
+861 rail corridor who incur loss, injury, or damage as a result of
+862 the incident, the allocation of credit between the department
+863 and National Railroad Passenger Corporation as to such payment
+864 shall not in any case reduce National Railroad Passenger
+865 Corporation's third-party-sharing allocation of one-half under
+866 this sub-subparagraph to less than one-third of the total third
+867 party liability.
+868 6. Any such contractual duty to protect, defend,
+869 indemnify, and hold harmless such a freight rail operator or
+870 National Railroad Passenger Corporation shall expressly include
+871 a specific cap on the amount of the contractual duty, which
+872 amount shall not exceed $200 million without prior legislative
+873 approval, and the department to purchase liability insurance and
+874 establish a self-insurance retention fund in the amount of the
+875 specific cap established under this subparagraph, provided that:
+Page 35 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+876 a. No such contractual duty shall in any case be effective
+877 nor otherwise extend the department's liability in scope and
+878 effect beyond the contractual liability insurance and self-
+879 insurance retention fund required pursuant to this paragraph;
+880 and
+881 b.(I) The freight rail operator's compensation to the
+882 department for future use of the department's rail corridor
+883 shall include a monetary contribution to the cost of such
+884 liability coverage for the sole benefit of the freight rail
+885 operator.
+886 (II) National Railroad Passenger Corporation's
+887 compensation to the department for future use of the
+888 department's rail corridor shall include a monetary contribution
+889 to the cost of such liability coverage for the sole benefit of
+890 National Railroad Passenger Corporation.
+891 (b) Purchase liability insurance, which amount shall not
+892 exceed $200 million, and establish a self-insurance retention
+893 fund for the purpose of paying the deductible limit established
+894 in the insurance policies it may obtain, including coverage for
+895 the department, any freight rail operator as described in
+896 paragraph (a), National Railroad Passenger Corporation, commuter
+897 rail service providers, governmental entities, or any ancillary
+898 development, which self-insurance retention fund or deductible
+899 shall not exceed $10 million. The insureds shall pay a
+900 reasonable monetary contribution to the cost of such liability
+Page 36 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+901 coverage for the sole benefit of the insured. Such insurance and
+902 self-insurance retention fund may provide coverage for all
+903 damages, including, but not limited to, compensatory, special,
+904 and exemplary, and be maintained to provide an adequate fund to
+905 cover claims and liabilities for loss, injury, or damage arising
+906 out of or connected with the ownership, operation, maintenance,
+907 and management of a rail corridor.
+908 (c) Incur expenses for the purchase of advertisements,
+909 marketing, and promotional items.
+910 (d) Without altering any of the rights granted to the
+911 department under this section, agree to assume the obligations
+912 to indemnify and insure, pursuant to s. 343.545, freight rail
+913 service, intercity passenger rail service, and commuter rail
+914 service on a department-owned rail corridor, whether ownership
+915 is in fee or by easement, or on a rail corridor where the
+916 department has the right to operate.
+917
+918 Neither the assumption by contract to protect, defend,
+919 indemnify, and hold harmless; the purchase of insurance; nor the
+920 establishment of a self-insurance retention fund shall be deemed
+921 to be a waiver of any defense of sovereign immunity for torts
+922 nor deemed to increase the limits of the department's or the
+923 governmental entity's liability for torts as provided in s.
+924 768.28. The requirements of s. 287.022(1) shall not apply to the
+925 purchase of any insurance under this subsection. The provisions
+Page 37 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+926 of this subsection shall apply and inure fully as to any other
+927 governmental entity providing commuter rail service and
+928 constructing, operating, maintaining, or managing a rail
+929 corridor on publicly owned right-of-way under contract by the
+930 governmental entity with the department or a governmental entity
+931 designated by the department. Notwithstanding any law to the
+932 contrary, procurement for the construction, operation,
+933 maintenance, and management of any rail corridor described in
+934 this subsection, whether by the department, a governmental
+935 entity under contract with the department, or a governmental
+936 entity designated by the department, shall be pursuant to s.
+937 287.057 and shall include, but not be limited to, criteria for
+938 the consideration of qualifications, technical aspects of the
+939 proposal, and price. Further, any such contract for design-build
+940 shall be procured pursuant to the criteria in s. 337.11(7).
+941 Section 21. For the purpose of incorporating the amendment
+942 made by this act to section 768.28, Florida Statutes, in a
+943 reference thereto, subsection (3) of section 343.811, Florida
+944 Statutes, is reenacted to read:
+945 343.811 Power to assume indemnification and insurance
+946 obligations.—
+947 (3) ASSUMPTION OF OBLIGATIONS; PURCHASE OF INSURANCE.—In
+948 conjunction with the development or operation of a commuter rail
+949 service on the Coastal Link corridor, an agency may:
+950 (a) Assume obligations pursuant to the following:
+Page 38 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+951 1.a. The agency may assume the obligation by contract to
+952 protect, defend, indemnify, and hold harmless FECR and its
+953 officers, agents, and employees from and against:
+954 (I) Any liability, cost, and expense, including, but not
+955 limited to, the agency's passengers and other rail corridor
+956 invitees in, on, or about the Coastal Link corridor, regardless
+957 of whether the loss, damage, destruction, injury, or death
+958 giving rise to any such liability, cost, or expense is caused in
+959 whole or in part, and to whatever nature or degree, by the
+960 fault, failure, negligence, misconduct, nonfeasance, or
+961 misfeasance of such freight rail operator, its successors, or
+962 its officers, agents, and employees, or any other person or
+963 persons whomsoever.
+964 (II) Any loss, injury, or damage incurred by other rail
+965 corridor invitees up to the amount of the self-insurance
+966 retention amount with respect to limited covered accidents
+967 caused by the agency.
+968 b. The agency may assume the obligation by contract to
+969 protect, defend, indemnify, and hold harmless Brightline and its
+970 officers, agents, and employees from and against:
+971 (I) Any liability, cost, and expense, including, but not
+972 limited to, the agency's passengers and rail corridor invitees
+973 in the Coastal Link corridor, regardless of whether the loss,
+974 damage, destruction, injury, or death giving rise to any such
+975 liability, cost, or expense is caused in whole or in part, and
+Page 39 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+976 to whatever nature or degree, by the fault, failure, negligence,
+977 misconduct, nonfeasance, or misfeasance of Brightline, its
+978 successors, or its officers, agents, and employees, or any other
+979 person or persons whomsoever.
+980 (II) Any loss, injury, or damage incurred by other rail
+981 corridor invitees up to the amount of the self-insurance
+982 retention amount with respect to limited covered accidents
+983 caused by the agency.
+984 2. The assumption of liability of the agency by contract
+985 pursuant to sub-subparagraph 1.a. or sub-subparagraph 1.b. may
+986 not in any instance exceed the following parameters of
+987 allocation of risk:
+988 a. The agency may be solely responsible for any loss,
+989 injury, or damage to the agency's passengers, or rail corridor
+990 invitees, third parties, or trespassers, regardless of
+991 circumstances or cause, subject to sub-subparagraph b. and
+992 subparagraphs 3., 4., and 5.
+993 b.(I) In the event of a limited covered accident caused by
+994 FECR, the authority of an agency to protect, defend, and
+995 indemnify FECR for all liability, cost, and expense, including
+996 punitive or exemplary damages, in excess of the self-insurance
+997 retention amount exists only if FECR agrees, with respect to
+998 such limited covered accident caused by FECR, to protect,
+999 defend, and indemnify the agency for the amount of the self-
+1000 insurance retention amount.
+Page 40 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1001 (II) In the event of a limited covered accident caused by
+1002 Brightline, the authority of an agency to protect, defend, and
+1003 indemnify Brightline for all liability, cost, and expense,
+1004 including punitive or exemplary damages, in excess of the self-
+1005 insurance retention amount exists only if Brightline agrees,
+1006 with respect to such limited covered accident, to protect,
+1007 defend, and indemnify the agency for the amount of the self-
+1008 insurance retention amount.
+1009 3. When only one train is involved in an incident and:
+1010 a. The train is an agency's train, including an incident
+1011 with trespassers or at-grade crossings, the agency may be solely
+1012 responsible for any loss, injury, or damage.
+1013 b. The train is FECR's train, including an incident with
+1014 trespassers or at-grade crossings, FECR is solely responsible
+1015 for any loss, injury, or damage, except for the agency's
+1016 passengers and other rail corridor invitees, which are the
+1017 responsibility of the agency, and Brightline's passengers and
+1018 other rail corridor invitees, which are the responsibility of
+1019 Brightline.
+1020 c. The train is Brightline's train, including an incident
+1021 with trespassers or at-grade crossings, Brightline is solely
+1022 responsible for any loss, injury, or damage, except for the
+1023 agency's passengers or rail corridor invitees, which are the
+1024 responsibility of the agency, and FECR's rail corridor invitees,
+1025 which are the responsibility of FECR.
+Page 41 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1026 4. When an incident involves more than one operator, each
+1027 operator is responsible for:
+1028 a. Its property; passengers; employees, excluding
+1029 employees who are, at the time of the incident, rail corridor
+1030 invitees of another operator; and other rail corridor invitees.
+1031 b. Its proportionate share of any loss or damage to the
+1032 joint infrastructure.
+1033 c. Its proportionate share of any loss, injury, or damage
+1034 to:
+1035 (I) Rail corridor invitees who are not rail corridor
+1036 invitees of operators, provided that the agency shall always be
+1037 responsible for its passengers and its rail corridor invitees
+1038 regardless of whether the agency was involved in the incident.
+1039 (II) Trespassers or third parties outside the Coastal Link
+1040 corridor as a result of the incident.
+1041 5. Any such contractual duty to protect, defend,
+1042 indemnify, and hold harmless FECR or Brightline with respect to
+1043 claims by rail passengers shall expressly include a specific cap
+1044 on the amount of the contractual duty, which amount may not
+1045 exceed $323 million per occurrence and shall be adjusted so that
+1046 the per-occurrence insurance requirement is equal to the
+1047 aggregate allowable awards to all rail passengers, against all
+1048 defendants, for all claims, including claims for punitive
+1049 damages, arising from a single accident or incident in
+1050 accordance with 49 U.S.C. s. 28103, or any successor provision,
+Page 42 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1051 without prior legislative approval.
+1052 6. Notwithstanding any provision of this section to the
+1053 contrary, the liabilities of the agency to the state or any
+1054 other agency shall be as set forth in an agreement among such
+1055 entities and limited by s. 768.28(19).
+1056 (b) Purchase liability insurance, which amount may not
+1057 exceed $323 million per occurrence, which amount shall be
+1058 adjusted so that the per-occurrence insurance requirement is
+1059 equal to the aggregate allowable awards to all rail passengers,
+1060 against all defendants, for all claims, including claims for
+1061 punitive damages, arising from a single accident or incident in
+1062 accordance with 49 U.S.C. s. 28103, or any successor provision,
+1063 and establish a self-insurance retention fund for the purpose of
+1064 paying the deductible limit established in the insurance
+1065 policies it may obtain, including coverage for a county agency,
+1066 any freight rail operator as described in paragraph (a),
+1067 Brightline, commuter rail service providers, governmental
+1068 entities, or any ancillary development, which self-insurance
+1069 retention fund or deductible shall not exceed the self-insurance
+1070 retention amount.
+1071 1. Such insurance and self-insurance retention fund may
+1072 provide coverage for all damages, including, but not limited to,
+1073 compensatory, special, and exemplary, and be maintained to
+1074 provide an adequate fund to cover claims and liabilities for
+1075 loss, injury, or damage arising out of or connected with the
+Page 43 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1076 ownership, operation, maintenance, and management of the Coastal
+1077 Link corridor.
+1078 2. Any self-insured retention account shall be a
+1079 segregated account of the agency and shall be subject to the
+1080 same conditions, restrictions, exclusions, obligations, and
+1081 duties included in any and all of the policies of liability
+1082 insurance purchased under this paragraph.
+1083 3. Unless otherwise specifically provided by general law,
+1084 FECR and Brightline, and their respective officers, agents, and
+1085 employees, are not officers, agents, employees, or subdivisions
+1086 of the state and are not entitled to sovereign immunity.
+1087
+1088 Neither the assumption by contract to protect, defend,
+1089 indemnify, and hold harmless; the purchase of insurance; nor the
+1090 establishment of a self-insurance retention fund shall be deemed
+1091 to be a waiver of any defense of sovereign immunity for tort
+1092 claims or deemed to increase the limits of the agency's
+1093 liability for tort claims as provided in s. 768.28.
+1094 Section 22. For the purpose of incorporating the amendment
+1095 made by this act to section 768.28, Florida Statutes, in a
+1096 reference thereto, paragraph (c) of subsection (4) of section
+1097 351.03, Florida Statutes, is reenacted to read:
+1098 351.03 Railroad-highway grade-crossing warning signs and
+1099 signals; audible warnings; exercise of reasonable care; blocking
+1100 highways, roads, and streets during darkness.—
+Page 44 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1101 (4)
+1102 (c) Nothing in this subsection shall be construed to
+1103 nullify the liability provisions of s. 768.28.
+1104 Section 23. For the purpose of incorporating the amendment
+1105 made by this act to section 768.28, Florida Statutes, in a
+1106 reference thereto, subsection (6) of section 373.1395, Florida
+1107 Statutes, is reenacted to read:
+1108 373.1395 Limitation on liability of water management
+1109 district with respect to areas made available to the public for
+1110 recreational purposes without charge.—
+1111 (6) This section does not relieve any water management
+1112 district of any liability that would otherwise exist for gross
+1113 negligence or a deliberate, willful, or malicious injury to a
+1114 person or property. This section does not create or increase the
+1115 liability of any water management district or person beyond that
+1116 which is authorized by s. 768.28.
+1117 Section 24. For the purpose of incorporating the amendment
+1118 made by this act to section 768.28, Florida Statutes, in a
+1119 reference thereto, paragraph (a) of subsection (3) of section
+1120 375.251, Florida Statutes, is reenacted to read:
+1121 375.251 Limitation on liability of persons making
+1122 available to public certain areas for recreational purposes
+1123 without charge.—
+1124 (3)(a) An owner of an area who enters into a written
+1125 agreement concerning the area with a state agency for outdoor
+Page 45 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1126 recreational purposes, where such agreement recognizes that the
+1127 state agency is responsible for personal injury, loss, or damage
+1128 resulting in whole or in part from the state agency's use of the
+1129 area under the terms of the agreement subject to the limitations
+1130 and conditions specified in s. 768.28, owes no duty of care to
+1131 keep the area safe for entry or use by others, or to give
+1132 warning to persons entering or going on the area of any
+1133 hazardous conditions, structures, or activities thereon. An
+1134 owner who enters into a written agreement concerning the area
+1135 with a state agency for outdoor recreational purposes:
+1136 1. Is not presumed to extend any assurance that the area
+1137 is safe for any purpose;
+1138 2. Does not incur any duty of care toward a person who
+1139 goes on the area that is subject to the agreement; or
+1140 3. Is not liable or responsible for any injury to persons
+1141 or property caused by the act or omission of a person who goes
+1142 on the area that is subject to the agreement.
+1143 Section 25. For the purpose of incorporating the amendment
+1144 made by this act to section 768.28, Florida Statutes, in a
+1145 reference thereto, subsection (9) of section 381.0056, Florida
+1146 Statutes, is reenacted to read:
+1147 381.0056 School health services program.—
+1148 (9) Any health care entity that provides school health
+1149 services under contract with the department pursuant to a school
+1150 health services plan developed under this section, and as part
+Page 46 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1151 of a school nurse services public-private partnership, is deemed
+1152 to be a corporation acting primarily as an instrumentality of
+1153 the state solely for the purpose of limiting liability pursuant
+1154 to s. 768.28(5). The limitations on tort actions contained in s.
+1155 768.28(5) shall apply to any action against the entity with
+1156 respect to the provision of school health services, if the
+1157 entity is acting within the scope of and pursuant to guidelines
+1158 established in the contract or by rule of the department. The
+1159 contract must require the entity, or the partnership on behalf
+1160 of the entity, to obtain general liability insurance coverage,
+1161 with any additional endorsement necessary to insure the entity
+1162 for liability assumed by its contract with the department. The
+1163 Legislature intends that insurance be purchased by entities, or
+1164 by partnerships on behalf of the entity, to cover all liability
+1165 claims, and under no circumstances shall the state or the
+1166 department be responsible for payment of any claims or defense
+1167 costs for claims brought against the entity or its subcontractor
+1168 for services performed under the contract with the department.
+1169 This subsection does not preclude consideration by the
+1170 Legislature for payment by the state of any claims bill
+1171 involving an entity contracting with the department pursuant to
+1172 this section.
+1173 Section 26. For the purpose of incorporating the amendment
+1174 made by this act to section 768.28, Florida Statutes, in a
+1175 reference thereto, subsection (3) of section 393.075, Florida
+Page 47 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1176 Statutes, is reenacted to read:
+1177 393.075 General liability coverage.—
+1178 (3) This section shall not be construed as designating or
+1179 not designating that a person who owns or operates a foster care
+1180 facility or group home facility as described in this section or
+1181 any other person is an employee or agent of the state. Nothing
+1182 in this section amends, expands, or supersedes the provisions of
+1183 s. 768.28.
+1184 Section 27. For the purpose of incorporating the amendment
+1185 made by this act to section 768.28, Florida Statutes, in a
+1186 reference thereto, subsection (7) of section 394.9085, Florida
+1187 Statutes, is reenacted to read:
+1188 394.9085 Behavioral provider liability.—
+1189 (7) This section shall not be construed to waive sovereign
+1190 immunity for any governmental unit or other entity protected by
+1191 sovereign immunity. Section 768.28 shall continue to apply to
+1192 all governmental units and such entities.
+1193 Section 28. For the purpose of incorporating the amendment
+1194 made by this act to section 768.28, Florida Statutes, in a
+1195 reference thereto, paragraph (g) of subsection (11) of section
+1196 395.1055, Florida Statutes, is reenacted to read:
+1197 395.1055 Rules and enforcement.—
+1198 (11) The agency shall establish a pediatric cardiac
+1199 technical advisory panel, pursuant to s. 20.052, to develop
+1200 procedures and standards for measuring outcomes of pediatric
+Page 48 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1201 cardiac catheterization programs and pediatric cardiovascular
+1202 surgery programs.
+1203 (g) Panel members are agents of the state for purposes of
+1204 s. 768.28 throughout the good faith performance of the duties
+1205 assigned to them by the Secretary of Health Care Administration.
+1206 Section 29. For the purpose of incorporating the amendment
+1207 made by this act to section 768.28, Florida Statutes, in a
+1208 reference thereto, paragraph (c) of subsection (17) of section
+1209 403.706, Florida Statutes, is reenacted to read:
+1210 403.706 Local government solid waste responsibilities.—
+1211 (17) To effect the purposes of this part, counties and
+1212 municipalities are authorized, in addition to other powers
+1213 granted pursuant to this part:
+1214 (c) To waive sovereign immunity and immunity from suit in
+1215 federal court by vote of the governing body of the county or
+1216 municipality to the extent necessary to carry out the authority
+1217 granted in paragraphs (a) and (b), notwithstanding the
+1218 limitations prescribed in s. 768.28.
+1219 Section 30. For the purpose of incorporating the amendment
+1220 made by this act to section 768.28, Florida Statutes, in a
+1221 reference thereto, paragraph (b) of subsection (15) of section
+1222 409.175, Florida Statutes, is reenacted to read:
+1223 409.175 Licensure of family foster homes, residential
+1224 child-caring agencies, and child-placing agencies; public
+1225 records exemption.—
+Page 49 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1226 (15)
+1227 (b) This subsection may not be construed as designating or
+1228 not designating that a person who owns or operates a family
+1229 foster home as described in this subsection or any other person
+1230 is an employee or agent of the state. Nothing in this subsection
+1231 amends, expands, or supersedes the provisions of s. 768.28.
+1232 Section 31. For the purpose of incorporating the amendment
+1233 made by this act to section 768.28, Florida Statutes, in a
+1234 reference thereto, subsection (1), paragraph (a) of subsection
+1235 (2), and paragraph (a) of subsection (3) of section 409.993,
+1236 Florida Statutes, are reenacted to read:
+1237 409.993 Lead agencies and subcontractor liability.—
+1238 (1) FINDINGS.—
+1239 (a) The Legislature finds that the state has traditionally
+1240 provided foster care services to children who are the
+1241 responsibility of the state. As such, foster children have not
+1242 had the right to recover for injuries beyond the limitations
+1243 specified in s. 768.28. The Legislature has determined that
+1244 foster care and related services should be outsourced pursuant
+1245 to this section and that the provision of such services is of
+1246 paramount importance to the state. The purpose of such
+1247 outsourcing is to increase the level of safety, security, and
+1248 stability of children who are or become the responsibility of
+1249 the state. One of the components necessary to secure a safe and
+1250 stable environment for such children is the requirement that
+Page 50 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1251 private providers maintain liability insurance. As such,
+1252 insurance needs to be available and remain available to
+1253 nongovernmental foster care and related services providers
+1254 without the resources of such providers being significantly
+1255 reduced by the cost of maintaining such insurance.
+1256 (b) The Legislature further finds that, by requiring the
+1257 following minimum levels of insurance, children in outsourced
+1258 foster care and related services will gain increased protection
+1259 and rights of recovery in the event of injury than currently
+1260 provided in s. 768.28.
+1261 (2) LEAD AGENCY LIABILITY.—
+1262 (a) Other than an entity to which s. 768.28 applies, an
+1263 eligible community-based care lead agency, or its employees or
+1264 officers, except as otherwise provided in paragraph (b), shall,
+1265 as a part of its contract, obtain a minimum of $1 million per
+1266 occurrence with a policy period aggregate limit of $3 million in
+1267 general liability insurance coverage. The lead agency must also
+1268 require that staff who transport client children and families in
+1269 their personal automobiles in order to carry out their job
+1270 responsibilities obtain minimum bodily injury liability
+1271 insurance in the amount of $100,000 per person per any one
+1272 automobile accident, and subject to such limits for each person,
+1273 $300,000 for all damages resulting from any one automobile
+1274 accident, on their personal automobiles. In lieu of personal
+1275 motor vehicle insurance, the lead agency's casualty, liability,
+Page 51 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1276 or motor vehicle insurance carrier may provide nonowned
+1277 automobile liability coverage. This insurance provides liability
+1278 insurance for an automobile that the lead agency uses in
+1279 connection with the lead agency's business but does not own,
+1280 lease, rent, or borrow. This coverage includes an automobile
+1281 owned by an employee of the lead agency or a member of the
+1282 employee's household but only while the automobile is used in
+1283 connection with the lead agency's business. The nonowned
+1284 automobile coverage for the lead agency applies as excess
+1285 coverage over any other collectible insurance. The personal
+1286 automobile policy for the employee of the lead agency shall be
+1287 primary insurance, and the nonowned automobile coverage of the
+1288 lead agency acts as excess insurance to the primary insurance.
+1289 The lead agency shall provide a minimum limit of $1 million in
+1290 nonowned automobile coverage. In a tort action brought against
+1291 such a lead agency or employee, net economic damages shall be
+1292 limited to $2 million per liability claim and $200,000 per
+1293 automobile claim, including, but not limited to, past and future
+1294 medical expenses, wage loss, and loss of earning capacity,
+1295 offset by any collateral source payment paid or payable. In any
+1296 tort action brought against a lead agency, noneconomic damages
+1297 shall be limited to $400,000 per claim. A claims bill may be
+1298 brought on behalf of a claimant pursuant to s. 768.28 for any
+1299 amount exceeding the limits specified in this paragraph. Any
+1300 offset of collateral source payments made as of the date of the
+Page 52 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1301 settlement or judgment shall be in accordance with s. 768.76.
+1302 The lead agency is not liable in tort for the acts or omissions
+1303 of its subcontractors or the officers, agents, or employees of
+1304 its subcontractors.
+1305 (3) SUBCONTRACTOR LIABILITY.—
+1306 (a) A subcontractor of an eligible community-based care
+1307 lead agency that is a direct provider of foster care and related
+1308 services to children and families, and its employees or
+1309 officers, except as otherwise provided in paragraph (c), must,
+1310 as a part of its contract, obtain a minimum of $1 million per
+1311 occurrence with a policy period aggregate limit of $3 million in
+1312 general liability insurance coverage. The subcontractor of a
+1313 lead agency must also require that staff who transport client
+1314 children and families in their personal automobiles in order to
+1315 carry out their job responsibilities obtain minimum bodily
+1316 injury liability insurance in the amount of $100,000 per person
+1317 in any one automobile accident, and subject to such limits for
+1318 each person, $300,000 for all damages resulting from any one
+1319 automobile accident, on their personal automobiles. In lieu of
+1320 personal motor vehicle insurance, the subcontractor's casualty,
+1321 liability, or motor vehicle insurance carrier may provide
+1322 nonowned automobile liability coverage. This insurance provides
+1323 liability insurance for automobiles that the subcontractor uses
+1324 in connection with the subcontractor's business but does not
+1325 own, lease, rent, or borrow. This coverage includes automobiles
+Page 53 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1326 owned by the employees of the subcontractor or a member of the
+1327 employee's household but only while the automobiles are used in
+1328 connection with the subcontractor's business. The nonowned
+1329 automobile coverage for the subcontractor applies as excess
+1330 coverage over any other collectible insurance. The personal
+1331 automobile policy for the employee of the subcontractor shall be
+1332 primary insurance, and the nonowned automobile coverage of the
+1333 subcontractor acts as excess insurance to the primary insurance.
+1334 The subcontractor shall provide a minimum limit of $1 million in
+1335 nonowned automobile coverage. In a tort action brought against
+1336 such subcontractor or employee, net economic damages shall be
+1337 limited to $2 million per liability claim and $200,000 per
+1338 automobile claim, including, but not limited to, past and future
+1339 medical expenses, wage loss, and loss of earning capacity,
+1340 offset by any collateral source payment paid or payable. In a
+1341 tort action brought against such subcontractor, noneconomic
+1342 damages shall be limited to $400,000 per claim. A claims bill
+1343 may be brought on behalf of a claimant pursuant to s. 768.28 for
+1344 any amount exceeding the limits specified in this paragraph. Any
+1345 offset of collateral source payments made as of the date of the
+1346 settlement or judgment shall be in accordance with s. 768.76.
+1347 Section 32. For the purpose of incorporating the amendment
+1348 made by this act to section 768.28, Florida Statutes, in a
+1349 reference thereto, subsection (8) of section 420.504, Florida
+1350 Statutes, is reenacted to read:
+Page 54 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1351 420.504 Public corporation; creation, membership, terms,
+1352 expenses.—
+1353 (8) The corporation is a corporation primarily acting as
+1354 an instrumentality of the state, within the meaning of s.
+1355 768.28.
+1356 Section 33. For the purpose of incorporating the amendment
+1357 made by this act to section 768.28, Florida Statutes, in a
+1358 reference thereto, subsection (3) of section 455.221, Florida
+1359 Statutes, is reenacted to read:
+1360 455.221 Legal and investigative services.—
+1361 (3) Any person retained by the department under contract
+1362 to review materials, make site visits, or provide expert
+1363 testimony regarding any complaint or application filed with the
+1364 department relating to a profession under the jurisdiction of
+1365 the department shall be considered an agent of the department in
+1366 determining the state insurance coverage and sovereign immunity
+1367 protection applicability of ss. 284.31 and 768.28.
+1368 Section 34. For the purpose of incorporating the amendment
+1369 made by this act to section 768.28, Florida Statutes, in a
+1370 reference thereto, subsection (5) of section 455.32, Florida
+1371 Statutes, is reenacted to read:
+1372 455.32 Management Privatization Act.—
+1373 (5) Any such corporation may hire staff as necessary to
+1374 carry out its functions. Such staff are not public employees for
+1375 the purposes of chapter 110 or chapter 112, except that the
+Page 55 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1376 board of directors and the employees of the corporation are
+1377 subject to the provisions of s. 112.061 and part III of chapter
+1378 112. The provisions of s. 768.28 apply to each such corporation,
+1379 which is deemed to be a corporation primarily acting as an
+1380 instrumentality of the state but which is not an agency within
+1381 the meaning of s. 20.03(1).
+1382 Section 35. For the purpose of incorporating the amendment
+1383 made by this act to section 768.28, Florida Statutes, in a
+1384 reference thereto, subsection (3) of section 456.009, Florida
+1385 Statutes, is reenacted to read:
+1386 456.009 Legal and investigative services.—
+1387 (3) Any person retained by the department under contract
+1388 to review materials, make site visits, or provide expert
+1389 testimony regarding any complaint or application filed with the
+1390 department relating to a profession under the jurisdiction of
+1391 the department shall be considered an agent of the department in
+1392 determining the state insurance coverage and sovereign immunity
+1393 protection applicability of ss. 284.31 and 768.28.
+1394 Section 36. For the purpose of incorporating the amendment
+1395 made by this act to section 768.28, Florida Statutes, in a
+1396 reference thereto, paragraph (a) of subsection (15) of section
+1397 456.076, Florida Statutes, is reenacted to read:
+1398 456.076 Impaired practitioner programs.—
+1399 (15)(a) A consultant retained pursuant to this section and
+1400 a consultant's directors, officers, employees, or agents shall
+Page 56 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1401 be considered agents of the department for purposes of s. 768.28
+1402 while acting within the scope of the consultant's duties under
+1403 the contract with the department.
+1404 Section 37. For the purpose of incorporating the amendment
+1405 made by this act to section 768.28, Florida Statutes, in a
+1406 reference thereto, subsection (3) of section 471.038, Florida
+1407 Statutes, is reenacted to read:
+1408 471.038 Florida Engineers Management Corporation.—
+1409 (3) The Florida Engineers Management Corporation is
+1410 created to provide administrative, investigative, and
+1411 prosecutorial services to the board in accordance with the
+1412 provisions of chapter 455 and this chapter. The management
+1413 corporation may hire staff as necessary to carry out its
+1414 functions. Such staff are not public employees for the purposes
+1415 of chapter 110 or chapter 112, except that the board of
+1416 directors and the staff are subject to the provisions of s.
+1417 112.061. The provisions of s. 768.28 apply to the management
+1418 corporation, which is deemed to be a corporation primarily
+1419 acting as an instrumentality of the state, but which is not an
+1420 agency within the meaning of s. 20.03(1). The management
+1421 corporation shall:
+1422 (a) Be a Florida corporation not for profit, incorporated
+1423 under the provisions of chapter 617.
+1424 (b) Provide administrative, investigative, and
+1425 prosecutorial services to the board in accordance with the
+Page 57 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1426 provisions of chapter 455, this chapter, and the contract
+1427 required by this section.
+1428 (c) Receive, hold, and administer property and make only
+1429 prudent expenditures directly related to the responsibilities of
+1430 the board, and in accordance with the contract required by this
+1431 section.
+1432 (d) Be approved by the board, and the department, to
+1433 operate for the benefit of the board and in the best interest of
+1434 the state.
+1435 (e) Operate under a fiscal year that begins on July 1 of
+1436 each year and ends on June 30 of the following year.
+1437 (f) Have a seven-member board of directors, five of whom
+1438 are to be appointed by the board and must be registrants
+1439 regulated by the board and two of whom are to be appointed by
+1440 the secretary and must be laypersons not regulated by the board.
+1441 All appointments shall be for 4-year terms. No member shall
+1442 serve more than two consecutive terms. Failure to attend three
+1443 consecutive meetings shall be deemed a resignation from the
+1444 board, and the vacancy shall be filled by a new appointment.
+1445 (g) Select its officers in accordance with its bylaws. The
+1446 members of the board of directors who were appointed by the
+1447 board may be removed by the board.
+1448 (h) Select the president of the management corporation,
+1449 who shall also serve as executive director to the board, subject
+1450 to approval of the board.
+Page 58 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1451 (i) Use a portion of the interest derived from the
+1452 management corporation account to offset the costs associated
+1453 with the use of credit cards for payment of fees by applicants
+1454 or licensees.
+1455 (j) Operate under a written contract with the department
+1456 which is approved by the board. The contract must provide for,
+1457 but is not limited to:
+1458 1. Submission by the management corporation of an annual
+1459 budget that complies with board rules for approval by the board
+1460 and the department.
+1461 2. Annual certification by the board and the department
+1462 that the management corporation is complying with the terms of
+1463 the contract in a manner consistent with the goals and purposes
+1464 of the board and in the best interest of the state. This
+1465 certification must be reported in the board's minutes. The
+1466 contract must also provide for methods and mechanisms to resolve
+1467 any situation in which the certification process determines
+1468 noncompliance.
+1469 3. Funding of the management corporation through
+1470 appropriations allocated to the regulation of professional
+1471 engineers from the Professional Regulation Trust Fund.
+1472 4. The reversion to the board, or the state if the board
+1473 ceases to exist, of moneys, records, data, and property held in
+1474 trust by the management corporation for the benefit of the
+1475 board, if the management corporation is no longer approved to
+Page 59 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1476 operate for the board or the board ceases to exist. All records
+1477 and data in a computerized database shall be returned to the
+1478 department in a form that is compatible with the computerized
+1479 database of the department.
+1480 5. The securing and maintaining by the management
+1481 corporation, during the term of the contract and for all acts
+1482 performed during the term of the contract, of all liability
+1483 insurance coverages in an amount to be approved by the board to
+1484 defend, indemnify, and hold harmless the management corporation
+1485 and its officers and employees, the department and its
+1486 employees, and the state against all claims arising from state
+1487 and federal laws. Such insurance coverage must be with insurers
+1488 qualified and doing business in the state. The management
+1489 corporation must provide proof of insurance to the department.
+1490 The department and its employees and the state are exempt from
+1491 and are not liable for any sum of money which represents a
+1492 deductible, which sums shall be the sole responsibility of the
+1493 management corporation. Violation of this subparagraph shall be
+1494 grounds for terminating the contract.
+1495 6. Payment by the management corporation, out of its
+1496 allocated budget, to the department of all costs of
+1497 representation by the board counsel, including salary and
+1498 benefits, travel, and any other compensation traditionally paid
+1499 by the department to other board counsel.
+1500 7. Payment by the management corporation, out of its
+Page 60 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1501 allocated budget, to the department of all costs incurred by the
+1502 management corporation or the board for the Division of
+1503 Administrative Hearings of the Department of Management Services
+1504 and any other cost for utilization of these state services.
+1505 8. Payment by the management corporation, out of its
+1506 allocated budget, to the department of reasonable costs
+1507 associated with the contract monitor.
+1508 (k) Provide for an annual financial audit of its financial
+1509 accounts and records by an independent certified public
+1510 accountant. The annual audit report shall include a management
+1511 letter in accordance with s. 11.45 and a detailed supplemental
+1512 schedule of expenditures for each expenditure category. The
+1513 annual audit report must be submitted to the board, the
+1514 department, and the Auditor General for review.
+1515 (l) Provide for persons not employed by the corporation
+1516 who are charged with the responsibility of receiving and
+1517 depositing fee and fine revenues to have a faithful performance
+1518 bond in such an amount and according to such terms as shall be
+1519 determined in the contract.
+1520 (m) Submit to the secretary, the board, and the
+1521 Legislature, on or before October 1 of each year, a report on
+1522 the status of the corporation which includes, but is not limited
+1523 to, information concerning the programs and funds that have been
+1524 transferred to the corporation. The report must include: the
+1525 number of license applications received; the number approved and
+Page 61 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1526 denied and the number of licenses issued; the number of
+1527 examinations administered and the number of applicants who
+1528 passed or failed the examination; the number of complaints
+1529 received; the number determined to be legally sufficient; the
+1530 number dismissed; the number determined to have probable cause;
+1531 the number of administrative complaints issued and the status of
+1532 the complaints; and the number and nature of disciplinary
+1533 actions taken by the board.
+1534 (n) Develop and submit to the department, performance
+1535 standards and measurable outcomes for the board to adopt by rule
+1536 in order to facilitate efficient and cost-effective regulation.
+1537 Section 38. For the purpose of incorporating the amendment
+1538 made by this act to section 768.28, Florida Statutes, in a
+1539 reference thereto, paragraph (b) of subsection (11) of section
+1540 472.006, Florida Statutes, is reenacted to read:
+1541 472.006 Department; powers and duties.—The department
+1542 shall:
+1543 (11) Provide legal counsel for the board by contracting
+1544 with the Department of Legal Affairs, by retaining private
+1545 counsel pursuant to s. 287.059, or by providing department staff
+1546 counsel. The board shall periodically review and evaluate the
+1547 services provided by its board counsel. Fees and costs of such
+1548 counsel shall be paid from the General Inspection Trust Fund,
+1549 subject to ss. 215.37 and 472.011. All contracts for independent
+1550 legal counsel must provide for periodic review and evaluation by
+Page 62 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1551 the board and the department of services provided.
+1552 (b) Any person retained by the department under contract
+1553 to review materials, make site visits, or provide expert
+1554 testimony regarding any complaint or application filed with the
+1555 department relating to the practice of surveying and mapping
+1556 shall be considered an agent of the department in determining
+1557 the state insurance coverage and sovereign immunity protection
+1558 applicability of ss. 284.31 and 768.28.
+1559 Section 39. For the purpose of incorporating the amendment
+1560 made by this act to section 768.28, Florida Statutes, in a
+1561 reference thereto, subsection (7) of section 497.167, Florida
+1562 Statutes, is reenacted to read:
+1563 497.167 Administrative matters.—
+1564 (7) Any person retained by the department under contract
+1565 to review materials, make site visits, or provide expert
+1566 testimony regarding any complaint or application filed with the
+1567 department, relating to regulation under this chapter, shall be
+1568 considered an agent of the department in determining the state
+1569 insurance coverage and sovereign immunity protection
+1570 applicability of ss. 284.31 and 768.28.
+1571 Section 40. For the purpose of incorporating the amendment
+1572 made by this act to section 768.28, Florida Statutes, in a
+1573 reference thereto, subsection (2) of section 513.118, Florida
+1574 Statutes, is reenacted to read:
+1575 513.118 Conduct on premises; refusal of service.—
+Page 63 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1576 (2) The operator of a recreational vehicle park may
+1577 request that a transient guest or visitor who violates
+1578 subsection (1) leave the premises immediately. A person who
+1579 refuses to leave the premises commits the offense of trespass as
+1580 provided in s. 810.08, and the operator may call a law
+1581 enforcement officer to have the person and his or her property
+1582 removed under the supervision of the officer. A law enforcement
+1583 officer is not liable for any claim involving the removal of the
+1584 person or property from the recreational vehicle park under this
+1585 section, except as provided in s. 768.28. If conditions do not
+1586 allow for immediate removal of the person's property, he or she
+1587 may arrange a reasonable time, not to exceed 48 hours, with the
+1588 operator to come remove the property, accompanied by a law
+1589 enforcement officer.
+1590 Section 41. For the purpose of incorporating the amendment
+1591 made by this act to section 768.28, Florida Statutes, in a
+1592 reference thereto, subsection (1) of section 548.046, Florida
+1593 Statutes, is reenacted to read:
+1594 548.046 Physician's attendance at match; examinations;
+1595 cancellation of match.—
+1596 (1) The commission, or the commission representative,
+1597 shall assign to each match at least one physician who shall
+1598 observe the physical condition of the participants and advise
+1599 the commissioner or commission representative in charge and the
+1600 referee of the participants' conditions before, during, and
+Page 64 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1601 after the match. The commission shall establish a schedule of
+1602 fees for the physician's services. The physician's fee shall be
+1603 paid by the promoter of the match attended by the physician. The
+1604 physician shall be considered an agent of the commission in
+1605 determining the state insurance coverage and sovereign immunity
+1606 protection applicability of ss. 284.31 and 768.28.
+1607 Section 42. For the purpose of incorporating the amendment
+1608 made by this act to section 768.28, Florida Statutes, in a
+1609 reference thereto, subsection (8) of section 556.106, Florida
+1610 Statutes, is reenacted to read:
+1611 556.106 Liability of the member operator, excavator, and
+1612 system.—
+1613 (8) Any liability of the state, its agencies, or its
+1614 subdivisions which arises out of this chapter is subject to the
+1615 provisions of s. 768.28.
+1616 Section 43. For the purpose of incorporating the amendment
+1617 made by this act to section 768.28, Florida Statutes, in a
+1618 reference thereto, paragraph (e) of subsection (4) of section
+1619 589.19, Florida Statutes, is reenacted to read:
+1620 589.19 Creation of certain state forests; naming of
+1621 certain state forests; Operation Outdoor Freedom Program.—
+1622 (4)
+1623 (e)1. A private landowner who provides land for
+1624 designation and use as an Operation Outdoor Freedom Program
+1625 hunting site shall have limited liability pursuant to s.
+Page 65 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1626 375.251.
+1627 2. A private landowner who consents to the designation and
+1628 use of land as part of the Operation Outdoor Freedom Program
+1629 without compensation shall be considered a volunteer, as defined
+1630 in s. 110.501, and shall be covered by state liability
+1631 protection pursuant to s. 768.28, including s. 768.28(9).
+1632 3. This subsection does not:
+1633 a. Relieve any person of liability that would otherwise
+1634 exist for deliberate, willful, or malicious injury to persons or
+1635 property.
+1636 b. Create or increase the liability of any person.
+1637 Section 44. For the purpose of incorporating the amendment
+1638 made by this act to section 768.28, Florida Statutes, in a
+1639 reference thereto, subsections (3) and (4) of section 627.7491,
+1640 Florida Statutes, are reenacted to read:
+1641 627.7491 Official law enforcement vehicles; motor vehicle
+1642 insurance requirements.—
+1643 (3) Any suit or action brought or maintained against an
+1644 employing agency for damages arising out of tort pursuant to
+1645 this section, including, without limitation, any claim arising
+1646 upon account of an act causing loss of property, personal
+1647 injury, or death, shall be subject to the limitations provided
+1648 in s. 768.28(5).
+1649 (4) The requirements of this section may be met by any
+1650 method authorized by s. 768.28(16).
+Page 66 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1651 Section 45. For the purpose of incorporating the amendment
+1652 made by this act to section 768.28, Florida Statutes, in a
+1653 reference thereto, paragraph (c) of subsection (2) of section
+1654 723.0611, Florida Statutes, is reenacted to read:
+1655 723.0611 Florida Mobile Home Relocation Corporation.—
+1656 (2)
+1657 (c) The corporation shall, for purposes of s. 768.28, be
+1658 considered an agency of the state. Agents or employees of the
+1659 corporation, members of the board of directors of the
+1660 corporation, or representatives of the Division of Florida
+1661 Condominiums, Timeshares, and Mobile Homes shall be considered
+1662 officers, employees, or agents of the state, and actions against
+1663 them and the corporation shall be governed by s. 768.28.
+1664 Section 46. For the purpose of incorporating the amendment
+1665 made by this act to section 768.28, Florida Statutes, in a
+1666 reference thereto, subsection (5) of section 760.11, Florida
+1667 Statutes, is reenacted to read:
+1668 760.11 Administrative and civil remedies; construction.—
+1669 (5) In any civil action brought under this section, the
+1670 court may issue an order prohibiting the discriminatory practice
+1671 and providing affirmative relief from the effects of the
+1672 practice, including back pay. The court may also award
+1673 compensatory damages, including, but not limited to, damages for
+1674 mental anguish, loss of dignity, and any other intangible
+1675 injuries, and punitive damages. Sections 768.72 and 768.73 do
+Page 67 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1676 not apply to this section. The judgment for the total amount of
+1677 punitive damages awarded under this section to an aggrieved
+1678 person shall not exceed $100,000. In any action or proceeding
+1679 under this subsection, the court, in its discretion, may allow
+1680 the prevailing party a reasonable attorney fee as part of the
+1681 costs. It is the intent of the Legislature that this provision
+1682 for attorney fees be interpreted in a manner consistent with
+1683 federal case law involving a Title VII action. The right to
+1684 trial by jury is preserved in any such private right of action
+1685 in which the aggrieved person is seeking compensatory or
+1686 punitive damages, and any party may demand a trial by jury. The
+1687 commission's determination of reasonable cause is not admissible
+1688 into evidence in any civil proceeding, including any hearing or
+1689 trial, except to establish for the court the right to maintain
+1690 the private right of action. A civil action brought under this
+1691 section shall be commenced no later than 1 year after the date
+1692 of determination of reasonable cause by the commission or the
+1693 issuance of a Notice of Right to Sue by the Equal Employment
+1694 Opportunity Commission, whichever is earlier. If a determination
+1695 of reasonable cause is not made by the commission or a Notice of
+1696 Right to Sue is not issued by the Equal Employment Opportunity
+1697 Commission within 180 days after the filing of the complaint, a
+1698 civil action brought under this section may be commenced no
+1699 later than 18 months after the filing of the complaint. The
+1700 commencement of such action shall divest the commission of
+Page 68 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1701 jurisdiction of the complaint, except that the commission may
+1702 intervene in the civil action as a matter of right.
+1703 Notwithstanding the above, the state and its agencies and
+1704 subdivisions shall not be liable for punitive damages. The total
+1705 amount of recovery against the state and its agencies and
+1706 subdivisions shall not exceed the limitation as set forth in s.
+1707 768.28(5).
+1708 Section 47. For the purpose of incorporating the amendment
+1709 made by this act to section 768.28, Florida Statutes, in a
+1710 reference thereto, subsection (4) of section 766.1115, Florida
+1711 Statutes, is reenacted to read:
+1712 766.1115 Health care providers; creation of agency
+1713 relationship with governmental contractors.—
+1714 (4) CONTRACT REQUIREMENTS.—A health care provider that
+1715 executes a contract with a governmental contractor to deliver
+1716 health care services on or after April 17, 1992, as an agent of
+1717 the governmental contractor is an agent for purposes of s.
+1718 768.28(9), while acting within the scope of duties under the
+1719 contract, if the contract complies with the requirements of this
+1720 section and regardless of whether the individual treated is
+1721 later found to be ineligible. A health care provider shall
+1722 continue to be an agent for purposes of s. 768.28(9) for 30 days
+1723 after a determination of ineligibility to allow for treatment
+1724 until the individual transitions to treatment by another health
+1725 care provider. A health care provider under contract with the
+Page 69 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1726 state may not be named as a defendant in any action arising out
+1727 of medical care or treatment provided on or after April 17,
+1728 1992, under contracts entered into under this section. The
+1729 contract must provide that:
+1730 (a) The right of dismissal or termination of any health
+1731 care provider delivering services under the contract is retained
+1732 by the governmental contractor.
+1733 (b) The governmental contractor has access to the patient
+1734 records of any health care provider delivering services under
+1735 the contract.
+1736 (c) Adverse incidents and information on treatment
+1737 outcomes must be reported by any health care provider to the
+1738 governmental contractor if the incidents and information pertain
+1739 to a patient treated under the contract. The health care
+1740 provider shall submit the reports required by s. 395.0197. If an
+1741 incident involves a professional licensed by the Department of
+1742 Health or a facility licensed by the Agency for Health Care
+1743 Administration, the governmental contractor shall submit such
+1744 incident reports to the appropriate department or agency, which
+1745 shall review each incident and determine whether it involves
+1746 conduct by the licensee that is subject to disciplinary action.
+1747 All patient medical records and any identifying information
+1748 contained in adverse incident reports and treatment outcomes
+1749 which are obtained by governmental entities under this paragraph
+1750 are confidential and exempt from the provisions of s. 119.07(1)
+Page 70 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1751 and s. 24(a), Art. I of the State Constitution.
+1752 (d) Patient selection and initial referral must be made by
+1753 the governmental contractor or the provider. Patients may not be
+1754 transferred to the provider based on a violation of the
+1755 antidumping provisions of the Omnibus Budget Reconciliation Act
+1756 of 1989, the Omnibus Budget Reconciliation Act of 1990, or
+1757 chapter 395.
+1758 (e) If emergency care is required, the patient need not be
+1759 referred before receiving treatment, but must be referred within
+1760 48 hours after treatment is commenced or within 48 hours after
+1761 the patient has the mental capacity to consent to treatment,
+1762 whichever occurs later.
+1763 (f) The provider is subject to supervision and regular
+1764 inspection by the governmental contractor.
+1765 (g) As an agent of the governmental contractor for
+1766 purposes of s. 768.28(9), while acting within the scope of
+1767 duties under the contract, a health care provider licensed under
+1768 chapter 466 may allow a patient, or a parent or guardian of the
+1769 patient, to voluntarily contribute a monetary amount to cover
+1770 costs of dental laboratory work related to the services provided
+1771 to the patient. This contribution may not exceed the actual cost
+1772 of the dental laboratory charges.
+1773
+1774 A governmental contractor that is also a health care provider is
+1775 not required to enter into a contract under this section with
+Page 71 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1776 respect to the health care services delivered by its employees.
+1777 Section 48. For the purpose of incorporating the amendment
+1778 made by this act to section 768.28, Florida Statutes, in a
+1779 reference thereto, subsection (2) of section 766.112, Florida
+1780 Statutes, is reenacted to read:
+1781 766.112 Comparative fault.—
+1782 (2) In an action for damages for personal injury or
+1783 wrongful death arising out of medical negligence, whether in
+1784 contract or tort, when an apportionment of damages pursuant to
+1785 s. 768.81 is attributed to a board of trustees of a state
+1786 university, the court shall enter judgment against the board of
+1787 trustees on the basis of the board's percentage of fault and not
+1788 on the basis of the doctrine of joint and several liability. The
+1789 sole remedy available to a claimant to collect a judgment or
+1790 settlement against a board of trustees, subject to the
+1791 provisions of this subsection, shall be pursuant to s. 768.28.
+1792 Section 49. For the purpose of incorporating the amendment
+1793 made by this act to section 768.28, Florida Statutes, in a
+1794 reference thereto, subsection (3) of section 768.1355, Florida
+1795 Statutes, is reenacted to read:
+1796 768.1355 Florida Volunteer Protection Act.—
+1797 (3) Members of elected or appointed boards, councils, and
+1798 commissions of the state, counties, municipalities, authorities,
+1799 and special districts shall incur no civil liability and shall
+1800 have immunity from suit as provided in s. 768.28 for acts or
+Page 72 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1801 omissions by members relating to members' conduct of their
+1802 official duties. It is the intent of the Legislature to
+1803 encourage our best and brightest people to serve on elected and
+1804 appointed boards, councils, and commissions.
+1805 Section 50. For the purpose of incorporating the amendment
+1806 made by this act to section 768.28, Florida Statutes, in a
+1807 reference thereto, subsection (7) of section 768.1382, Florida
+1808 Statutes, is reenacted to read:
+1809 768.1382 Streetlights, security lights, and other similar
+1810 illumination; limitation on liability.—
+1811 (7) In the event that there is any conflict between this
+1812 section and s. 768.81, or any other section of the Florida
+1813 Statutes, this section shall control. Further, nothing in this
+1814 section shall impact or waive any provision of s. 768.28.
+1815 Section 51. For the purpose of incorporating the amendment
+1816 made by this act to section 768.28, Florida Statutes, in a
+1817 reference thereto, subsection (4) of section 768.295, Florida
+1818 Statutes, is reenacted to read:
+1819 768.295 Strategic Lawsuits Against Public Participation
+1820 (SLAPP) prohibited.—
+1821 (4) A person or entity sued by a governmental entity or
+1822 another person in violation of this section has a right to an
+1823 expeditious resolution of a claim that the suit is in violation
+1824 of this section. A person or entity may move the court for an
+1825 order dismissing the action or granting final judgment in favor
+Page 73 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1826 of that person or entity. The person or entity may file a motion
+1827 for summary judgment, together with supplemental affidavits,
+1828 seeking a determination that the claimant's or governmental
+1829 entity's lawsuit has been brought in violation of this section.
+1830 The claimant or governmental entity shall thereafter file a
+1831 response and any supplemental affidavits. As soon as
+1832 practicable, the court shall set a hearing on the motion, which
+1833 shall be held at the earliest possible time after the filing of
+1834 the claimant's or governmental entity's response. The court may
+1835 award, subject to the limitations in s. 768.28, the party sued
+1836 by a governmental entity actual damages arising from a
+1837 governmental entity's violation of this section. The court shall
+1838 award the prevailing party reasonable attorney fees and costs
+1839 incurred in connection with a claim that an action was filed in
+1840 violation of this section.
+1841 Section 52. For the purpose of incorporating the amendment
+1842 made by this act to section 768.28, Florida Statutes, in a
+1843 reference thereto, section 946.5026, Florida Statutes, is
+1844 reenacted to read:
+1845 946.5026 Sovereign immunity in tort actions.—The
+1846 provisions of s. 768.28 shall be applicable to the corporation
+1847 established under this part, which is deemed to be a corporation
+1848 primarily acting as an instrumentality of the state.
+1849 Section 53. For the purpose of incorporating the amendment
+1850 made by this act to section 768.28, Florida Statutes, in a
+Page 74 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1851 reference thereto, subsection (3) of section 946.514, Florida
+1852 Statutes, is reenacted to read:
+1853 946.514 Civil rights of inmates; inmates not state
+1854 employees; liability of corporation for inmate injuries.—
+1855 (3) The corporation is liable for inmate injury to the
+1856 extent specified in s. 768.28; however, the members of the board
+1857 of directors are not individually liable to any inmate for any
+1858 injury sustained in any correctional work program operated by
+1859 the corporation.
+1860 Section 54. For the purpose of incorporating the amendment
+1861 made by this act to section 768.28, Florida Statutes, in a
+1862 reference thereto, subsection (8) of section 961.06, Florida
+1863 Statutes, is reenacted to read:
+1864 961.06 Compensation for wrongful incarceration.—
+1865 (8) Any payment made under this act does not constitute a
+1866 waiver of any defense of sovereign immunity or an increase in
+1867 the limits of liability on behalf of the state or any person
+1868 subject to s. 768.28 or any other law.
+1869 Section 55. For the purpose of incorporating the amendment
+1870 made by this act to section 768.28, Florida Statutes, in a
+1871 reference thereto, subsection (3) of section 984.09, Florida
+1872 Statutes, is reenacted to read:
+1873 984.09 Punishment for contempt of court; alternative
+1874 sanctions.—
+1875 (3) ALTERNATIVE SANCTIONS.—Upon determining that a child
+Page 75 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1876 has committed direct contempt of court or indirect contempt of a
+1877 valid court order, the court may immediately request the circuit
+1878 alternative sanctions coordinator to recommend the most
+1879 appropriate available alternative sanction and shall order the
+1880 child to perform up to 50 hours of community service or a
+1881 similar alternative sanction, unless an alternative sanction is
+1882 unavailable or inappropriate, or unless the child has failed to
+1883 comply with a prior alternative sanction. Alternative contempt
+1884 sanctions may be provided by local industry or by any nonprofit
+1885 organization or any public or private business or service entity
+1886 that has entered into a contract with the department to act as
+1887 an agent of the state to provide voluntary supervision of
+1888 children on behalf of the state in exchange for the labor of
+1889 children and limited immunity in accordance with s. 768.28(11).
+1890 Section 56. For the purpose of incorporating the amendment
+1891 made by this act to section 768.28, Florida Statutes, in a
+1892 reference thereto, paragraph (h) of subsection (12) of section
+1893 1002.33, Florida Statutes, is reenacted to read:
+1894 1002.33 Charter schools.—
+1895 (12) EMPLOYEES OF CHARTER SCHOOLS.—
+1896 (h) For the purposes of tort liability, the charter
+1897 school, including its governing body and employees, shall be
+1898 governed by s. 768.28. This paragraph does not include any for-
+1899 profit entity contracted by the charter school or its governing
+1900 body.
+Page 76 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1901 Section 57. For the purpose of incorporating the amendment
+1902 made by this act to section 768.28, Florida Statutes, in a
+1903 reference thereto, paragraph (b) of subsection (6) of section
+1904 1002.333, Florida Statutes, is reenacted to read:
+1905 1002.333 Persistently low-performing schools.—
+1906 (6) STATUTORY AUTHORITY.—
+1907 (b) For the purposes of tort liability, the hope operator,
+1908 the school of hope, and its employees or agents shall be
+1909 governed by s. 768.28. The sponsor shall not be liable for civil
+1910 damages under state law for the employment actions or personal
+1911 injury, property damage, or death resulting from an act or
+1912 omission of a hope operator, the school of hope, or its
+1913 employees or agents. This paragraph does not include any for-
+1914 profit entity contracted by the charter school or its governing
+1915 body.
+1916 Section 58. For the purpose of incorporating the amendment
+1917 made by this act to section 768.28, Florida Statutes, in a
+1918 reference thereto, subsection (17) of section 1002.34, Florida
+1919 Statutes, is reenacted to read:
+1920 1002.34 Charter technical career centers.—
+1921 (17) IMMUNITY.—For the purposes of tort liability, the
+1922 governing body and employees of a center are governed by s.
+1923 768.28.
+1924 Section 59. For the purpose of incorporating the amendment
+1925 made by this act to section 768.28, Florida Statutes, in a
+Page 77 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1926 reference thereto, subsection (2) of section 1002.37, Florida
+1927 Statutes, is reenacted to read:
+1928 1002.37 The Florida Virtual School.—
+1929 (2) The Florida Virtual School shall be governed by a
+1930 board of trustees consisting of seven members appointed by the
+1931 Governor to 4-year staggered terms. The board of trustees shall
+1932 be a public agency entitled to sovereign immunity pursuant to s.
+1933 768.28, and board members shall be public officers who shall
+1934 bear fiduciary responsibility for the Florida Virtual School.
+1935 The board of trustees shall have the following powers and
+1936 duties:
+1937 (a)1. The board of trustees shall meet at least 4 times
+1938 each year, upon the call of the board chair, at the request of a
+1939 majority of the board membership, or at the request of the
+1940 president and chief executive officer of the Florida Virtual
+1941 School.
+1942 2. The fiscal year for the Florida Virtual School shall be
+1943 the state fiscal year as provided in s. 216.011(1)(q).
+1944 (b) The board of trustees shall be responsible for the
+1945 Florida Virtual School's development of a state-of-the-art
+1946 technology-based education delivery system that is cost-
+1947 effective, educationally sound, marketable, and capable of
+1948 sustaining a self-sufficient delivery system through the Florida
+1949 Education Finance Program and other supplemental funding
+1950 sources.
+Page 78 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1951 (c) The board of trustees shall aggressively seek avenues
+1952 to generate revenue to support its future endeavors and shall
+1953 enter into agreements with distance learning providers. The
+1954 board of trustees may acquire, enjoy, use, and dispose of
+1955 patents, copyrights, and trademarks and any licenses and other
+1956 rights or interests thereunder or therein. Ownership of all such
+1957 patents, copyrights, trademarks, licenses, and rights or
+1958 interests thereunder or therein shall vest in the state, with
+1959 the board of trustees having full right of use and full right to
+1960 retain the revenues derived therefrom. Any funds realized from
+1961 patents, copyrights, trademarks, or licenses shall be considered
+1962 internal funds. Such funds shall be used to support the school's
+1963 mission and its marketing, research, and development activities
+1964 in order to improve courseware and services to its students.
+1965 (d) The board of trustees shall be responsible for the
+1966 administration and control of all local school funds derived
+1967 from all activities or sources and shall prescribe the
+1968 principles and procedures to be followed in administering these
+1969 funds.
+1970 (e) The Florida Virtual School may accrue supplemental
+1971 revenue from direct-support organizations and supplemental
+1972 support organizations, which include, but are not limited to,
+1973 alumni associations, foundations, parent-teacher associations,
+1974 and booster associations. The governing body of each direct-
+1975 support and supplemental support organization shall recommend
+Page 79 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+1976 the expenditure of moneys collected by the organization for the
+1977 benefit of the school. Such expenditures shall be contingent
+1978 upon the review and approval of the president and chief
+1979 executive officer of the Florida Virtual School or authorized
+1980 designees.
+1981 (f) In accordance with law and rules of the State Board of
+1982 Education, the board of trustees shall administer and maintain
+1983 personnel programs for all employees of the board of trustees
+1984 and the Florida Virtual School. The board of trustees may adopt
+1985 policies related to the appointment, employment, and removal of
+1986 personnel.
+1987 1. The board of trustees shall determine the compensation,
+1988 including salaries and fringe benefits, and other conditions of
+1989 employment for such personnel.
+1990 2. The board of trustees may establish and maintain a
+1991 personnel loan or exchange program by which persons employed by
+1992 the board of trustees for the Florida Virtual School as
+1993 administrative and instructional staff may be loaned to, or
+1994 exchanged with persons employed in like capacities by, public
+1995 agencies either within or without this state, or by private
+1996 industry. With respect to public agency employees, the program
+1997 authorized by this subparagraph shall be consistent with the
+1998 requirements of part II of chapter 112. The salary and benefits
+1999 of board of trustees personnel participating in the loan or
+2000 exchange program shall be continued during the period of time
+Page 80 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2001 they participate in a loan or exchange program, and such
+2002 personnel shall be deemed to have no break in creditable or
+2003 continuous service or employment during such time. The salary
+2004 and benefits of persons participating in the personnel loan or
+2005 exchange program who are employed by public agencies or private
+2006 industry shall be paid by the originating employers of those
+2007 participants, and such personnel shall be deemed to have no
+2008 break in creditable or continuous service or employment during
+2009 such time.
+2010 3. The employment of all Florida Virtual School
+2011 instructional personnel or administrative personnel, as those
+2012 terms are defined in s. 1012.01(2) and (3), respectively, shall
+2013 be subject to policies of the board of trustees relative to
+2014 certification, tenure, leaves of absence, sabbaticals,
+2015 remuneration, and such other conditions of employment as the
+2016 board of trustees deems necessary and proper, not inconsistent
+2017 with law.
+2018 4. Each person employed by the board of trustees in an
+2019 administrative or instructional capacity with the Florida
+2020 Virtual School shall be entitled to a contract as provided by
+2021 policies of the board of trustees.
+2022 5. All employees except temporary, seasonal, and student
+2023 employees must be state employees for the purpose of being
+2024 eligible to participate in the Florida Retirement System and
+2025 receive benefits. The classification and pay plan, including
+Page 81 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2026 terminal leave and other benefits, and any amendments thereto,
+2027 shall be subject to review and approval by the Department of
+2028 Management Services and the Executive Office of the Governor
+2029 prior to adoption.
+2030 (g) The board of trustees shall establish and distribute
+2031 to all school districts and high schools in the state procedures
+2032 for enrollment of students in courses offered by the Florida
+2033 Virtual School.
+2034 (h) The board of trustees shall establish criteria
+2035 defining the elements of an approved franchise. The board of
+2036 trustees may enter into contracts and franchise agreements with
+2037 Florida district school boards and other public and private
+2038 entities and governmental agencies and may establish the terms
+2039 and conditions governing such contracts or agreements.
+2040 (i) The board of trustees shall submit to the State Board
+2041 of Education both forecasted and actual enrollments and credit
+2042 completions for the Florida Virtual School, according to
+2043 procedures established by the State Board of Education. At a
+2044 minimum, such procedures must include the number of public,
+2045 private, and home education students served by program and by
+2046 county of residence.
+2047 (j) The board of trustees shall provide for the content
+2048 and custody of student and employee personnel records. Student
+2049 records shall be subject to the provisions of s. 1002.22.
+2050 Employee records shall be subject to the provisions of s.
+Page 82 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2051 1012.31.
+2052 (k) The financial records and accounts of the Florida
+2053 Virtual School shall be maintained under the direction of the
+2054 board of trustees and under rules adopted by the State Board of
+2055 Education for the uniform system of financial records and
+2056 accounts for the schools of the state.
+2057
+2058 The Governor shall designate the initial chair of the board of
+2059 trustees to serve a term of 4 years. Members of the board of
+2060 trustees shall serve without compensation, but may be reimbursed
+2061 for per diem and travel expenses pursuant to s. 112.061. The
+2062 board of trustees shall be a body corporate with all the powers
+2063 of a body corporate and such authority as is needed for the
+2064 proper operation and improvement of the Florida Virtual School.
+2065 The board of trustees is specifically authorized to adopt
+2066 policies consistent with law and rules of the State Board of
+2067 Education related to governance, personnel, budget and finance,
+2068 administration, programs, curriculum and instruction, travel and
+2069 purchasing, technology, students, contracts and grants, and
+2070 property as necessary for optimal, efficient operation of the
+2071 Florida Virtual School. Tangible personal property owned by the
+2072 board of trustees shall be subject to the provisions of chapter
+2073 273.
+2074 Section 60. For the purpose of incorporating the amendment
+2075 made by this act to section 768.28, Florida Statutes, in a
+Page 83 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2076 reference thereto, paragraph (l) of subsection (3) of section
+2077 1002.55, Florida Statutes, is reenacted to read:
+2078 1002.55 School-year prekindergarten program delivered by
+2079 private prekindergarten providers.—
+2080 (3) To be eligible to deliver the prekindergarten program,
+2081 a private prekindergarten provider must meet each of the
+2082 following requirements:
+2083 (l) Notwithstanding paragraph (j), for a private
+2084 prekindergarten provider that is a state agency or a subdivision
+2085 thereof, as defined in s. 768.28(2), the provider must agree to
+2086 notify the coalition of any additional liability coverage
+2087 maintained by the provider in addition to that otherwise
+2088 established under s. 768.28. The provider shall indemnify the
+2089 coalition to the extent permitted by s. 768.28. Notwithstanding
+2090 paragraph (j), for a child development program that is
+2091 accredited by a national accrediting body and operates on a
+2092 military installation that is certified by the United States
+2093 Department of Defense, the provider may demonstrate liability
+2094 coverage by affirming that it is subject to the Federal Tort
+2095 Claims Act, 28 U.S.C. ss. 2671 et seq.
+2096 Section 61. For the purpose of incorporating the amendment
+2097 made by this act to section 768.28, Florida Statutes, in a
+2098 reference thereto, subsection (10) of section 1002.83, Florida
+2099 Statutes, is reenacted to read:
+2100 1002.83 Early learning coalitions.—
+Page 84 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2101 (10) For purposes of tort liability, each member or
+2102 employee of an early learning coalition shall be governed by s.
+2103 768.28.
+2104 Section 62. For the purpose of incorporating the amendment
+2105 made by this act to section 768.28, Florida Statutes, in a
+2106 reference thereto, paragraph (p) of subsection (1) of section
+2107 1002.88, Florida Statutes, is reenacted to read:
+2108 1002.88 School readiness program provider standards;
+2109 eligibility to deliver the school readiness program.—
+2110 (1) To be eligible to deliver the school readiness
+2111 program, a school readiness program provider must:
+2112 (p) Notwithstanding paragraph (m), for a provider that is
+2113 a state agency or a subdivision thereof, as defined in s.
+2114 768.28(2), agree to notify the coalition of any additional
+2115 liability coverage maintained by the provider in addition to
+2116 that otherwise established under s. 768.28. The provider shall
+2117 indemnify the coalition to the extent permitted by s. 768.28.
+2118 Notwithstanding paragraph (m), for a child development program
+2119 that is accredited by a national accrediting body and operates
+2120 on a military installation that is certified by the United
+2121 States Department of Defense, the provider may demonstrate
+2122 liability coverage by affirming that it is subject to the
+2123 Federal Tort Claims Act, 28 U.S.C. ss. 2671 et seq.
+2124 Section 63. For the purpose of incorporating the amendment
+2125 made by this act to section 768.28, Florida Statutes, in a
+Page 85 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2126 reference thereto, subsection (1) of section 1006.24, Florida
+2127 Statutes, is reenacted to read:
+2128 1006.24 Tort liability; liability insurance.—
+2129 (1) Each district school board shall be liable for tort
+2130 claims arising out of any incident or occurrence involving a
+2131 school bus or other motor vehicle owned, maintained, operated,
+2132 or used by the district school board to transport persons, to
+2133 the same extent and in the same manner as the state or any of
+2134 its agencies or subdivisions is liable for tort claims under s.
+2135 768.28, except that the total liability to persons being
+2136 transported for all claims or judgments of such persons arising
+2137 out of the same incident or occurrence shall not exceed an
+2138 amount equal to $5,000 multiplied by the rated seating capacity
+2139 of the school bus or other vehicle, as determined by rules of
+2140 the State Board of Education, or $100,000, whichever is greater.
+2141 The provisions of s. 768.28 apply to all claims or actions
+2142 brought against district school boards, as authorized in this
+2143 subsection.
+2144 Section 64. For the purpose of incorporating the amendment
+2145 made by this act to section 768.28, Florida Statutes, in a
+2146 reference thereto, paragraph (b) of subsection (2) of section
+2147 1006.261, Florida Statutes, is reenacted to read:
+2148 1006.261 Use of school buses for public purposes.—
+2149 (2)
+2150 (b) For purposes of liability for negligence, state
+Page 86 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 33 2027
+2151 agencies or subdivisions as defined in s. 768.28(2) shall be
+2152 covered by s. 768.28. Every other corporation or organization
+2153 shall provide liability insurance coverage in the minimum
+2154 amounts of $100,000 on any claim or judgment and $200,000 on all
+2155 claims and judgments arising from the same incident or
+2156 occurrence.
+2157 Section 65. This act shall take effect October 1, 2027.
+Page 87 of 87
+CODING: Words stricken are deletions; words underlined are additions.
+hb33-00

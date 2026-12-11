@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - H 39 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 39 2027
+1 A bill to be entitled
+2 An act relating to Medicaid eligibility for medical
+3 assistance and related services; amending s. 409.904,
+4 F.S.; extending Medicaid eligibility for specified
+5 low-income persons; providing an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Florida:
+8
+9 Section 1. Subsection (13) is added to section 409.904,
+10 Florida Statutes, to read:
+11 409.904 Optional payments for eligible persons.—The agency
+12 may make payments for medical assistance and related services on
+13 behalf of the following persons who are determined to be
+14 eligible subject to the income, assets, and categorical
+15 eligibility tests set forth in federal and state law. Payment on
+16 behalf of these Medicaid eligible persons is subject to the
+17 availability of moneys and any limitations established by the
+18 General Appropriations Act or chapter 216.
+19 (13) A person described in 42 U.S.C. s.
+20 1396a(a)(10)(A)(i)(VIII).
+21 Section 2. This act shall take effect July 1, 2027.
+Page 1 of 1
+CODING: Words stricken are deletions; words underlined are additions.
+hb39-00

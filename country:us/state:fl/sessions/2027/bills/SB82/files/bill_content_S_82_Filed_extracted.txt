@@ -1,0 +1,10 @@
+Title: Senate Bill 82 (2027) - The Florida Senate
+Official Title: 
+Source: versions - S 82 Filed
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Senate Bill 82 (2027) - The Florida Senate Florida Senate - 2027 SB 82 By Senator McClain 9-00062-27 202782__ Page 1 of 1 CODING : Words stricken are deletions; words underlined are additions. 1 A bill to be entitled 2 An act relating to registration of convicted felons; 3 amending s. 775.13, F.S.; increasing criminal 4 penalties for certain persons who fail to comply with 5 specified registration requirements; providing an 6 effective date. 7 8 Be It Enacted by the Legislature of the State of Florida: 9 10 Section 1. Subsection (5) of section 775.13, Florida 11 Statutes, is amended to read: 12 775.13 Registration of convicted felons, exemptions; 13 penalties.— 14 (5) The failure of any such convicted felon to comply with 15 this section: 16 (a) With regard to any felon not listed in paragraph (b), 17 constitutes a felony misdemeanor of the third second degree, 18 punishable as provided in s. 775.082 , or s. 775.083 , or s. 19 775.084 . 20 (b) With regard to any felon who has been found, pursuant 21 to s. 874.04, to have committed any offense for the purpose of 22 benefiting, promoting, or furthering the interests of a criminal 23 gang, constitutes a felony of the third degree, punishable as 24 provided in s. 775.082, s. 775.083, or s. 775.084. 25 Section 2. This act shall take effect October 1, 2027.

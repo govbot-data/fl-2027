@@ -1,0 +1,244 @@
+Title: 
+Official Title: 
+Source: versions - H 25 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+1 A bill to be entitled
+2 An act relating to acupuncture; amending s. 457.102,
+3 F.S.; revising and providing definitions; amending s.
+4 457.105, F.S.; revising licensure requirements;
+5 providing applicability; amending ss. 457.107 and
+6 457.116, F.S.; conforming provisions to changes made
+7 by the act; amending s. 457.1085, F.S.; removing
+8 obsolete provisions; providing an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Florida:
+11
+12 Section 1. Section 457.102, Florida Statutes, is amended
+13 to read:
+14 457.102 Definitions.—As used in this chapter:
+15 (1) "Acupuncture" means a form of primary health care,
+16 based on traditional Chinese medical concepts and modern Eastern
+17 oriental medical techniques, which that employs acupuncture
+18 diagnosis and treatment, as well as adjunctive therapies and
+19 diagnostic techniques, for the promotion, maintenance, and
+20 restoration of health and the prevention of disease. Acupuncture
+21 includes shall include, but is not be limited to, the insertion
+22 of acupuncture needles and the application of moxibustion to
+23 specific areas of the human body and the use of
+24 electroacupuncture, Qi Gong, Eastern oriental massage, herbal
+25 therapy, dietary guidelines, and other adjunctive therapies, as
+Page 1 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+26 defined by board rule.
+27 (2) "Acupuncturist" means any person licensed under as
+28 provided in this chapter to practice acupuncture as a primary
+29 health care provider.
+30 (3) "Board" means the Board of Acupuncture.
+31 (4)(5) "Department" means the Department of Health.
+32 (5) "Direct supervision" means the immediate onsite
+33 supervision of licensed massage therapists where the
+34 acupuncturist individually or jointly assumes legal liability
+35 for the supervised actions.
+36 (6) "Eastern Oriental medicine" means a practice that
+37 employs assessment, health history, physical examination, the
+38 use of acupuncture diagnosis and diagnostic techniques,
+39 electroacupuncture, Qi Gong, Eastern oriental massage, herbal
+40 therapy, dietary guidelines, acupoint injection, and other
+41 adjunctive therapies. For purposes of this subsection, the term
+42 "acupoint injection" means the injection of substances otherwise
+43 authorized under this chapter into acupuncture points as part of
+44 the practice of acupuncture.
+45 (7)(4) "License" means the document of authorization
+46 issued by the department for a person to engage in the practice
+47 of acupuncture.
+48 (8) "Practice of acupuncture" means to provide services
+49 that apply traditional Chinese medical concepts, anatomy and
+50 physiology, and modern Eastern medical techniques using
+Page 2 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+51 acupuncture and Eastern medicine, and the exercise of
+52 prescriptive rights to identify and evaluate and manage abnormal
+53 conditions, for the promotion, maintenance, and restoration of
+54 health. The term includes stimulation of points, areas of the
+55 body, and tissues using needles and devices, unless otherwise
+56 prohibited by state or federal law or rule. The term also
+57 includes the direct supervision of a licensed massage therapist
+58 who provides massage therapy services pursuant to a treatment
+59 plan established by the supervising acupuncturist.
+60 (9)(7) "Prescriptive rights" means the prescription,
+61 administration, and use of needles and devices, restricted
+62 devices, and prescription devices, and the recommendation for or
+63 ordering of, or administration of herbs, homeopathics, and other
+64 nutritional supplements in sterile form that are used in the
+65 practice of acupuncture and Eastern oriental medicine unless
+66 otherwise prohibited by state or federal law or regulation. For
+67 the purposes of this subsection, "herbs, homeopathics, and other
+68 nutritional supplements in sterile form" includes vitamins,
+69 minerals, lipids, sugars, carbohydrates, and amino acids. The
+70 term does not include ophthalmic or oral inhalation drugs in
+71 aqueous format, corticosteroids, antibiotics, vaccinations,
+72 botulinum toxin, controlled substances as defined in s. 893.02,
+73 medicinal drugs as defined in s. 465.003, or other medications
+74 not used for the practice of acupuncture.
+75 Section 2. Paragraphs (b), (c), and (d) of subsection (2)
+Page 3 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+76 of section 457.105, Florida Statutes, are amended, and paragraph
+77 (f) is added to that subsection, to read:
+78 457.105 Licensure qualifications and fees.—
+79 (2) A person may become licensed to practice acupuncture
+80 if the person applies to the department and meets all of the
+81 following criteria:
+82 (b) Has completed 60 college credits from an accredited
+83 postsecondary institution as a prerequisite to enrollment in an
+84 authorized 3-year course of study in acupuncture and oriental
+85 medicine, and has completed a 3-year course of study in
+86 acupuncture and oriental medicine, and effective July 31, 2001,
+87 a 4-year course of study in acupuncture and Eastern oriental
+88 medicine, which meets standards established by the board by
+89 rule, including which standards include, but are not limited to,
+90 successful completion of academic courses in Western anatomy,
+91 Western physiology, Western pathology, Western biomedical
+92 terminology, first aid, and cardiopulmonary resuscitation (CPR),
+93 and 60 hours of study in injection therapy. However, any person
+94 who enrolled in an authorized course of study in acupuncture
+95 before August 1, 1997, must have completed only a 2-year course
+96 of study which meets standards established by the board by rule,
+97 which standards must include, but are not limited to, successful
+98 completion of academic courses in western anatomy, western
+99 physiology, and western pathology.
+100 (c) Has successfully completed a board-approved national
+Page 4 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+101 examination and certification process or, meets the requirements
+102 for licensure by endorsement under s. 456.0145, or passes an
+103 examination administered by the department, which examination
+104 tests the applicant's competency and knowledge of the practice
+105 of acupuncture and oriental medicine. At the request of any
+106 applicant, traditional oriental nomenclature for the points must
+107 be used in the examination. The examination must include a
+108 practical examination of the knowledge and skills required to
+109 practice modern and traditional acupuncture and Eastern oriental
+110 medicine, covering diagnostic and treatment techniques and
+111 procedures.
+112 (d) Pays the required fees set by the board by rule not to
+113 exceed the following amounts:
+114 1. Examination fee: $500 plus the actual per applicant
+115 cost to the department for purchase of the written and practical
+116 portions of the examination from a national organization
+117 approved by the board.
+118 1.2. Application fee: $300.
+119 3. Reexamination fee: $500 plus the actual per applicant
+120 cost to the department for purchase of the written and practical
+121 portions of the examination from a national organization
+122 approved by the board.
+123 2.4. Initial biennial licensure fee: $400, if licensed in
+124 the first half of the biennium, and $200, if licensed in the
+125 second half of the biennium.
+Page 5 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+126 (f) This subsection does not prohibit an acupuncturist
+127 licensed in another state, the District of Columbia, or a
+128 possession or territory of the United States from performing
+129 acupuncture procedures or demonstrating equipment or supplies
+130 for educational purposes at a board-approved continuing
+131 education program.
+132 Section 3. Subsection (3) of section 457.107, Florida
+133 Statutes, is amended to read:
+134 457.107 Renewal of licenses; continuing education.—
+135 (3) The board shall prescribe by rule continuing education
+136 requirements of up to 30 hours biennially as a condition for
+137 renewal of a license. All education programs must be approved by
+138 the board and that contribute to the advancement, extension, or
+139 enhancement of professional skills and knowledge related to the
+140 practice of acupuncture, whether conducted by a nonprofit or
+141 profitmaking entity, are eligible for approval. The continuing
+142 professional education requirements must be in acupuncture or
+143 Eastern oriental medicine subjects, including, but not limited
+144 to, anatomy, biological sciences, adjunctive therapies,
+145 sanitation and sterilization, emergency protocols, and diseases,
+146 or practice management. The board may set a fee of up to $100
+147 for each continuing education provider. The licensee shall
+148 retain in his or her records the certificates of completion of
+149 continuing professional education requirements. All national and
+150 state acupuncture and Eastern oriental medicine organizations
+Page 6 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+151 and acupuncture and Eastern oriental medicine schools are
+152 approved to provide continuing professional education in
+153 accordance with this subsection.
+154 Section 4. Section 457.1085, Florida Statutes, is amended
+155 to read:
+156 457.1085 Infection control.—Prior to November 1, 1986, The
+157 board shall adopt rules relating to the prevention of infection,
+158 the safe disposal of any potentially infectious materials, and
+159 other requirements to protect the health, safety, and welfare of
+160 the public. Beginning October 1, 1997, All acupuncture needles
+161 that are to be used on a patient must be sterile and disposable,
+162 and each needle may be used only once.
+163 Section 5. Subsection (1) of section 457.116, Florida
+164 Statutes, is amended to read:
+165 457.116 Prohibited acts; penalty.—
+166 (1) A person may not:
+167 (a) Practice acupuncture unless the person is licensed
+168 under ss. 457.101-457.118;
+169 (b) Use, in connection with his or her name or place of
+170 business, any title or description of services which
+171 incorporates the words "acupuncture," "acupuncturist,"
+172 "certified acupuncturist," "licensed acupuncturist," "Eastern
+173 oriental medical practitioner"; the letters "L.Ac.," "R.Ac.,"
+174 "A.P.," or "D.O.M."; or any other words, letters, abbreviations,
+175 or insignia indicating or implying that he or she practices
+Page 7 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 25 2027
+176 acupuncture unless he or she is a holder of a valid license
+177 issued pursuant to ss. 457.101-457.118;
+178 (c) Present as his or her own the license of another;
+179 (d) Knowingly give false or forged evidence to the board
+180 or a member thereof;
+181 (e) Use or attempt to use a license that has been
+182 suspended, revoked, or placed on inactive or delinquent status;
+183 (f) Employ any person who is not licensed pursuant to ss.
+184 457.101-457.118 to engage in the practice of acupuncture; or
+185 (g) Conceal information relating to any violation of ss.
+186 457.101-457.118.
+187 Section 6. This act shall take effect July 1, 2027.
+Page 8 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb25-00

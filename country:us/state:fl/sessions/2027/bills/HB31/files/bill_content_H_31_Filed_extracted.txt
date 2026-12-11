@@ -1,0 +1,186 @@
+Title: 
+Official Title: 
+Source: versions - H 31 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+1 A bill to be entitled
+2 An act relating to registration of convicted felons;
+3 amending s. 775.13, F.S.; increasing criminal
+4 penalties for certain persons who fail to comply with
+5 specified registration requirements; amending s.
+6 895.02, F.S.; conforming a cross-reference; providing
+7 an effective date.
+8
+9 Be It Enacted by the Legislature of the State of Florida:
+10
+11 Section 1. Subsection (5) of section 775.13, Florida
+12 Statutes, is amended to read:
+13 775.13 Registration of convicted felons, exemptions;
+14 penalties.—
+15 (5) The failure of any such convicted felon to comply with
+16 this section:
+17 (a) With regard to any felon not listed in paragraph (b),
+18 constitutes a misdemeanor of the second degree, punishable as
+19 provided in s. 775.082 or s. 775.083.
+20 (b) With regard to any felon who has been found, pursuant
+21 to s. 874.04, to have committed any offense for the purpose of
+22 benefiting, promoting, or furthering the interests of a criminal
+23 gang, constitutes a felony of the third degree, punishable as
+24 provided in s. 775.082, s. 775.083, or s. 775.084.
+25 Section 2. Paragraph (a) of subsection (8) of section
+Page 1 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+26 895.02, Florida Statutes, is amended to read:
+27 895.02 Definitions.—As used in ss. 895.01-895.08, the
+28 term:
+29 (8) "Racketeering activity" means to commit, to attempt to
+30 commit, to conspire to commit, or to solicit, coerce, or
+31 intimidate another person to commit:
+32 (a) Any crime that is chargeable by petition, indictment,
+33 or information under the following provisions of the Florida
+34 Statutes:
+35 1. Section 104.155(2), relating to aiding or soliciting a
+36 noncitizen in voting.
+37 2. Section 104.185, s. 104.186, s. 104.187, or s. 104.188,
+38 relating to issue petition activities.
+39 3. Section 210.18, relating to evasion of payment of
+40 cigarette taxes.
+41 4. Section 316.1935, relating to fleeing or attempting to
+42 elude a law enforcement officer and aggravated fleeing or
+43 eluding.
+44 5. Chapter 379, relating to the illegal sale, purchase,
+45 collection, harvest, capture, or possession of wild animal life,
+46 freshwater aquatic life, or marine life, and related crimes.
+47 6. Section 403.727(3)(b), relating to environmental
+48 control.
+49 7. Section 409.920 or s. 409.9201, relating to Medicaid
+50 fraud.
+Page 2 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+51 8. Section 414.39, relating to public assistance fraud.
+52 9. Section 440.105 or s. 440.106, relating to workers'
+53 compensation.
+54 10. Section 443.071(4), relating to creation of a
+55 fictitious employer scheme to commit reemployment assistance
+56 fraud.
+57 11. Section 465.0161, relating to distribution of
+58 medicinal drugs without a permit as an Internet pharmacy.
+59 12. Section 499.0051, relating to crimes involving
+60 contraband, adulterated, or misbranded drugs.
+61 13. Part IV of chapter 501, relating to telemarketing.
+62 14. Chapter 517, relating to sale of securities and
+63 investor protection.
+64 15. Section 550.235 or s. 550.3551, relating to dogracing
+65 and horseracing.
+66 16. Chapter 550, relating to jai alai frontons.
+67 17. Section 551.109, relating to slot machine gaming.
+68 18. Chapter 552, relating to the manufacture,
+69 distribution, and use of explosives.
+70 19. Chapter 560, relating to money transmitters, if the
+71 violation is punishable as a felony.
+72 20. Chapter 562, relating to beverage law enforcement.
+73 21. Section 624.401, relating to transacting insurance
+74 without a certificate of authority, s. 624.437(4)(c)1., relating
+75 to operating an unauthorized multiple-employer welfare
+Page 3 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+76 arrangement, or s. 626.902(1)(b), relating to representing or
+77 aiding an unauthorized insurer.
+78 22. Section 655.50, relating to reports of currency
+79 transactions, when such violation is punishable as a felony.
+80 23. Chapter 687, relating to interest and usurious
+81 practices.
+82 24. Section 721.08, s. 721.09, or s. 721.13, relating to
+83 real estate timeshare plans.
+84 25. Section 775.13(5) 775.13(5)(b), relating to
+85 registration of a convicted felon, but only if such felon has
+86 been persons found, pursuant to s. 874.04, to have committed any
+87 offense for the purpose of benefiting, promoting, or furthering
+88 the interests of a criminal gang.
+89 26. Section 777.03, relating to commission of crimes by
+90 accessories after the fact.
+91 27. Chapter 782, relating to homicide.
+92 28. Chapter 784, relating to assault and battery.
+93 29. Chapter 787, relating to kidnapping, human smuggling,
+94 or human trafficking.
+95 30. Chapter 790, relating to weapons and firearms.
+96 31. Chapter 794, relating to sexual battery, but only if
+97 such crime was committed with the intent to benefit, promote, or
+98 further the interests of a criminal gang, or for the purpose of
+99 increasing a criminal gang member's own standing or position
+100 within a criminal gang.
+Page 4 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+101 32. Former s. 796.03, former s. 796.035, s. 796.04, s.
+102 796.05, or s. 796.07, relating to prostitution.
+103 33. Chapter 806, relating to arson and criminal mischief.
+104 34. Chapter 810, relating to burglary and trespass.
+105 35. Chapter 812, relating to theft, robbery, and related
+106 crimes.
+107 36. Chapter 815, relating to computer-related crimes.
+108 37. Chapter 817, relating to fraudulent practices, false
+109 pretenses, fraud generally, credit card crimes, and patient
+110 brokering.
+111 38. Chapter 825, relating to abuse, neglect, or
+112 exploitation of an elderly person or disabled adult.
+113 39. Section 827.071, relating to commercial sexual
+114 exploitation of children.
+115 40. Section 828.122, relating to fighting or baiting
+116 animals.
+117 41. Chapter 831, relating to forgery and counterfeiting.
+118 42. Chapter 832, relating to issuance of worthless checks
+119 and drafts.
+120 43. Section 836.05, relating to extortion.
+121 44. Chapter 837, relating to perjury.
+122 45. Chapter 838, relating to bribery and misuse of public
+123 office.
+124 46. Chapter 843, relating to obstruction of justice.
+125 47. Section 847.011, s. 847.012, s. 847.013, s. 847.06, or
+Page 5 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 31 2027
+126 s. 847.07, relating to obscene literature and profanity.
+127 48. Chapter 849, relating to gambling, lottery, gambling
+128 or gaming devices, slot machines, or any of the provisions
+129 within that chapter.
+130 49. Chapter 874, relating to criminal gangs.
+131 50. Chapter 893, relating to drug abuse prevention and
+132 control.
+133 51. Chapter 896, relating to offenses related to financial
+134 transactions.
+135 52. Sections 914.22 and 914.23, relating to tampering with
+136 or harassing a witness, victim, or informant, and retaliation
+137 against a witness, victim, or informant.
+138 53. Sections 918.12, 918.125, and 918.13, relating to
+139 tampering with or harassing court official, retaliating against
+140 court official, and tampering with evidence.
+141 Section 3. This act shall take effect October 1, 2027.
+Page 6 of 6
+CODING: Words stricken are deletions; words underlined are additions.
+hb31-00

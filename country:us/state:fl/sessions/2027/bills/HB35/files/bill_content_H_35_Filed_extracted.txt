@@ -1,0 +1,458 @@
+Title: 
+Official Title: 
+Source: versions - H 35 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+1 A bill to be entitled
+2 An act relating to education and workforce development
+3 for inmates; amending s. 334.044, F.S.; authorizing
+4 the Department of Transportation to expend certain
+5 funds for all workforce development programs, rather
+6 than only construction workforce development programs;
+7 authorizing the department to provide grants to
+8 specified private educational providers to use for
+9 certain certification and training opportunities;
+10 amending s. 334.62, F.S.; requiring the Florida
+11 Transportation Academy to create certification and
+12 training opportunities to include training for
+13 specified commercial driver licenses to certain
+14 inmates; requiring the Department of Corrections to
+15 identify eligible inmates to participate in such
+16 opportunities; requiring that certification and
+17 training opportunities be held at certain locations;
+18 providing eligibility; authorizing the Department of
+19 Transportation to use workforce development funds to
+20 supplement funding for certain certification and
+21 training opportunities; requiring the Department of
+22 Transportation to reestablish inmate work crew
+23 programs for a specified purpose; requiring the
+24 Florida Transportation Academy to create certification
+25 programs for a specified purpose; amending s. 944.801,
+Page 1 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+26 F.S.; requiring the Correctional Education Program
+27 under the Department of Corrections to annually submit
+28 a report to the Secretary of Corrections with
+29 specified information; authorizing the Correctional
+30 Education Program to implement a career and technical
+31 education program in which certain inmates can earn
+32 specified commercial driver licenses; providing
+33 eligibility; amending s. 945.091, F.S.; authorizing an
+34 inmate to be transported in or to operate a state-
+35 owned vehicle under certain circumstances; requiring a
+36 certified correctional officer to be present during
+37 such transport or operation; amending s. 945.0913,
+38 F.S.; authorizing inmates to drive a state-owned
+39 vehicle under certain circumstances; requiring a
+40 certified correctional officer to be present during
+41 such transport or operation; providing an effective
+42 date.
+43
+44 Be It Enacted by the Legislature of the State of Florida:
+45
+46 Section 1. Subsection (35) of section 334.044, Florida
+47 Statutes, is amended to read:
+48 334.044 Powers and duties of the department.—The
+49 department shall have the following general powers and duties:
+50 (35) To expend funds for a construction workforce
+Page 2 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+51 development program, in consultation with affected stakeholders,
+52 for delivery of projects designated in the department's work
+53 program. The department may annually expend up to $5 million
+54 from the State Transportation Trust Fund for fiscal years 2025-
+55 2026 through 2029-2030 in grants to state colleges, and school
+56 districts, and private educational providers procured by the
+57 Florida Transportation Academy, with priority given to state
+58 colleges and school districts in counties that are rural
+59 communities as defined in s. 288.0656(2), for certification and
+60 training opportunities within the Florida Transportation
+61 Academy, for the purchase of equipment simulators with authentic
+62 original equipment manufacturer controls and a companion
+63 curriculum, for the purchase of instructional aids for use in
+64 conjunction with the equipment simulators, and to support
+65 offering an elective course in heavy civil construction which
+66 must, at a minimum, provide the student with an Occupational
+67 Safety and Health Administration 10-hour certification and a
+68 fill equipment simulator certification.
+69 Section 2. Section 334.62, Florida Statutes, is amended to
+70 read:
+71 334.62 Florida Transportation Academy.—
+72 (1) The Legislature finds that the growth and
+73 sustainability of the transportation industry workforce is vital
+74 to the continued success and efficiency of the state's supply
+75 chain and economic competitiveness. In order to prioritize the
+Page 3 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+76 continued need for transportation industry workforce development
+77 programs, the Florida Transportation Academy is established
+78 within the department. In order to support, promote, and sustain
+79 workforce development efforts in the transportation sector, the
+80 department may do all of the following:
+81 (1) Coordinate with the Department of Corrections to
+82 identify and create certification and training opportunities for
+83 nonviolent, scheduled-release inmates and create a notification
+84 process between the Department of Corrections and the department
+85 for nonviolent inmates with imminent scheduled-release dates who
+86 are expected to seek employment upon release.
+87 (a)(2) Coordinate with the Department of Juvenile Justice
+88 and its educational partners to create certification and
+89 training opportunities for eligible youth.
+90 (b)(3) Coordinate with veterans' organizations to
+91 encourage veterans with honorable military discharge to pursue
+92 employment opportunities within the transportation industry,
+93 including, but not limited to, employment as pilots, mechanics,
+94 and air traffic controllers.
+95 (c)(4) Coordinate with the Department of Commerce;
+96 CareerSource Florida, Inc.; and regional business organizations,
+97 within and outside of the transportation industry, to further
+98 understand recruitment and retention needs and job-seeker
+99 pipelines.
+100 (d)(5) Coordinate with the American Council of Engineering
+Page 4 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+101 Companies and the Florida Transportation Builders Association to
+102 optimize workforce recruitment and retention and assess future
+103 needs across the transportation industry in this state.
+104 (2) The Florida Transportation Academy shall create
+105 certification and training opportunities for nonviolent,
+106 scheduled-release inmates and nonviolent inmates who have 2
+107 years or less remaining on their sentence and create a
+108 notification process between the Department of Corrections and
+109 the department for nonviolent inmates with imminent scheduled-
+110 release dates who are expected to seek employment upon release.
+111 The Department of Corrections shall quarterly identify to the
+112 Florida Transportation Academy eligible inmates in each state
+113 correctional institution and state correctional facility to
+114 participate in such opportunities. Such certification and
+115 training opportunities must be offered and fully contained at
+116 state correctional institutions, state correctional facilities,
+117 emergency vehicle operations courses, or a county's tactical
+118 driving track operated by the sheriff's office, and, at a
+119 minimum, include training for Class A and Class B commercial
+120 driver licenses. To be eligible to enroll in a Class A or Class
+121 B commercial driver license training program offered in
+122 accordance with this subsection, an inmate must be proficient in
+123 English. Such proficiency may be demonstrated in a manner
+124 specified by the department or the department's designee. The
+125 department's workforce development funds as described in s.
+Page 5 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+126 334.044(35) may be used to supplement funding from the
+127 Department of Corrections to fund such certification and
+128 training opportunities.
+129 (3) The department shall reestablish a comprehensive
+130 inmate work crew program with the warden of each state
+131 correctional institution or state correctional facility for the
+132 purpose of supporting roadside maintenance while receiving on-
+133 the-job training. The Florida Transportation Academy shall
+134 create certification programs to support skilled trade
+135 proficiency and to support inmate release job placement with
+136 proficiency in skilled areas of specialty.
+137 Section 3. Subsections (7), (8), and (9) of section
+138 944.801, Florida Statutes, are renumbered as subsections (6),
+139 (7), and (8), respectively, and paragraphs (a), (e), and (g)
+140 through (j) of subsection (3), subsection (5), and present
+141 subsections (6) and (7) of that section are amended, to read:
+142 944.801 Education for state prisoners.—
+143 (3) The responsibilities of the Correctional Education
+144 Program shall be to:
+145 (a) Develop guidelines for collecting education-related
+146 information during the inmate reception process and for
+147 disseminating such information to the classification staff of
+148 the Department of Corrections. The information collected shall
+149 include the inmate's areas of educational or career and
+150 technical educational vocational interest, vocational skills,
+Page 6 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+151 and level of education.
+152 (e) Enter into agreements with public or private school
+153 districts, entities, state community colleges, junior colleges,
+154 colleges, or universities as may be deemed appropriate for the
+155 purpose of carrying out its duties and responsibilities and
+156 ensure that agreements require minimum performance standards and
+157 standards for measurable objectives, in accordance with
+158 established Department of Education standards.
+159 (g) Develop and maintain complete and reliable statistics
+160 on the number of high school equivalency diplomas and career and
+161 technical education vocational certificates issued by each
+162 institution in each skill area, the change in inmate literacy
+163 levels, and the number of inmate admissions to and withdrawals
+164 from education courses. The compiled statistics shall be
+165 summarized and analyzed in the annual report of correctional
+166 education activities required by paragraph (f).
+167 (h) Develop a written procedure for selecting programs to
+168 add to or delete from the career and technical education
+169 vocational curriculum. The procedure shall include labor market
+170 analyses that demonstrate the projected demand for certain
+171 occupations and the projected supply of potential employees. In
+172 conducting these analyses, the department shall evaluate the
+173 feasibility of adding career and technical vocational education
+174 programs that have been identified by the Department of
+175 Commerce, the Department of Education, or a regional
+Page 7 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+176 coordinating council as being in undersupply in this state. The
+177 department shall periodically reevaluate the career and
+178 technical vocational education programs in major institutions to
+179 determine which of the programs support and provide relevant
+180 skills to inmates who could be assigned to a correctional work
+181 program that is operated as a Prison Industry Enhancement
+182 Program. The annual report of correctional education activities
+183 required under paragraph (f) must include all of the following
+184 information:
+185 1. The number of inmates who completed career and
+186 technical education training, the type of training each inmate
+187 completed, and the credential each inmate earned through the
+188 Correctional Education Program.
+189 2. The number of inmates who completed career and
+190 technical education training through the Correctional Education
+191 Program and were employed within 6 months after being released
+192 from prison.
+193 3. Statistics on whether the employed former inmates who
+194 completed training through the Correctional Education Program
+195 are employed in an occupation aligned with their education and
+196 training received through the Correctional Education Program.
+197 (i) Ensure that every inmate who has 2 years or more
+198 remaining to serve on his or her sentence at the time that he or
+199 she is received at an institution and who lacks basic and
+200 functional literacy skills as defined in s. 1004.02 attends not
+Page 8 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+201 fewer than 150 hours of sequential instruction in a correctional
+202 adult basic education program. The basic and functional literacy
+203 level of an inmate shall be determined by the average composite
+204 test score obtained on a test approved for this purpose by the
+205 State Board of Education.
+206 1. Upon completion of the 150 hours of instruction, the
+207 inmate shall be retested and, if a composite test score of
+208 functional literacy is not attained, the department is
+209 authorized to require the inmate to remain in the instructional
+210 program.
+211 2. Highest priority of inmate participation shall be
+212 focused on youthful offenders and those inmates nearing release
+213 from the correctional system.
+214 3. An inmate shall be required to attend the 150 hours of
+215 adult basic education instruction unless such inmate:
+216 a. Is serving a life sentence or is under sentence of
+217 death.
+218 b. Is specifically exempted for security or health
+219 reasons.
+220 c. Is housed at a community correctional center, road
+221 prison, work camp, or career and technical education vocational
+222 center.
+223 d. Attains a functional literacy level after attendance in
+224 fewer than 150 hours of adult basic education instruction.
+225 e. Is unable to enter such instruction because of
+Page 9 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+226 insufficient facilities, staff, or classroom capacity.
+227 4. The Department of Corrections shall provide classes to
+228 accommodate those inmates assigned to correctional or public
+229 work programs after normal working hours. The department shall
+230 develop a plan to provide academic and career and technical
+231 education vocational classes on a more frequent basis and at
+232 times that accommodate the increasing number of inmates with
+233 work assignments, to the extent that resources permit.
+234 5. If an inmate attends and actively participates in the
+235 150 hours of instruction, the Department of Corrections may
+236 grant a one-time award of up to 6 additional days of incentive
+237 gain-time, which must be credited and applied as provided by
+238 law. Active participation means, at a minimum, that the inmate
+239 is attentive, responsive, cooperative, and completes assigned
+240 work.
+241 (j) Recommend the award of additional incentive gain-time
+242 for inmates who receive a high school equivalency diploma or a
+243 career and technical education vocational certificate.
+244 (5) The Correctional Education Program may:
+245 (a) Establish a prison entrepreneurship program and adopt
+246 procedures for admitting student inmates. If the department
+247 elects to develop the program, it must include at least 180 days
+248 of in-prison education. The program curriculum must include a
+249 component on developing a business plan, procedures for
+250 graduation and certification of successful student inmates, and
+Page 10 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+251 at least 90 days of transitional and postrelease continuing
+252 educational services. Transitional and postrelease continuing
+253 educational services may be offered to graduate student inmates
+254 on a voluntary basis and are not a requirement for completion of
+255 the program. The department shall enter into agreements with
+256 public or private colleges or universities, other nonprofit
+257 entities, or other authorized providers under s. 1002.45(1)(a)1.
+258 to implement the program. The program must be funded with
+259 existing resources.
+260 (b)(6) The Correctional Education Program may Work in
+261 cooperation with the Department of Agriculture and Consumer
+262 Services, Florida Forestry Service Division, and the Florida
+263 Department of Financial Services, Division of State Fire Marshal
+264 to develop a program for implementation within state
+265 correctional institutions or correctional facilities to train
+266 and certify inmates as firefighters. The program should include,
+267 but not be limited to, certification of inmates as state forest
+268 staff trained to help protect homes, forestland, and natural
+269 resources from the effects of wildfires throughout the state.
+270 (c) Implement a career and technical education program to
+271 be offered at state correctional institutions and correctional
+272 facilities to train and license inmates to operate a commercial
+273 motor vehicle. The career and technical education curriculum
+274 must include training for Class A and Class B driver licenses
+275 and participation in such curriculum is limited to nonviolent
+Page 11 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+276 inmates who have 2 years or less remaining to serve on his or
+277 her sentence. To be eligible to enroll in a Class A or Class B
+278 commercial driver license training program offered in accordance
+279 with this paragraph, an inmate must be proficient in English.
+280 Such proficiency may be demonstrated in a manner specified by
+281 the department or the department's designee.
+282 (6)(7) The department may contract with a district school
+283 board, the Florida Virtual School, a charter school authorized
+284 to operate under s. 1002.33, or a Florida College System
+285 institution to provide education services in the Correctional
+286 Education Program. The education services may include any
+287 educational or, career and technical education, or vocational
+288 training authorized by the department.
+289 Section 4. Paragraph (b) of subsection (1) of section
+290 945.091, Florida Statutes, is amended to read:
+291 945.091 Extension of the limits of confinement;
+292 restitution by employed inmates.—
+293 (1) The department may adopt rules permitting the
+294 extension of the limits of the place of confinement of an inmate
+295 as to whom there is reasonable cause to believe that the inmate
+296 will honor his or her trust by authorizing the inmate, under
+297 prescribed conditions and following investigation and approval
+298 by the secretary, or the secretary's designee, who shall
+299 maintain a written record of such action, to leave the confines
+300 of that place unaccompanied by a custodial agent for a
+Page 12 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+301 prescribed period of time to:
+302 (b) Work at paid employment, participate in an education
+303 or a training program, or voluntarily serve a public or
+304 nonprofit agency or faith-based service group in the community,
+305 while continuing as an inmate of the institution or facility in
+306 which the inmate is confined, except during the hours of his or
+307 her employment, education, training, or service and traveling
+308 thereto and therefrom. An inmate may travel to and from his or
+309 her place of employment, education, or training only by means of
+310 walking, bicycling, or using public transportation or
+311 transportation that is provided by a family member or employer.
+312 Contingent upon specific appropriations or as authorized in s.
+313 945.0913(2), the department may transport an inmate in a state-
+314 owned vehicle if the inmate is unable to obtain other means of
+315 travel to his or her place of employment, education, or
+316 training. An inmate may be transported in or may operate a
+317 state-owned vehicle if the inmate is appropriately licensed and
+318 enrolled in or has completed a department-operated or contracted
+319 commercial driver license program for the purpose of completing
+320 program requirements or demonstrating proficiency in the
+321 program. At least one certified correctional officer must be
+322 present during such transport or operation.
+323 1. An inmate may participate in paid employment only
+324 during the last 36 months of his or her confinement, unless
+325 sooner requested by the Florida Commission on Offender Review or
+Page 13 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+326 the Control Release Authority.
+327 2. While working at paid employment and residing in the
+328 facility, an inmate may apply for placement at a contracted
+329 substance abuse transition housing program. The transition
+330 assistance specialist shall inform the inmate of program
+331 availability and assess the inmate's need and suitability for
+332 transition housing assistance. If an inmate is approved for
+333 placement, the specialist shall assist the inmate. If an inmate
+334 requests and is approved for placement in a contracted faith-
+335 based substance abuse transition housing program, the specialist
+336 must consult with the chaplain before such placement. The
+337 department shall ensure that an inmate's faith orientation, or
+338 lack thereof, will not be considered in determining admission to
+339 a faith-based program and that the program does not attempt to
+340 convert an inmate toward a particular faith or religious
+341 preference.
+342 Section 5. Section 945.0913, Florida Statutes, is amended
+343 to read:
+344 945.0913 Inmates prohibited from driving state-owned
+345 vehicles to transport inmates in a work-release program;
+346 exception.—
+347 (1) Except as provided in subsection (2), an inmate may
+348 not drive a state-owned vehicle for the purpose of transporting
+349 inmates who are participating in a work-release program
+350 authorized in s. 945.091(1)(b).
+Page 14 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 35 2027
+351 (2) An inmate appropriately licensed and trained may
+352 operate a state-owned vehicle if he or she is enrolled in or has
+353 completed a department-operated or contracted commercial driver
+354 license training program. An inmate may only operate a state-
+355 owned vehicle on department property or other state-owned
+356 property specifically designated for commercial driver license
+357 training purposes. At least one certified correctional officer
+358 must be present during such operation.
+359 Section 6. This act shall take effect July 1, 2027.
+Page 15 of 15
+CODING: Words stricken are deletions; words underlined are additions.
+hb35-00
