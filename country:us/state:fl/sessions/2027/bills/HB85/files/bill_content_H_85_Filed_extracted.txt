@@ -1,0 +1,643 @@
+Title: 
+Official Title: 
+Source: versions - H 85 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+1 A bill to be entitled
+2 An act relating to carrying weapons and firearms;
+3 amending s. 790.001, F.S.; defining the term "openly
+4 carry"; amending s. 790.01, F.S.; authorizing a person
+5 to openly carry a weapon or firearm under certain
+6 circumstances; providing penalties; amending s.
+7 790.013, F.S.; providing that certain persons must
+8 carry valid identification when openly carrying a
+9 weapon or firearm and must display such identification
+10 to a law enforcement officer upon demand; providing a
+11 fine; creating s. 790.0135, F.S.; prohibiting a person
+12 from carrying a weapon or firearm into certain
+13 locations; providing exceptions; providing
+14 construction; providing a criminal penalty; amending
+15 s. 790.051, F.S.; providing that law enforcement
+16 officers are exempt from certain licensing and penal
+17 provisions when carrying a weapon or firearm into
+18 certain locations; repealing s. 790.053, F.S.,
+19 relating to open carrying of weapons; amending s.
+20 790.06, F.S.; conforming provisions to changes made by
+21 the act; amending s. 790.221, F.S.; removing an
+22 exception relating to the possession of short-barreled
+23 rifles, short-barreled shotguns, or machine guns under
+24 provisions of federal law; amending s. 790.25, F.S.;
+25 authorizing certain persons to possess a firearm or
+Page 1 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+26 other weapon in a private conveyance under certain
+27 circumstances; removing an exception to a prohibition
+28 against carrying certain firearms in a private
+29 conveyance; amending ss. 943.051, 943.0585, 943.059,
+30 and 985.11, F.S.; conforming cross-references;
+31 providing an effective date.
+32
+33 Be It Enacted by the Legislature of the State of Florida:
+34
+35 Section 1. Subsections (14)through (20) of section
+36 790.001, Florida Statutes, are renumbered as subsections (15)
+37 through (21), respectively, and subsection (14) is added to that
+38 section, to read:
+39 790.001 Definitions.—As used in this chapter, except where
+40 the context otherwise requires:
+41 (14) "Openly carry" means to carry in a manner that is in
+42 the ordinary sight of another person.
+43 Section 2. Subsections (1) and (3) of section 790.01,
+44 Florida Statutes, are amended to read:
+45 790.01 Carrying of concealed weapons or concealed
+46 firearms.—
+47 (1) A person is authorized to carry a concealed weapon or
+48 concealed firearm, as that term is defined in s. 790.06(1), or
+49 to openly carry a weapon or firearm if he or she:
+50 (a) Is licensed under s. 790.06; or
+Page 2 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+51 (b) Is not licensed under s. 790.06, but otherwise
+52 satisfies the criteria for receiving and maintaining such a
+53 license under s. 790.06(2)(a)-(f) and (i)-(n), (3), and (10).
+54 (3) Except as provided in subsection (5), a person who
+55 does not meet the criteria in subsection (1) and who carries a
+56 concealed firearm, as that term is defined in s. 790.001, on or
+57 about his or her person or openly carries a weapon or firearm
+58 commits a felony of the third degree, punishable as provided in
+59 s. 775.082, s. 775.083, or s. 775.084.
+60 Section 3. Section 790.013, Florida Statutes, is amended
+61 to read:
+62 790.013 Carrying of concealed weapons or concealed
+63 firearms without a license.—A person who carries a concealed
+64 weapon or concealed firearm, or openly carries a weapon or
+65 firearm, without a license as authorized under s. 790.01(1)(b):
+66 (1) must carry valid identification at all times when he
+67 or she is in actual possession of the a concealed weapon or
+68 concealed firearm and must display such identification upon
+69 demand by a law enforcement officer. A violation of this section
+70 subsection is a noncriminal violation punishable by a $25 fine,
+71 payable to the clerk of the court.
+72 (2) Is subject to s. 790.06(12) in the same manner as a
+73 person who is licensed to carry a concealed weapon or concealed
+74 firearm.
+75 Section 4. Section 790.0135, Florida Statutes, is created
+Page 3 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+76 to read:
+77 790.0135 Carrying a weapon or firearm; prohibited
+78 locations.—
+79 (1) Unless otherwise authorized by law, a person may not
+80 carry a weapon or firearm into:
+81 (a) A place of nuisance as defined in s. 823.05;
+82 (b) A police, sheriff, or highway patrol station;
+83 (c) A detention facility, prison, or jail;
+84 (d) A courthouse;
+85 (e) A courtroom, except that this section does not
+86 preclude a judge or a law enforcement officer from carrying a
+87 weapon or firearm in a courtroom and does not authorize a judge
+88 to determine which law enforcement officers may carry a weapon
+89 or firearm into a courtroom;
+90 (f) An office of a public defender, except that this
+91 section does not preclude the public defender from carrying a
+92 weapon or firearm or determining who may carry a weapon or
+93 firearm in his or her offices;
+94 (g) An office of a state attorney, except that this
+95 section does not preclude a state attorney from carrying a
+96 weapon or firearm or determining who may carry a weapon or
+97 firearm in his or her offices;
+98 (h) An office of a clerk of court, except that this
+99 section does not preclude a clerk of court from carrying a
+100 weapon or firearm or determining who may carry a weapon or
+Page 4 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+101 firearm in his or her offices;
+102 (i) A polling place;
+103 (j) A meeting involving the governing body of a county,
+104 public school district, municipality, special district, or any
+105 board or committee thereof;
+106 (k) A meeting of the Legislature or a committee thereof;
+107 (l) A school, college, or professional athletic event not
+108 related to firearms;
+109 (m) An elementary or secondary school facility or
+110 administration building;
+111 (n) A career center;
+112 (o) A municipal park;
+113 (p) A portion of an establishment licensed to dispense
+114 alcoholic beverages for consumption on the premises, which
+115 portion of the establishment is primarily devoted to such
+116 purpose;
+117 (q) A college or university facility unless the person is
+118 a registered student, employee, or faculty member of such
+119 college or university and the weapon is a stun gun or nonlethal
+120 electric weapon or device designed solely for defensive purposes
+121 and the weapon does not fire a dart or projectile;
+122 (r) The inside of the passenger terminal and sterile area
+123 of an airport, except that a person is not prohibited from
+124 carrying a legal firearm into the terminal which is encased for
+125 shipment for purposes of checking such firearm as baggage to be
+Page 5 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+126 lawfully transported on an aircraft; or
+127 (s) Any place in which the carrying of firearms is
+128 prohibited by federal law.
+129 (2) This section does not:
+130 (a) Prohibit a person from carrying or storing a firearm
+131 in a vehicle for lawful purposes.
+132 (b) Modify the terms or conditions of s. 790.251(7).
+133 (3) A person who knowingly and willfully violates this
+134 section commits a misdemeanor of the first degree, punishable as
+135 provided in s. 775.082 or s. 775.083.
+136 Section 5. Section 790.051, Florida Statutes, is amended
+137 to read:
+138 790.051 Exemption from licensing requirements; law
+139 enforcement officers.—Law enforcement officers are exempt from
+140 the licensing and penal provisions of this chapter when acting
+141 at any time within the scope or course of their official duties
+142 or when acting at any time in the line of or performance of
+143 duty, including carrying a weapon or firearm as described in s.
+144 790.0135.
+145 Section 6. Section 790.053, Florida Statutes, is repealed.
+146 Section 7. Subsection (12) of section 790.06, Florida
+147 Statutes, is amended to read:
+148 790.06 License to carry concealed weapon or concealed
+149 firearm.—
+150 (12)(a) A license issued under this section does not
+Page 6 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+151 authorize any person to openly carry a handgun or carry a
+152 concealed weapon or concealed firearm into:
+153 1. Any place of nuisance as defined in s. 823.05;
+154 2. Any police, sheriff, or highway patrol station;
+155 3. Any detention facility, prison, or jail;
+156 4. Any courthouse;
+157 5. Any courtroom, except that nothing in this section
+158 precludes a judge from carrying a concealed weapon or concealed
+159 firearm or determining who will carry a concealed weapon or
+160 concealed firearm in his or her courtroom;
+161 6. Any polling place;
+162 7. Any meeting of the governing body of a county, public
+163 school district, municipality, or special district;
+164 8. Any meeting of the Legislature or a committee thereof;
+165 9. Any school, college, or professional athletic event not
+166 related to firearms;
+167 10. Any elementary or secondary school facility or
+168 administration building;
+169 11. Any career center;
+170 12. Any portion of an establishment licensed to dispense
+171 alcoholic beverages for consumption on the premises, which
+172 portion of the establishment is primarily devoted to such
+173 purpose;
+174 13. Any college or university facility unless the licensee
+175 is a registered student, employee, or faculty member of such
+Page 7 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+176 college or university and the weapon is a stun gun or nonlethal
+177 electric weapon or device designed solely for defensive purposes
+178 and the weapon does not fire a dart or projectile;
+179 14. The inside of the passenger terminal and sterile area
+180 of any airport, provided that no person shall be prohibited from
+181 carrying any legal firearm into the terminal, which firearm is
+182 encased for shipment for purposes of checking such firearm as
+183 baggage to be lawfully transported on any aircraft; or
+184 15. Any place where the carrying of firearms is prohibited
+185 by federal law.
+186 (b) A person licensed under this section is not prohibited
+187 from carrying or storing a firearm in a vehicle for lawful
+188 purposes.
+189 (c) This section does not modify the terms or conditions
+190 of s. 790.251(7).
+191 (d) Any person who knowingly and willfully violates any
+192 provision of this subsection commits a misdemeanor of the second
+193 degree, punishable as provided in s. 775.082 or s. 775.083.
+194 Section 8. Subsection (3) of section 790.221, Florida
+195 Statutes, is amended to read:
+196 790.221 Possession of short-barreled rifle, short-barreled
+197 shotgun, or machine gun; penalty.—
+198 (3) Firearms in violation hereof which are lawfully owned
+199 and possessed under provisions of federal law are excepted.
+200 Section 9. Subsection (2) and paragraphs (a) and (b) of
+Page 8 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+201 subsection (4) of section 790.25, Florida Statutes, are amended
+202 to read:
+203 790.25 Lawful ownership, possession, and use of firearms
+204 and other weapons.—
+205 (2) LAWFUL USES.—Notwithstanding ss. 790.01, 790.053, and
+206 790.06, the following persons may own, possess, and lawfully use
+207 firearms and other weapons, ammunition, and supplies for lawful
+208 purposes if they are not otherwise prohibited from owning or
+209 possessing a firearm under state or federal law:
+210 (a) Members of the Militia, National Guard, Florida State
+211 Guard, Army, Navy, Air Force, Marine Corps, Space Force, Coast
+212 Guard, organized reserves, and other armed forces of the state
+213 and of the United States, when on duty, when training or
+214 preparing themselves for military duty, or while subject to
+215 recall or mobilization;
+216 (b) Citizens of this state subject to duty in the Armed
+217 Forces under s. 2, Art. X of the State Constitution, under
+218 chapters 250 and 251, and under federal laws, when on duty or
+219 when training or preparing themselves for military duty;
+220 (c) Persons carrying out or training for emergency
+221 management duties under chapter 252;
+222 (d) Sheriffs, marshals, prison or jail wardens, police
+223 officers, Florida highway patrol officers, game wardens, revenue
+224 officers, forest officials, special officers appointed under the
+225 provisions of chapter 354, and other peace and law enforcement
+Page 9 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+226 officers and their deputies and assistants and full-time paid
+227 peace officers of other states and of the Federal Government who
+228 are carrying out official duties while in this state;
+229 (e) Officers or employees of the state or United States
+230 duly authorized to carry a concealed weapon or a concealed
+231 firearm;
+232 (f) Guards or messengers of common carriers, express
+233 companies, armored car carriers, mail carriers, banks, and other
+234 financial institutions, while actually employed in and about the
+235 shipment, transportation, or delivery of any money, treasure,
+236 bullion, bonds, or other thing of value within this state;
+237 (g) Regularly enrolled members of any organization duly
+238 authorized to purchase or receive weapons or firearms from the
+239 United States or from this state, or regularly enrolled members
+240 of clubs organized for target, skeet, or trap shooting, while at
+241 or going to or from shooting practice; or regularly enrolled
+242 members of clubs organized for modern or antique firearms
+243 collecting, while such members are at or going to or from their
+244 collectors' gun shows, conventions, or exhibits;
+245 (h) A person engaged in fishing, camping, or lawful
+246 hunting or going to or returning from a fishing, camping, or
+247 lawful hunting expedition;
+248 (i) A person engaged in the business of manufacturing,
+249 repairing, or dealing in firearms, or the agent or
+250 representative of any such person while engaged in the lawful
+Page 10 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+251 course of such business;
+252 (j) A person discharging a weapon or firearm for testing
+253 or target practice under safe conditions and in a safe place not
+254 prohibited by law or going to or from such place;
+255 (k) A person discharging a weapon or firearm in a safe and
+256 secure indoor range for testing and target practice;
+257 (l) A person traveling in a public conveyance when the
+258 weapon or firearm is securely encased and not in the person's
+259 manual possession;
+260 (m) A person while carrying a handgun unloaded and in a
+261 secure wrapper, concealed or otherwise, from the place of
+262 purchase to his or her home or place of business or to a place
+263 of repair or back to his or her home or place of business;
+264 (n) A person possessing weapons or firearms at his or her
+265 home or place of business;
+266 (o) Investigators employed by the several public defenders
+267 of the state, while actually carrying out official duties,
+268 provided such investigators:
+269 1. Are employed full time;
+270 2. Meet the official training standards for firearms
+271 established by the Criminal Justice Standards and Training
+272 Commission as provided in s. 943.12(5) and the requirements of
+273 ss. 493.6108(1)(a) and 943.13(1)-(4); and
+274 3. Are individually designated by an affidavit of consent
+275 signed by the employing public defender and filed with the clerk
+Page 11 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+276 of the circuit court in the county in which the employing public
+277 defender resides.
+278 (p) Investigators employed by the capital collateral
+279 regional counsel, while actually carrying out official duties,
+280 provided such investigators:
+281 1. Are employed full time;
+282 2. Meet the official training standards for firearms as
+283 established by the Criminal Justice Standards and Training
+284 Commission as provided in s. 943.12(1) and the requirements of
+285 ss. 493.6108(1)(a) and 943.13(1)-(4); and
+286 3. Are individually designated by an affidavit of consent
+287 signed by the capital collateral regional counsel and filed with
+288 the clerk of the circuit court in the county in which the
+289 investigator is headquartered.
+290 (q)1. A tactical medical professional who is actively
+291 operating in direct support of a tactical operation by a law
+292 enforcement agency provided that:
+293 a. The tactical medical professional is lawfully able to
+294 possess firearms and has an active concealed weapon or concealed
+295 firearm license issued pursuant to s. 790.06.
+296 b. The tactical medical professional is appointed to a law
+297 enforcement tactical team of a law enforcement agency by the
+298 head of the law enforcement agency.
+299 c. The law enforcement agency has an established policy
+300 providing for the appointment, training, and deployment of the
+Page 12 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+301 tactical medical professional.
+302 d. The tactical medical professional successfully
+303 completes a firearms safety training and tactical training as
+304 established or designated by the appointing law enforcement
+305 agency.
+306 e. The law enforcement agency provides and the tactical
+307 medical professional participates in annual firearm training and
+308 tactical training.
+309 2. While actively operating in direct support of a
+310 tactical operation by a law enforcement agency, a tactical
+311 medical professional:
+312 a. May carry a firearm in the same manner as a law
+313 enforcement officer, as defined in s. 943.10 and,
+314 notwithstanding any other law, at any place a tactical law
+315 enforcement operation occurs.
+316 b. Has no duty to retreat and is justified in the use of
+317 any force which he or she reasonably believes is necessary to
+318 defend himself or herself or another from bodily harm.
+319 c. Has the same immunities and privileges as a law
+320 enforcement officer, as defined in s. 943.10, in a civil or
+321 criminal action arising out of a tactical law enforcement
+322 operation when acting within the scope of his or her official
+323 duties.
+324 3. This paragraph may not be construed to authorize a
+325 tactical medical professional to carry, transport, or store any
+Page 13 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+326 firearm or ammunition on any fire apparatus or EMS vehicle.
+327 4. The appointing law enforcement agency shall issue any
+328 firearm or ammunition that the tactical medical professional
+329 carries in accordance with this paragraph.
+330 5. For the purposes of this paragraph, the term "tactical
+331 medical professional" means a paramedic, as defined in s.
+332 401.23, a physician, as defined in s. 458.305, or an osteopathic
+333 physician, as defined in s. 459.003, who is appointed to provide
+334 direct support to a tactical law enforcement unit by providing
+335 medical services at high-risk incidents, including, but not
+336 limited to, hostage incidents, narcotics raids, hazardous
+337 surveillance, sniper incidents, armed suicidal persons,
+338 barricaded suspects, high-risk felony warrant service, fugitives
+339 refusing to surrender, and active shooter incidents.
+340 (4) POSSESSION IN PRIVATE CONVEYANCE.—
+341 (a) Notwithstanding s. 790.01, a person 18 years of age or
+342 older who is in lawful possession of a firearm handgun or other
+343 weapon may possess such firearm a handgun or weapon within the
+344 interior of a private conveyance if the firearm handgun or
+345 weapon is not in the ordinary sight of another and is securely
+346 encased or otherwise not readily accessible for immediate use. A
+347 person who possesses a firearm handgun or other weapon as
+348 authorized under this paragraph may not carry the firearm
+349 handgun or weapon on his or her person.
+350 (b) This subsection does not prohibit a person from
+Page 14 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+351 carrying a:
+352 1. Legal firearm other than a handgun anywhere in a
+353 private conveyance when such firearm is being carried for a
+354 lawful use; or
+355 2. concealed weapon or concealed firearm on his or her
+356 person while in a private conveyance if he or she is authorized
+357 to carry a concealed weapon or concealed firearm under s.
+358 790.01(1).
+359 Section 10. Paragraph (b) of subsection (3) of section
+360 943.051, Florida Statutes, is amended to read:
+361 943.051 Criminal justice information; collection and
+362 storage; fingerprinting.—
+363 (3)
+364 (b) A minor who is charged with or found to have committed
+365 the following offenses shall be fingerprinted and the
+366 fingerprints shall be submitted electronically to the
+367 department, unless the minor is issued a prearrest delinquency
+368 citation pursuant to s. 985.12:
+369 1. Assault, as defined in s. 784.011.
+370 2. Battery, as defined in s. 784.03.
+371 3. Carrying a concealed weapon, as defined in s.
+372 790.01(2).
+373 4. Unlawful use of destructive devices or bombs, as
+374 defined in s. 790.1615(1).
+375 5. Neglect of a child, as defined in s. 827.03(1)(e).
+Page 15 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+376 6. Assault or battery on a law enforcement officer, a
+377 firefighter, or other specified persons, as provided in s.
+378 784.07.
+379 7. Open carrying of a weapon, as defined in s. 790.053.
+380 7.8. Exposure of sexual organs, as defined in s. 800.03.
+381 8.9. Unlawful possession of a firearm, as defined in s.
+382 790.22(5).
+383 9.10. Petit theft, as defined in s. 812.014(3).
+384 10.11. Cruelty to animals, as defined in s. 828.12(1).
+385 11.12. Arson, as defined in s. 806.031(1).
+386 12.13. Unlawful possession or discharge of a weapon or
+387 firearm at a school-sponsored event or on school property, as
+388 provided in s. 790.115.
+389 Section 11. Paragraph (d) of subsection (1) of section
+390 943.0585, Florida Statutes, is amended to read:
+391 943.0585 Court-ordered expunction of criminal history
+392 records.—
+393 (1) ELIGIBILITY.—A person is eligible to petition a court
+394 to expunge a criminal history record if:
+395 (d) The person has never, as of the date the application
+396 for a certificate of expunction is filed, been adjudicated
+397 guilty in this state of a criminal offense or been adjudicated
+398 delinquent in this state for committing any felony or any of the
+399 following misdemeanors, unless the record of such adjudication
+400 of delinquency has been expunged pursuant to s. 943.0515:
+Page 16 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+401 1. Assault, as defined in s. 784.011;
+402 2. Battery, as defined in s. 784.03;
+403 3. Assault on a law enforcement officer, a firefighter, or
+404 other specified officers, as defined in s. 784.07(2)(a);
+405 4. Carrying a concealed weapon, as defined in s.
+406 790.01(2);
+407 5. Open carrying of a weapon, as defined in s. 790.053;
+408 5.6. Unlawful possession or discharge of a weapon or
+409 firearm at a school-sponsored event or on school property, as
+410 defined in s. 790.115;
+411 6.7. Unlawful use of destructive devices or bombs, as
+412 defined in s. 790.1615(1);
+413 7.8. Unlawful possession of a firearm, as defined in s.
+414 790.22(5);
+415 8.9. Exposure of sexual organs, as defined in s. 800.03;
+416 9.10. Arson, as defined in s. 806.031(1);
+417 10.11. Petit theft, as defined in s. 812.014(3);
+418 11.12. Neglect of a child, as defined in s. 827.03(1)(e);
+419 or
+420 12.13. Cruelty to animals, as defined in s. 828.12(1).
+421 Section 12. Paragraph (b) of subsection (1) of section
+422 943.059, Florida Statutes, is amended to read:
+423 943.059 Court-ordered sealing of criminal history
+424 records.—
+425 (1) ELIGIBILITY.—A person is eligible to petition a court
+Page 17 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+426 to seal a criminal history record when:
+427 (b) The person has never, before the date the application
+428 for a certificate of eligibility is filed, been adjudicated
+429 guilty in this state of a criminal offense, or been adjudicated
+430 delinquent in this state for committing any felony or any of the
+431 following misdemeanor offenses, unless the record of such
+432 adjudication of delinquency has been expunged pursuant to s.
+433 943.0515:
+434 1. Assault, as defined in s. 784.011;
+435 2. Battery, as defined in s. 784.03;
+436 3. Assault on a law enforcement officer, a firefighter, or
+437 other specified officers, as defined in s. 784.07(2)(a);
+438 4. Carrying a concealed weapon, as defined in s.
+439 790.01(2);
+440 5. Open carrying of a weapon, as defined in s. 790.053;
+441 5.6. Unlawful possession or discharge of a weapon or
+442 firearm at a school-sponsored event or on school property, as
+443 defined in s. 790.115;
+444 6.7. Unlawful use of destructive devices or bombs, as
+445 defined in s. 790.1615(1);
+446 7.8. Unlawful possession of a firearm by a minor, as
+447 defined in s. 790.22(5);
+448 8.9. Exposure of sexual organs, as defined in s. 800.03;
+449 9.10. Arson, as defined in s. 806.031(1);
+450 10.11. Petit theft, as defined in s. 812.014(3);
+Page 18 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+451 11.12. Neglect of a child, as defined in s. 827.03(1)(e);
+452 or
+453 12.13. Cruelty to animals, as defined in s. 828.12(1).
+454 Section 13. Paragraph (b) of subsection (1) of section
+455 985.11, Florida Statutes, is amended to read:
+456 985.11 Fingerprinting and photographing.—
+457 (1)
+458 (b) Unless the child is issued a prearrest delinquency
+459 citation pursuant to s. 985.12, a child who is charged with or
+460 found to have committed one of the following offenses shall be
+461 fingerprinted, and the fingerprints shall be submitted to the
+462 Department of Law Enforcement as provided in s. 943.051(3)(b):
+463 1. Assault, as defined in s. 784.011.
+464 2. Battery, as defined in s. 784.03.
+465 3. Carrying a concealed weapon, as defined in s.
+466 790.01(2).
+467 4. Unlawful use of destructive devices or bombs, as
+468 defined in s. 790.1615(1).
+469 5. Neglect of a child, as defined in s. 827.03(1)(e).
+470 6. Assault on a law enforcement officer, a firefighter, or
+471 other specified persons, as provided in s. 784.07.
+472 7. Open carrying of a weapon, as defined in s. 790.053.
+473 7.8. Exposure of sexual organs, as defined in s. 800.03.
+474 8.9. Unlawful possession of a firearm, as defined in s.
+475 790.22(5).
+Page 19 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+476 9.10. Petit theft, as defined in s. 812.014.
+477 10.11. Cruelty to animals, as defined in s. 828.12(1).
+478 11.12. Arson, resulting in bodily harm to a firefighter,
+479 as defined in s. 806.031(1).
+480 12.13. Unlawful possession or discharge of a weapon or
+481 firearm at a school-sponsored event or on school property as
+482 defined in s. 790.115.
+483
+484 A law enforcement agency may fingerprint and photograph a child
+485 taken into custody upon probable cause that such child has
+486 committed any other violation of law, as the agency deems
+487 appropriate. Such fingerprint records and photographs shall be
+488 retained by the law enforcement agency in a separate file, and
+489 these records and all copies thereof must be marked "Juvenile
+490 Confidential." These records are not available for public
+491 disclosure and inspection under s. 119.07(1) except as provided
+492 in ss. 943.053 and 985.04(2), but shall be available to other
+493 law enforcement agencies, criminal justice agencies, state
+494 attorneys, the courts, the child, the parents or legal
+495 custodians of the child, their attorneys, and any other person
+496 authorized by the court to have access to such records. In
+497 addition, such records may be submitted to the Department of Law
+498 Enforcement for inclusion in the state criminal history records
+499 and used by criminal justice agencies for criminal justice
+500 purposes. These records may, in the discretion of the court, be
+Page 20 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 85 2027
+501 open to inspection by anyone upon a showing of cause. The
+502 fingerprint and photograph records shall be produced in the
+503 court whenever directed by the court. Any photograph taken
+504 pursuant to this section may be shown by a law enforcement
+505 officer to any victim or witness of a crime for the purpose of
+506 identifying the person who committed such crime.
+507 Section 14. This act shall take effect upon becoming a
+508 law.
+Page 21 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb85-00

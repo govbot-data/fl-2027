@@ -1,0 +1,241 @@
+Title: 
+Official Title: 
+Source: versions - H 87 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+1 A bill to be entitled
+2 An act relating to grandparent visitation and
+3 communication; amending s. 752.015, F.S.; authorizing
+4 a parent and grandparent to participate in voluntary
+5 prelitigation family mediation for certain purposes;
+6 providing that such mediation is not a prerequisite to
+7 filing a petition for grandparent visitation;
+8 providing construction; providing issues that may be
+9 addressed in such mediation; prohibiting such
+10 mediation from being used for certain purposes;
+11 providing that such mediation is subject to the
+12 Mediation Confidentiality and Privilege Act; creating
+13 s. 752.03, F.S.; authorizing a parent and grandparent
+14 of a minor child to enter into a voluntary family
+15 connection agreement; providing requirements for such
+16 agreement; providing information that may be included
+17 in the agreement; authorizing a parent to modify or
+18 withdraw consent to a family connection agreement by
+19 providing written notice to the grandparent;
+20 prohibiting a grandparent from enforcing a family
+21 connection agreement as a court-ordered visitation
+22 right; providing construction; prohibiting a family
+23 connection agreement from requiring certain contact;
+24 authorizing the Office of the State Courts
+25 Administrator to develop, subject to available
+Page 1 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+26 resources, certain informational materials and make
+27 such materials available to the public; providing an
+28 effective date.
+29
+30 WHEREAS, the Legislature finds that the well-being of
+31 children is strengthened when families are able to maintain
+32 healthy, supportive, and appropriate relationships across
+33 generations, and
+34 WHEREAS, grandparents frequently provide valuable
+35 assistance to families, including child care, transportation,
+36 educational guidance, financial support, mentoring, and
+37 emotional encouragement, and
+38 WHEREAS, the Legislature finds that family disagreements,
+39 divorce, separation, relocation, death, and other significant
+40 changes in family circumstances may disrupt established
+41 relationships between children and their grandparents, and
+42 WHEREAS, unresolved family disputes may result in prolonged
+43 conflict, emotional distress, and unnecessary financial burdens
+44 associated with litigation, and
+45 WHEREAS, the Legislature finds that voluntary
+46 communication, mediation, and mutually agreed-upon family
+47 arrangements may provide practical alternatives to adversarial
+48 proceedings, and
+49 WHEREAS, the Legislature finds that the United States and
+50 Florida Constitutions grant parents fundamental rights to direct
+Page 2 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+51 the upbringing, care, custody, and associations of their minor
+52 children, and
+53 WHEREAS, the Legislature recognizes that the preservation
+54 of family relationships must be balanced with the constitutional
+55 rights of parents who are responsible for the safety and welfare
+56 of their children, and
+57 WHEREAS, it is the intent of the Legislature to encourage
+58 voluntary family cooperation, promote responsible communication,
+59 reduce unnecessary litigation, and support healthy
+60 intergenerational relationships to improve the overall well-
+61 being of family lineages and extended families without creating
+62 an automatic right to grandparent visitation or diminishing
+63 existing parental rights or grandparental rights, NOW,
+64 THEREFORE,
+65
+66 Be It Enacted by the Legislature of the State of Florida:
+67
+68 Section 1. Section 752.015, Florida Statutes, is amended
+69 to read:
+70 752.015 Mediation; of visitation and communication
+71 disputes.—
+72 (1) It is the public policy of this state that families
+73 resolve differences over grandparent visitation within the
+74 family. It is the further public policy of this state that, when
+75 families are unable to resolve differences relating to
+Page 3 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+76 grandparent visitation, the family participate in any formal or
+77 informal mediation services that may be available. If families
+78 are unable to resolve differences relating to grandparent
+79 visitation and a petition is filed pursuant to s. 752.011, the
+80 court shall, if such services are available in the circuit,
+81 refer the case to family mediation in accordance with the
+82 Florida Family Law Rules of Procedure.
+83 (2)(a) A parent and a grandparent may participate in
+84 voluntary prelitigation family mediation to address
+85 disagreements concerning an established family relationship.
+86 Participation in prelitigation family mediation is not a
+87 prerequisite to filing a petition for grandparent visitation
+88 under s. 752.011 and does not alter the eligibility requirements
+89 or evidentiary standards established under that section. A
+90 parent may not be compelled to participate in prelitigation
+91 family mediation or compelled to agree to visitation or other
+92 arrangements under this subsection. A parent's decision not to
+93 participate in prelitigation family mediation does not, by
+94 itself, establish parental unfitness, significant harm to a
+95 child, or grounds for court-ordered visitation.
+96 (b) Prelitigation family mediation under this subsection
+97 may address:
+98 1. Appropriate communication between parents and
+99 grandparents.
+100 2. Voluntary visitation.
+Page 4 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+101 3. Visitation or communication for holidays, birthdays,
+102 family gatherings, and special occasions.
+103 4. Telephone, video, or other electronic communications.
+104 5. Transportation and scheduling arrangements.
+105 6. Reasonable boundaries concerning family interactions.
+106 7. Other matters mutually acceptable to the participating
+107 parties.
+108 (c) Prelitigation family mediation under this subsection
+109 may not be used to pressure a parent into surrendering parental
+110 authority or to require a minor child to participate in an
+111 arrangement that is inconsistent with the minor child's safety
+112 and welfare.
+113 (d) Prelitigation family mediation communications are
+114 subject to the Mediation Confidentiality and Privilege Act under
+115 chapter 44.
+116 Section 2. Section 752.03, Florida Statutes, is created to
+117 read:
+118 752.03 Voluntary family connection agreement.—
+119 (1) A parent and a grandparent of a minor child may enter
+120 into a voluntary written family connection agreement concerning
+121 the grandparent's relationship and communication with the minor
+122 child.
+123 (2) A family connection agreement must:
+124 (a) Be in writing.
+125 (b) Identify the participating parent and grandparent to
+Page 5 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+126 the agreement.
+127 (c) Describe the voluntary arrangements agreed upon by the
+128 parties.
+129 (d) Be signed by the participating parties.
+130 (e) State that participation in the family connection
+131 agreement is voluntary.
+132 (f) State that the parent retains ultimate decisionmaking
+133 authority concerning the minor child.
+134 (g) State that the family connection agreement does not
+135 create an independent or automatic legal right to court-ordered
+136 visitation.
+137 (3) A family connection agreement may include all of the
+138 following information:
+139 (a) The frequency, duration, and location of voluntary
+140 visitation.
+141 (b) Telephone, video, electronic, and other forms of
+142 authorized communication.
+143 (c) Authorized visitation or communication for holidays,
+144 birthdays, family celebrations, and special occasions.
+145 (d) Transportation and supervision arrangements.
+146 (e) Authorized communication concerning the minor child's
+147 educational, social, and developmental activities.
+148 (f) Reasonable conditions concerning the minor child's
+149 safety, privacy, and well-being.
+150 (g) Other arrangements mutually agreed upon by the
+Page 6 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+151 participating parties.
+152 (4) A parent may modify or withdraw consent to a family
+153 connection agreement at any time by providing written notice to
+154 the grandparent. A parent's withdrawal of his or her consent, in
+155 part or in full, to a family connection agreement does not, by
+156 itself, establish parental unfitness or significant harm to the
+157 minor child. This section does not prohibit the parties from
+158 voluntarily negotiating a new family connection agreement at any
+159 time. A grandparent may not enforce a family connection
+160 agreement under this section as an independent court-ordered
+161 visitation right.
+162 (5) A family connection agreement created under this
+163 section does not:
+164 (a) Create an automatic right to grandparent visitation.
+165 (b) Independently establish standing to petition for
+166 visitation under s. 752.011.
+167 (c) Alter the statutory requirements for a court to award
+168 grandparent visitation.
+169 (d) Authorize a court to compel a parent to continue a
+170 family connection agreement after the parent withdraws his or
+171 her consent, in whole or in part, to such agreement.
+172 (6) A family connection agreement may not require contact
+173 that would expose a minor child to abuse, neglect, exploitation,
+174 threats, or other circumstances that present a risk to the minor
+175 child's safety or welfare.
+Page 7 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 87 2027
+176 Section 3. The Office of the State Courts Administrator
+177 may, subject to available resources, develop informational
+178 materials explaining the voluntary prelitigation family
+179 mediation and family connection agreement provisions in ss.
+180 752.015(2) and 752.03, Florida Statutes, as created by this act.
+181 Such materials may be made available to the public through
+182 existing family mediation programs, court self-help resources,
+183 and other appropriate public information channels.
+184 Section 4. This act shall take effect July 1, 2027.
+Page 8 of 8
+CODING: Words stricken are deletions; words underlined are additions.
+hb87-00

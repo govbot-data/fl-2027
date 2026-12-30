@@ -1,0 +1,646 @@
+Title: 
+Official Title: 
+Source: versions - H 83 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+1 A bill to be entitled
+2 An act relating to aerospace and advanced
+3 transportation; amending s. 330.30, F.S.; revising
+4 airport site approval and temporary airport
+5 registration requirements; providing an exemption for
+6 certain airports used by the Department of
+7 Transportation in conjunction with a specified federal
+8 aviation pilot program; amending s. 332.004, F.S.;
+9 providing definitions; creating s. 332.16, F.S.;
+10 providing legislative findings and intent; requiring
+11 the department to develop a statewide advanced air
+12 mobility aerial highway network for a specified
+13 purpose; authorizing the department to develop and
+14 expand aerospace research, testing, manufacturing, and
+15 workforce development at a specified facility;
+16 authorizing the department to coordinate with public
+17 and private entities for certain purposes; providing
+18 construction; amending ss. 196.012, 212.08, and
+19 334.27, F.S.; correcting cross-references; providing
+20 an effective date.
+21
+22 Be It Enacted by the Legislature of the State of Florida:
+23
+24 Section 1. Paragraphs (a) and (d) of subsection (1) and
+25 paragraph (a) of subsection (2) of section 330.30, Florida
+Page 1 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+26 Statutes, are amended, and paragraph (g) is added to subsection
+27 (3) of that section, to read:
+28 330.30 Approval of airport sites; registration,
+29 certification, and licensure of airports.—
+30 (1) SITE APPROVALS; REQUIREMENTS, EFFECTIVE PERIOD,
+31 REVOCATION.—
+32 (a) Except as provided in subsection (3), the owner or
+33 lessee of a proposed airport shall, before site acquisition or
+34 construction or establishment of the proposed airport, obtain
+35 approval of the airport site from the department. Applications
+36 for approval of a site shall be made in a form and manner
+37 prescribed by the department. The department shall grant the
+38 site approval if it is satisfied:
+39 1. That the site has adequate area allocated for the
+40 airport as proposed.
+41 2. That the proposed airport will conform to licensing or
+42 registration requirements and will comply with the applicable
+43 local government land development regulations or zoning
+44 requirements.
+45 3. That all affected airports, local governments, and
+46 property owners have been notified and any comments submitted by
+47 them have been given adequate consideration.
+48 4. That safe air-traffic patterns can be established for
+49 the proposed airport with all existing airports and approved
+50 airport sites in its vicinity.
+Page 2 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+51 (d) Site approval shall be granted for a temporary airport
+52 only after receipt of documentation in a form and manner the
+53 department deems necessary to satisfy the conditions in
+54 paragraph (a). Such documentation must be included with the
+55 application for a temporary airport registration.
+56 (2) LICENSES, CERTIFICATIONS, AND REGISTRATIONS;
+57 REQUIREMENTS, RENEWAL, REVOCATION.—
+58 (a) Except as provided in subsection (3), the owner or
+59 lessee of an airport in this state shall have a public airport
+60 license, private airport registration, or temporary airport
+61 registration before the operation of aircraft to or from the
+62 airport. Application for a license or registration shall be made
+63 in a form and manner prescribed by the department.
+64 1. For a public airport, upon granting site approval, the
+65 department shall issue a license after a final airport
+66 inspection finds the airport to be in compliance with all
+67 requirements for the license. The license may be subject to any
+68 reasonable conditions the department deems necessary to protect
+69 the public health, safety, or welfare.
+70 2. For a private airport, upon granting site approval, the
+71 department shall provide controlled electronic access to the
+72 state aviation facility data system to permit the applicant to
+73 complete the registration process. Registration shall be
+74 completed upon self-certification by the registrant of
+75 operational and configuration data deemed necessary by the
+Page 3 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+76 department.
+77 3. For a temporary airport, upon granting site approval,
+78 the department shall issue a must publish notice of receipt of a
+79 completed registration application in the next available
+80 publication of the Florida Administrative Register and may not
+81 approve a registration application less than 14 days after the
+82 date of publication of the notice. The department must approve
+83 or deny a registration application within 30 days after receipt
+84 of a completed application and must issue the temporary airport
+85 registration concurrent with the airport site approval. A
+86 completed registration application that is not approved or
+87 denied within 30 days after the department receives the
+88 completed application is considered approved and shall be
+89 issued, subject to any such reasonable conditions the department
+90 deems necessary to protect the public health, safety, or welfare
+91 as are authorized by law. An applicant seeking to claim
+92 registration by default under this subparagraph must notify the
+93 agency clerk of the department, in writing, of the intent to
+94 rely upon the default registration provision of this
+95 subparagraph and may not take any action based upon the default
+96 registration until after receipt of such notice by the agency
+97 clerk.
+98 4. A private airport of public interest must obtain a
+99 certificate from the department before allowing aircraft
+100 operations. The department shall issue a certificate after a
+Page 4 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+101 final inspection finds the airport to be in compliance with all
+102 certificate requirements. The certificate is subject to any
+103 reasonable conditions the department deems necessary to protect
+104 the public. A private airport that was engaged in operations
+105 associated with a private airport of public interest on or
+106 before July 1, 2025, must obtain a certificate from the
+107 department by July 1, 2030.
+108 (3) EXEMPTIONS.—The provisions of this section do not
+109 apply to:
+110 (g) An airport used by the department in conjunction with
+111 its participation in the Electric Vertical Takeoff and Landing
+112 and Advanced Air Mobility Integration Pilot Program administered
+113 by the Federal Aviation Administration. This paragraph is
+114 repealed upon the conclusion of the pilot program.
+115 Section 2. Section 332.004, Florida Statutes, is amended
+116 to read:
+117 332.004 Definitions of terms used in ss. 332.003-332.007.—
+118 As used in this chapter ss. 332.003-332.007, the term:
+119 (1) "Advanced air mobility" means an air transportation
+120 system that uses emerging aircraft technologies to transport
+121 people and goods across urban, suburban, and rural areas as part
+122 of an integrated multimodal transportation network.
+123 (2) "Advanced air mobility aerial highway network" means a
+124 statewide aviation network of predetermined low-altitude flight
+125 corridors and supporting infrastructure aligned with highway
+Page 5 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+126 corridors to connect metropolitan, economic, and population
+127 centers across this state using electric vertical takeoff and
+128 landing or other advanced air mobility aircraft.
+129 (3) "Advanced air mobility business development" means the
+130 coordinated development of partnerships, investment
+131 opportunities, use cases, infrastructure, policies, and market
+132 conditions that support the safe introduction,
+133 commercialization, and expansion of advanced air mobility in
+134 this state.
+135 (4) "Aircraft parking stall" means an area on business or
+136 commercial property used exclusively for the takeoff, landing,
+137 or parking of light-sport category aircraft with vertical
+138 takeoff and landing capabilities.
+139 (5)(1) "Airport" means any area of land or water, or any
+140 manmade object or facility located therein, which is used, or
+141 intended for public use, for the landing and takeoff of
+142 aircraft, and any appurtenant areas which are used, or intended
+143 for public use, for airport buildings or other airport
+144 facilities or rights-of-way.
+145 (6)(2) "Airport hazard" means any structure or object of
+146 natural growth located on or in the vicinity of a public-use
+147 airport, or any use of land near such airport, which obstructs
+148 or causes an obstruction to the airspace required for the flight
+149 of aircraft in landing or taking off at such airport or is
+150 otherwise hazardous to landing or taking off at such airport.
+Page 6 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+151 (7)(3) "Airport master planning" means the development,
+152 for planning purposes, of information and guidance to determine
+153 the extent, type, and nature of development needed at a specific
+154 airport.
+155 (8)(4) "Airport or aviation development project" or
+156 "development project" means any activity associated with the
+157 design, construction, purchase, improvement, or repair of a
+158 public-use airport or portion thereof, including, but not
+159 limited to: the purchase of equipment; the acquisition of land,
+160 including land required as a condition of a federal, state, or
+161 local permit or agreement for environmental mitigation; off-
+162 airport noise mitigation projects; the removal, lowering,
+163 relocation, marking, and lighting of airport hazards; the
+164 installation of navigation aids used by aircraft in landing at
+165 or taking off from a public-use airport; the installation of
+166 safety equipment required by rule or regulation for
+167 certification of the airport under s. 612 of the Federal
+168 Aviation Act of 1958, and amendments thereto; and the
+169 improvement of access to the airport by road or rail system
+170 which is on airport property and which is consistent, to the
+171 maximum extent feasible, with the approved local government
+172 comprehensive plan of the units of local government in which the
+173 airport is located.
+174 (9)(5) "Airport or aviation discretionary capacity
+175 improvement projects" or "discretionary capacity improvement
+Page 7 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+176 projects" means capacity improvements which are consistent, to
+177 the maximum extent feasible, with the approved local government
+178 comprehensive plans of the units of local government in which
+179 the public-use airport is located, and which enhance
+180 intercontinental capacity at airports which:
+181 (a) Are international airports with United States Bureau
+182 of Customs and Border Protection;
+183 (b) Had one or more regularly scheduled intercontinental
+184 flights during the previous calendar year or have an agreement
+185 in writing for installation of one or more regularly scheduled
+186 intercontinental flights upon the commitment of funds for
+187 stipulated airport capital improvements; and
+188 (c) Have available or planned public ground transportation
+189 between the airport and other major transportation facilities.
+190 (10)(6) "Aviation system planning" means the development
+191 of comprehensive aviation plans designed to achieve and
+192 facilitate the establishment of a statewide, integrated aviation
+193 system in order to meet the current and future aviation needs of
+194 this state.
+195 (11) "Commercial air cargo" means an air operation
+196 conducted for compensation or hire to transport cargo or
+197 property. The term does not include a passenger-carrying
+198 operation.
+199 (12) "Commercial air emergency management" means an air
+200 operation conducted for compensation or hire in support of
+Page 8 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+201 emergency response, rescue, or medical purposes.
+202 (13) "Commercial air taxi" means a commuter or on-demand
+203 air operation conducted for compensation or hire.
+204 (14) "Commercial service airport" means an airport
+205 providing commercial service, including large, medium, small,
+206 and nonhub airports as classified by the Federal Aviation
+207 Administration.
+208 (15)(7) "Eligible agency" means a political subdivision of
+209 the state or an authority, or a public-private partnership
+210 through a lease or an agreement under s. 255.065 with a
+211 political subdivision of the state or an authority, which owns
+212 or seeks to develop a public-use airport.
+213 (16)(8) "Federal aid" means funds made available from the
+214 Federal Government for the accomplishment of public-use airport
+215 or aviation development projects.
+216 (17)(9) "Florida airport system" means all existing
+217 public-use airports that are owned and operated within the state
+218 and those public-use airports which will be developed and made
+219 operational in the future.
+220 (18) "General aviation airport" means an airport that does
+221 not have scheduled service or has scheduled service with fewer
+222 than 2,500 passenger boardings each year.
+223 (19)(10) "Landing area" means that area used or intended
+224 to be used for the landing, takeoff, or surface maneuvering of
+225 an aircraft.
+Page 9 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+226 (20) "Light-sport category aircraft" means an aircraft
+227 holding a special airworthiness certificate in the light-sport
+228 category under 14 C.F.R. part 22.
+229 (21) "Personal aircraft operating area" means an area on
+230 residential property or other privately owned property used
+231 exclusively for the takeoff, landing, or parking of light-sport
+232 category aircraft with vertical takeoff and landing
+233 capabilities.
+234 (22)(11) "Planning agency" means any agency authorized by
+235 the laws of the state or by a political subdivision to engage in
+236 area planning for the areas in which assistance under this act
+237 is contemplated.
+238 (23)(12) "Project" means a project for the accomplishment
+239 of airport or aviation development or airport master planning.
+240 (24)(13) "Project cost" means any cost involved in
+241 accomplishing a project.
+242 (25)(14) "Public-use airport" means any publicly owned
+243 airport which is used or to be used for public purposes.
+244 (26) "Residential aircraft storage area" means a space
+245 within a residential lot used for the storage of light-sport
+246 category aircraft with vertical takeoff and landing
+247 capabilities.
+248 (27) "Role of commercial service airports" means the
+249 function of commercial service airports within this state's
+250 advanced air mobility network, serving primarily as origin and
+Page 10 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+251 destination hubs for advanced air mobility aircraft and
+252 services.
+253 (28) "Role of general aviation airports" means the
+254 function of general aviation airports within this state's
+255 advanced air mobility network, serving as origin and destination
+256 hubs, testbeds, and maintenance, repair, overhaul, and
+257 manufacturing centers for advanced air mobility aircraft and
+258 services, and supporting business development for original
+259 equipment manufacturers and the commercialization of advanced
+260 air mobility.
+261 (29)(15) "Sponsor" means any eligible agency which, either
+262 individually or jointly with one or more eligible agencies,
+263 submits to the department an application for financial
+264 assistance for an airport development project in accordance with
+265 this act.
+266 (30) "Strategic Intermodal System advanced air mobility
+267 node" means a publicly owned transportation facility designated
+268 within the Strategic Intermodal System under s. 339.63,
+269 including a commercial service airport, general aviation
+270 airport, heliport, or vertiport, or SunTrax, that supports
+271 advanced air mobility operations.
+272 (31) "SunTrax" means the research and development facility
+273 developed and operated by the Department of Transportation for
+274 the testing and development of emerging aircraft technologies,
+275 autonomous vehicles, connected vehicles, and transportation
+Page 11 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+276 infrastructure.
+277 (32) "SunTrax Air" means the division of SunTrax designed
+278 for the testing, research and development, and light
+279 manufacturing of emerging aircraft technologies.
+280 (33) "SunTrax Commercial" means the division of SunTrax
+281 supporting commercial air taxi, commercial air cargo, and
+282 commercial air emergency management operations.
+283 (34) "SunTrax Emergency Operations Center" means the
+284 division of SunTrax supporting emergency operations at SunTrax
+285 and during declared emergencies in coordination with local law
+286 enforcement.
+287 (35) "SunTrax Ground" means the division of SunTrax
+288 designed for connected and autonomous vehicle development, high-
+289 speed vehicle testing, and infrastructure innovation.
+290 (36) "SunTrax Technical Center" means the division of
+291 SunTrax supporting workforce development and training for manned
+292 and unmanned connected and autonomous ground and air vehicles,
+293 aircraft, and devices.
+294 (37) "SunTrax Unmanned Aircraft System" means the division
+295 of SunTrax designated for the testing, research and development,
+296 and light manufacturing of unmanned aircraft systems.
+297 Section 3. Section 332.16, Florida Statutes, is created to
+298 read:
+299 332.16 Aerospace and advanced air mobility development.—
+300 (1) The Legislature finds that the advancement of
+Page 12 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+301 aerospace, unmanned aircraft systems, and advanced air mobility
+302 technologies provides significant opportunities for
+303 transportation innovation, economic development, public safety,
+304 and workforce advancement in this state. It is the intent of the
+305 Legislature to position this state as a national leader in the
+306 development, testing, and commercialization of emerging
+307 aerospace technologies.
+308 (2) The Department of Transportation shall plan and
+309 develop a statewide advanced air mobility aerial highway network
+310 to integrate emerging aviation technologies into this state's
+311 existing transportation system. The department shall:
+312 (a) Develop a phased network connecting airports,
+313 population centers, commercial and industrial areas, tourism
+314 destinations, and emergency response facilities.
+315 (b) Identify existing public-use airports, general
+316 aviation airports, heliports, vertiports, and other appropriate
+317 facilities to serve as network nodes.
+318 (c) Evaluate infrastructure needs, including aircraft
+319 charging and energy systems, communications, weather monitoring,
+320 navigation, surveillance, and emergency response capabilities.
+321 (d) Coordinate with the Federal Aviation Administration,
+322 local jurisdictions, airports, military installations, state
+323 universities, Florida College System institutions, private
+324 industry, and other appropriate partners.
+325 (3) The department may plan, design, construct, furnish,
+Page 13 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+326 equip, operate, lease, and expand aerospace and advanced
+327 transportation facilities at SunTrax, a state-of-the-art
+328 research and development facility in Central Florida, to support
+329 research, development, testing, validation, demonstration, light
+330 manufacturing, final assembly, and commercialization of emerging
+331 technologies. Such facilities and activities may include:
+332 (a) Unmanned aircraft systems and advanced aviation
+333 testing and development.
+334 (b) Advanced air mobility and emerging aircraft
+335 technologies.
+336 (c) Autonomous ground and connected vehicle technologies.
+337 (d) Indoor and outdoor flight testing and research
+338 facilities, including contained flight test environments.
+339 (e) Light manufacturing, final assembly, technical
+340 demonstrations, and industry development.
+341 (f) Workforce development and technical training programs
+342 for manned and unmanned aviation and autonomous transportation
+343 technologies.
+344 (4) The department may coordinate with Space Florida, the
+345 Department of Commerce, state universities, Florida College
+346 System institutions, CareerSource Florida, Inc., local workforce
+347 development boards, aerospace industry entities, and other
+348 public and private partners to support workforce training,
+349 industry recruitment, research, commercialization, and aerospace
+350 business expansion in this state.
+Page 14 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+351 (5) Activities undertaken pursuant to this section must be
+352 consistent with applicable federal laws and regulations. This
+353 section does not grant the department authority reserved to the
+354 Federal Government to regulate aircraft, navigable airspace, or
+355 air traffic control.
+356 Section 4. Subsection (6) of section 196.012, Florida
+357 Statutes, is amended to read:
+358 196.012 Definitions.—For the purpose of this chapter, the
+359 following terms are defined as follows, except where the context
+360 clearly indicates otherwise:
+361 (6) Governmental, municipal, or public purpose or function
+362 shall be deemed to be served or performed when the lessee under
+363 any leasehold interest created in property of the United States,
+364 the state or any of its political subdivisions, or any
+365 municipality, agency, special district, authority, or other
+366 public body corporate of the state is demonstrated to perform a
+367 function or serve a governmental purpose which could properly be
+368 performed or served by an appropriate governmental unit or which
+369 is demonstrated to perform a function or serve a purpose which
+370 would otherwise be a valid subject for the allocation of public
+371 funds. For purposes of the preceding sentence, an activity
+372 undertaken by a lessee which is permitted under the terms of its
+373 lease of real property designated as an aviation area on an
+374 airport layout plan which has been approved by the Federal
+375 Aviation Administration and which real property is used for the
+Page 15 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+376 administration, operation, business offices and activities
+377 related specifically thereto in connection with the conduct of
+378 an aircraft full service fixed base operation which provides
+379 goods and services to the general aviation public in the
+380 promotion of air commerce shall be deemed an activity which
+381 serves a governmental, municipal, or public purpose or function.
+382 Any activity undertaken by a lessee which is permitted under the
+383 terms of its lease of real property designated as a public
+384 airport as defined in s. 332.004 s. 332.004(14) by
+385 municipalities, agencies, special districts, authorities, or
+386 other public bodies corporate and public bodies politic of the
+387 state, a spaceport as defined in s. 331.303, or which is located
+388 in a deepwater port identified in s. 403.021(9)(b) and owned by
+389 one of the foregoing governmental units, subject to a leasehold
+390 or other possessory interest of a nongovernmental lessee that is
+391 deemed to perform an aviation, airport, aerospace, maritime, or
+392 port purpose or operation shall be deemed an activity that
+393 serves a governmental, municipal, or public purpose. The use by
+394 a lessee, licensee, or management company of real property or a
+395 portion thereof as a convention center, visitor center, sports
+396 facility with permanent seating, concert hall, arena, stadium,
+397 park, or beach is deemed a use that serves a governmental,
+398 municipal, or public purpose or function when access to the
+399 property is open to the general public with or without a charge
+400 for admission. If property deeded to a municipality by the
+Page 16 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+401 United States is subject to a requirement that the Federal
+402 Government, through a schedule established by the Secretary of
+403 the Interior, determine that the property is being maintained
+404 for public historic preservation, park, or recreational purposes
+405 and if those conditions are not met the property will revert
+406 back to the Federal Government, then such property shall be
+407 deemed to serve a municipal or public purpose. The term
+408 "governmental purpose" also includes a direct use of property on
+409 federal lands in connection with the Federal Government's Space
+410 Exploration Program or spaceport activities as defined in s.
+411 212.02(22). Real property and tangible personal property owned
+412 by the Federal Government or Space Florida and used for defense
+413 and space exploration purposes or which is put to a use in
+414 support thereof shall be deemed to perform an essential national
+415 governmental purpose and shall be exempt. "Owned by the lessee"
+416 as used in this chapter does not include personal property,
+417 buildings, or other real property improvements used for the
+418 administration, operation, business offices and activities
+419 related specifically thereto in connection with the conduct of
+420 an aircraft full service fixed based operation which provides
+421 goods and services to the general aviation public in the
+422 promotion of air commerce provided that the real property is
+423 designated as an aviation area on an airport layout plan
+424 approved by the Federal Aviation Administration. For purposes of
+425 determination of "ownership," buildings and other real property
+Page 17 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+426 improvements which will revert to the airport authority or other
+427 governmental unit upon expiration of the term of the lease shall
+428 be deemed "owned" by the governmental unit and not the lessee.
+429 Also, for purposes of determination of ownership under this
+430 section or s. 196.199(5), flight simulation training devices
+431 qualified by the Federal Aviation Administration, and the
+432 equipment and software necessary for the operation of such
+433 devices, shall be deemed "owned" by a governmental unit and not
+434 the lessee if such devices will revert to that governmental unit
+435 upon the expiration of the term of the lease, provided the
+436 governing body of the governmental unit has approved the lease
+437 in writing. Providing two-way telecommunications services to the
+438 public for hire by the use of a telecommunications facility, as
+439 defined in s. 364.02(14), and for which a certificate is
+440 required under chapter 364 does not constitute an exempt use for
+441 purposes of s. 196.199, unless the telecommunications services
+442 are provided by the operator of a public-use airport, as defined
+443 in s. 332.004, for the operator's provision of
+444 telecommunications services for the airport or its tenants,
+445 concessionaires, or licensees, or unless the telecommunications
+446 services are provided by a public hospital.
+447 Section 5. Paragraph (zz) of subsection (7) of section
+448 212.08, Florida Statutes, is amended to read:
+449 212.08 Sales, rental, use, consumption, distribution, and
+450 storage tax; specified exemptions.—The sale at retail, the
+Page 18 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+451 rental, the use, the consumption, the distribution, and the
+452 storage to be used or consumed in this state of the following
+453 are hereby specifically exempt from the tax imposed by this
+454 chapter.
+455 (7) MISCELLANEOUS EXEMPTIONS.—Exemptions provided to any
+456 entity by this chapter do not inure to any transaction that is
+457 otherwise taxable under this chapter when payment is made by a
+458 representative or employee of the entity by any means,
+459 including, but not limited to, cash, check, or credit card, even
+460 when that representative or employee is subsequently reimbursed
+461 by the entity. In addition, exemptions provided to any entity by
+462 this subsection do not inure to any transaction that is
+463 otherwise taxable under this chapter unless the entity has
+464 obtained a sales tax exemption certificate from the department
+465 or the entity obtains or provides other documentation as
+466 required by the department. Eligible purchases or leases made
+467 with such a certificate must be in strict compliance with this
+468 subsection and departmental rules, and any person who makes an
+469 exempt purchase with a certificate that is not in strict
+470 compliance with this subsection and the rules is liable for and
+471 shall pay the tax. The department may adopt rules to administer
+472 this subsection.
+473 (zz) People-mover systems.—People-mover systems, and parts
+474 thereof, which are purchased or manufactured by contractors
+475 employed either directly by or as agents for the United States
+Page 19 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+476 Government, the state, a county, a municipality, a political
+477 subdivision of the state, or the public operator of a public-use
+478 airport as defined by s. 332.004 s. 332.004(14) are exempt from
+479 the tax imposed by this chapter when the systems or parts go
+480 into or become part of publicly owned facilities. In the case of
+481 contractors who manufacture and install such systems and parts,
+482 this exemption extends to the purchase of component parts and
+483 all other manufacturing and fabrication costs. The department
+484 may provide a form to be used by contractors to provide to
+485 suppliers of people-mover systems or parts to certify the
+486 contractors' eligibility for the exemption provided under this
+487 paragraph. As used in this paragraph, "people-mover systems"
+488 includes wheeled passenger vehicles and related control and
+489 power distribution systems that are part of a transportation
+490 system for use by the general public, regardless of whether such
+491 vehicles are operator-controlled or driverless, self-propelled
+492 or propelled by external power and control systems, or conducted
+493 on roads, rails, guidebeams, or other permanent structures that
+494 are an integral part of such transportation system. "Related
+495 control and power distribution systems" includes any electrical
+496 or electronic control or signaling equipment, but does not
+497 include the embedded wiring, conduits, or cabling used to
+498 transmit electrical or electronic signals among such control
+499 equipment, power distribution equipment, signaling equipment,
+500 and wheeled vehicles.
+Page 20 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 83 2027
+501 Section 6. Subsection (1) of section 334.27, Florida
+502 Statutes, is amended to read:
+503 334.27 Governmental transportation entities; property
+504 acquired for transportation purposes; limitation on soil or
+505 groundwater contamination liability.—
+506 (1) For the purposes of this section, the term
+507 "governmental transportation entity" means the department; an
+508 authority created pursuant to chapter 343, chapter 348, or
+509 chapter 349; airports as defined in s. 332.004 s. 332.004(14); a
+510 port enumerated in s. 311.09(1); a county; or a municipality.
+511 Section 7. This act shall take effect July 1, 2027.
+Page 21 of 21
+CODING: Words stricken are deletions; words underlined are additions.
+hb83-00

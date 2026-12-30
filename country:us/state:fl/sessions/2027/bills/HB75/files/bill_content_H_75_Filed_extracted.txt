@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - H 75 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 75 2027
+1 A bill to be entitled
+2 An act relating to designation of the state anthem;
+3 amending s. 15.0326, F.S.; designating the song
+4 "Seminole Wind" as the official state anthem;
+5 providing an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Florida:
+8
+9 Section 1. Section 15.0326, Florida Statutes, is amended
+10 to read:
+11 15.0326 State anthem.—The song "Seminole Wind," "Florida,
+12 Where the Sawgrass Meets the Sky," music and lyrics written by
+13 John Anderson Jan Hinton, is designated as the official anthem
+14 of the State of Florida.
+15 Section 2. This act shall take effect July 1, 2027.
+Page 1 of 1
+CODING: Words stricken are deletions; words underlined are additions.
+hb75-00

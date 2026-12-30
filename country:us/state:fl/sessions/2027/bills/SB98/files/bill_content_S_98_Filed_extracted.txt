@@ -1,0 +1,10 @@
+Title: Senate Bill 98 (2027) - The Florida Senate
+Official Title: 
+Source: versions - S 98 Filed
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Senate Bill 98 (2027) - The Florida Senate Florida Senate - 2027 SB 98 By Senator Sharief 35-00389-27 202798__ Page 1 of 1 CODING : Words stricken are deletions; words underlined are additions. 1 A bill to be entitled 2 An act relating to Caribbean-American Heritage Month; 3 creating s. 683.338, F.S.; designating the month of 4 June as “Caribbean-American Heritage Month”; 5 authorizing the Governor and local governments to 6 annually issue a proclamation recognizing the special 7 observance; providing an effective date. 8 9 Be It Enacted by the Legislature of the State of Florida: 10 11 Section 1. Section 683.338, Florida Statutes, is created to 12 read: 13 683.338 Caribbean-American Heritage Month.— 14 (1) The month of June of each year is designated as 15 “Caribbean-American Heritage Month” to recognize the history, 16 achievements, traditions, and significant contributions of 17 Caribbean Americans to the State of Florida and the United 18 States. 19 (2) The Governor and local governments may annually issue a 20 proclamation designating the month of June as “Caribbean- 21 American Heritage Month” and calling upon the residents of this 22 state to observe the occasion. 23 Section 2. This act shall take effect upon becoming a law.

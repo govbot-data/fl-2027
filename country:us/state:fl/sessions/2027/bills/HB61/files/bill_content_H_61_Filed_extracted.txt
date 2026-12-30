@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - H 61 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 61 2027
+1 A bill to be entitled
+2 An act relating to tangible personal property
+3 taxation; amending s. 196.183, F.S.; increasing the
+4 amount of a certain tax exemption; creating s.
+5 218.126, F.S.; requiring the Legislature to
+6 appropriate funds beginning in a specified fiscal year
+7 for a specified purpose; providing requirements for
+8 the distribution of such funds; requiring specified
+9 counties to apply for such distribution; providing
+10 requirements for application; providing a specified
+11 calculation to be used to determine funding;
+12 authorizing reversion of funds in specified
+13 circumstances; defining the term "county levy";
+14 authorizing the Department of Revenue to adopt
+15 emergency rules; providing applicability; providing a
+16 contingent effective date.
+17
+18 Be It Enacted by the Legislature of the State of Florida:
+19
+20 Section 1. Subsection (1) of section 196.183, Florida
+21 Statutes, is amended to read:
+22 196.183 Exemption for tangible personal property.—
+23 (1) Each tangible personal property tax return is eligible
+24 for an exemption from ad valorem taxation of up to $250,000
+25 $25,000 of assessed value. A single return must be filed for
+Page 1 of 5
+CODING: Words stricken are deletions; words underlined are additions.
+hb61-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 61 2027
+26 each site in the county where the owner of tangible personal
+27 property transacts business. Owners of freestanding property
+28 placed at multiple sites, other than sites where the owner
+29 transacts business, must file a single return, including all
+30 such property located in the county. Freestanding property
+31 placed at multiple sites includes vending and amusement
+32 machines, LP/propane tanks, utility and cable company property,
+33 billboards, leased equipment, and similar property that is not
+34 customarily located in the offices, stores, or plants of the
+35 owner, but is placed throughout the county. Railroads, private
+36 carriers, and other companies assessed pursuant to s. 193.085
+37 shall be allowed one $250,000 $25,000 exemption for each county
+38 to which the value of their property is allocated. The $250,000
+39 $25,000 exemption for freestanding property placed at multiple
+40 locations and for centrally assessed property shall be allocated
+41 to each taxing authority based on the proportion of just value
+42 of such property located in the taxing authority; however, the
+43 amount of the exemption allocated to each taxing authority may
+44 not change following the extension of the tax roll pursuant to
+45 s. 193.122.
+46 Section 2. Section 218.126, Florida Statutes, is created
+47 to read:
+48 218.126 Offset for ad valorem revenue loss affecting
+49 fiscally constrained counties.—
+50 (1) Beginning in the 2029-2030 fiscal year, the
+Page 2 of 5
+CODING: Words stricken are deletions; words underlined are additions.
+hb61-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 61 2027
+51 Legislature shall appropriate moneys to offset the reductions in
+52 ad valorem tax revenue for county levies experienced by fiscally
+53 constrained counties, as described in s. 218.67(1), which occur
+54 as a direct result of the implementation of revisions of s.
+55 3(e), Art. VII of the State Constitution approved in the
+56 November 2028 general election. The moneys appropriated for this
+57 purpose shall be distributed in January of each fiscal year
+58 among the fiscally constrained counties based on each county's
+59 proportion of the total reduction in ad valorem tax revenue
+60 resulting from the implementation of the revisions.
+61 (2) On or before November 15 of each year, each fiscally
+62 constrained county shall apply to the Department of Revenue to
+63 participate in the distribution of the appropriation and provide
+64 documentation supporting the county's estimated reduction in ad
+65 valorem tax revenue in the form and manner prescribed by the
+66 Department of Revenue. The documentation must include an
+67 estimate of the reduction in taxable value directly attributable
+68 to revisions of s. 3(e), Art. VII of the State Constitution
+69 approved in the November 2028 general election for all county
+70 levies within the county and shall be prepared by the property
+71 appraiser in each fiscally constrained county. The documentation
+72 must also include the taxing jurisdiction for each county levy
+73 and the millage rates applicable in each such jurisdiction for
+74 the current year and the prior year, rolled-back rates
+75 determined as provided in s. 200.065 for each applicable county
+Page 3 of 5
+CODING: Words stricken are deletions; words underlined are additions.
+hb61-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 61 2027
+76 taxing jurisdiction, and maximum millage rates that could have
+77 been levied by majority vote pursuant to s. 200.065(5). For
+78 purposes of this section, each fiscally constrained county's
+79 reduction in ad valorem tax revenue shall be calculated as 95
+80 percent of the estimated reduction in taxable value multiplied
+81 by the lesser of the 2028 applicable millage rate or the
+82 applicable millage rate for each county taxing jurisdiction in
+83 the current year. If a fiscally constrained county fails to
+84 apply for the distribution, its share shall revert to the fund
+85 from which the appropriation was made.
+86 (3) As used in this section, the term "county levy" means
+87 a levy set by the board of county commissioners and includes
+88 dependent county special districts and municipal service taxing
+89 units. The term does not include levies set by school districts,
+90 municipalities, or independent special districts.
+91 Section 3. (1) The Department of Revenue may, and all
+92 conditions are deemed met, to adopt emergency rules pursuant to
+93 s. 120.54(4), Florida Statutes, to administer this act.
+94 (2) Notwithstanding any other provision of law, emergency
+95 rules adopted pursuant to this section are effective for 6
+96 months after adoption and may be renewed during the pendency of
+97 procedures to adopt permanent rules.
+98 Section 4. The amendments made by this act to s. 196.183,
+99 Florida Statutes, first apply to the 2029 tax roll.
+100 Section 5. This act shall take effect on the effective
+Page 4 of 5
+CODING: Words stricken are deletions; words underlined are additions.
+hb61-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 61 2027
+101 date of the amendment to the State Constitution proposed by HJR
+102 59 or a similar joint resolution having substantially the same
+103 specific intent and purpose, if such amendment is approved at
+104 the next general election or at an earlier special election
+105 specifically authorized by law for that purpose.
+Page 5 of 5
+CODING: Words stricken are deletions; words underlined are additions.
+hb61-00

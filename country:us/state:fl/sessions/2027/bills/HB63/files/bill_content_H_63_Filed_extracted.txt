@@ -1,0 +1,34 @@
+Title: 
+Official Title: 
+Source: versions - H 63 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 63 2027
+1 A bill to be entitled
+2 An act relating to transportation facility
+3 designations; providing an honorary designation of a
+4 certain transportation facility in a specified county;
+5 directing the Department of Transportation to erect
+6 suitable markers; providing an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Florida:
+9
+10 Section 1. Reverend Richard P. Dunn II Boulevard
+11 designated; Department of Transportation to erect suitable
+12 markers.—
+13 (1) That portion of N.W. 119th Street between N.W. 7th
+14 Avenue and N.W. 32nd Avenue in Miami-Dade County is designated
+15 as "Reverend Richard P. Dunn II Boulevard."
+16 (2) The Department of Transportation is directed to erect
+17 suitable markers designating Reverend Richard P. Dunn II
+18 Boulevard as described in subsection (1).
+19 Section 2. This act shall take effect July 1, 2027.
+Page 1 of 1
+CODING: Words stricken are deletions; words underlined are additions.
+hb63-00

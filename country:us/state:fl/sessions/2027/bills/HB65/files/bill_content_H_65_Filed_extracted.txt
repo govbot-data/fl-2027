@@ -1,0 +1,899 @@
+Title: 
+Official Title: 
+Source: versions - H 65 Filed
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+1 A bill to be entitled
+2 An act relating to optometry; amending s. 463.002,
+3 F.S.; providing and revising definitions; amending s.
+4 463.003, F.S.; revising membership requirements for
+5 the Board of Optometry; providing construction;
+6 amending s. 463.005, F.S.; revising and providing
+7 rules to be implemented by the board; amending s.
+8 463.0055, F.S.; revising requirements for the
+9 administration and prescription of ocular
+10 pharmaceutical agents; revising provisions relating to
+11 the topical and oral ocular pharmaceutical agent
+12 formularies established by the board; creating s.
+13 463.0056, F.S.; authorizing an optometrist certified
+14 in ophthalmic procedures to perform certain
+15 procedures; providing certification requirements;
+16 requiring the statewide professional association of
+17 physicians and statewide professional association of
+18 licensed optometrists to establish a joint committee
+19 for specified purposes; providing for committee
+20 membership; excluding specified procedures from the
+21 scope of practice of optometry; amending s. 463.006,
+22 F.S.; requiring a person desiring to be licensed as a
+23 certified optometrist to successfully complete and
+24 pass a specified course and examination; requiring the
+25 board to determine the required content, grading
+Page 1 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+26 criteria, and passing score for such examination;
+27 requiring certain optometrists to be licensed as
+28 certified optometrists; amending s. 463.007, F.S.;
+29 revising conditions of licensure to include the
+30 successful completion and passage of a specified
+31 course and examination; amending s. 463.009, F.S.;
+32 authorizing certain personnel to assist in specified
+33 duties; defining the term "indirect supervision";
+34 amending s. 463.0135, F.S.; providing authorized
+35 procedures a certified optometrist may perform in the
+36 standards of practice; defining the term "superficial
+37 foreign bodies"; requiring certain licensed
+38 practitioners to display specified signage at her or
+39 his place of practice under certain circumstances;
+40 amending s. 463.014, F.S.; prohibiting certain
+41 establishments from controlling the manner in which
+42 licensees practice optometry; providing penalties;
+43 removing a provision prohibiting surgery of any kind;
+44 creating s. 463.0185, F.S.; authorizing specified
+45 titles and abbreviations for certified optometrists;
+46 creating s. 463.0187, F.S.; providing requirements for
+47 the demonstration of financial responsibility as a
+48 condition of licensure; providing applicability;
+49 amending ss. 624.27, 641.31, and 1002.394, F.S.;
+50 conforming provisions to changes made by the act;
+Page 2 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+51 providing an effective date.
+52
+53 Be It Enacted by the Legislature of the State of Florida:
+54
+55 Section 1. Section 463.002, Florida Statutes, is amended
+56 to read:
+57 463.002 Definitions.—As used in this chapter, the term:
+58 (1)(10) "Appendages" means the eyelids, the eyebrows, the
+59 conjunctiva, and the lacrimal apparatus.
+60 (2)(1) "Board" means the Board of Optometry.
+61 (3)(4) "Certified optometrist" means a licensed
+62 practitioner authorized by the board to administer and prescribe
+63 ocular pharmaceutical agents.
+64 (4)(12) "Clock hours" means the actual time engaged in
+65 approved coursework and clinical training.
+66 (5)(2) "Department" means the Department of Health.
+67 (6)(8) "Direct supervision" means supervision to an extent
+68 that the licensee remains on the premises while all procedures
+69 are being done and gives final approval to any procedures
+70 performed by an employee.
+71 (7)(9) "General supervision" means the responsible
+72 supervision of supportive personnel by a licensee who need not
+73 be present when such procedures are performed, but who assumes
+74 legal liability therefor. Except in cases of emergency, "general
+75 supervision" shall require the easy availability or physical
+Page 3 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+76 presence of the licensee for consultation with and direction of
+77 the supportive personnel.
+78 (8)(3)(a) "Licensed practitioner" means a person who is a
+79 primary health care provider licensed to engage in the practice
+80 of optometry under the authority of this chapter. For persons
+81 licensed under this chapter after July 1, 1993, the term
+82 includes only certified optometrists.
+83 (b) A licensed practitioner who is not a certified
+84 optometrist shall be required to display at her or his place of
+85 practice a sign which states, "I am a Licensed Practitioner, not
+86 a Certified Optometrist, and I am not able to prescribe ocular
+87 pharmaceutical agents."
+88 (c) All practitioners initially licensed after July 1,
+89 1993, must be certified optometrists.
+90 (9)(5) "Ocular pharmaceutical agent" means a
+91 pharmaceutical agent that is administered or prescribed
+92 topically or orally for the diagnosis or treatment of ocular
+93 conditions of the human eye and its appendages without the use
+94 of surgery or other invasive techniques.
+95 (10) "Optometrist certified in ophthalmic procedures"
+96 means a certified optometrist who may perform board-approved
+97 laser and nonlaser ophthalmic procedures and therapies under s.
+98 463.0056.
+99 (11)(7) "Optometry" means the diagnosis, evaluation,
+100 treatment, and management of conditions of the human eye and its
+Page 4 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+101 appendages, including any visual, muscular, neurological, or
+102 anatomical anomalies and chronic systemic conditions relating to
+103 the eye and its appendages; the determination of the refractive
+104 powers of the human eyes; and; the prescribing and employment of
+105 any objective or subjective means or methods, including the
+106 administration of ocular pharmaceutical agents, contact lenses,
+107 spectacle lenses, magnification lenses, orthoptic exercises,
+108 vision therapy, low vision rehabilitation devices,
+109 electromagnetic waves, pulsating light and light frequencies,
+110 ophthalmic procedures and therapies, and neuro-optometric
+111 rehabilitative therapy for the diagnosis, evaluation,
+112 correction, remedy, treatment, management, or relief of any
+113 insufficiency, anomaly, abnormality, or disease condition
+114 relating to the human eye or its appendages. For purposes of
+115 this subsection, the term "refractive" means the use of lenses
+116 and ocular pharmaceutical agents during the course of a
+117 comprehensive medical eye examination to determine a patient's
+118 visual, neurological, and physical requirements to attain
+119 optimal visual and perceptual performance for the purpose of
+120 determining the refractive powers of the human eyes, or any
+121 visual, muscular, neurological, or anatomic anomalies of the
+122 human eyes and their appendages; and the prescribing and
+123 employment of lenses, prisms, frames, mountings, contact lenses,
+124 orthoptic exercises, light frequencies, and any other means or
+125 methods, including ocular pharmaceutical agents, for the
+Page 5 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+126 correction, remedy, or relief of any insufficiencies or abnormal
+127 conditions of the human eyes and their appendages.
+128 (12)(6) "Surgery" means a procedure using an instrument,
+129 including a laser, scalpel, or needle, in which human tissue is
+130 cut, burned, scraped except as provided in s. 463.0135(12) s.
+131 463.014(4), or vaporized, by incision, injection, ultrasound,
+132 laser, infusion, cryotherapy, or radiation. The term includes a
+133 procedure using an instrument which requires the closure of
+134 human tissue by suture, clamp, or other such device. The term
+135 does not include an ophthalmic procedure that does not burn,
+136 cut, or incise the globe or require the closure of human tissue.
+137 (13)(11) "Transcript-quality" means a live and in-person
+138 course which is in conjunction with or sponsored by a school or
+139 college of optometry or equivalent educational entity, which
+140 course is approved by the board and requires a test and passing
+141 grade.
+142 Section 2. Subsections (2) and (4) of section 463.003,
+143 Florida Statutes, are amended to read:
+144 463.003 Board of Optometry.—
+145 (2) Five members of the board must be certified
+146 optometrists or optometrists certified in ophthalmic procedures
+147 licensed practitioners actively practicing in this state. The
+148 remaining two members must be citizens of the state who are not,
+149 and have never been, licensed practitioners and who are in no
+150 way connected with the practice of optometry or with any vision-
+Page 6 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+151 oriented profession or business. At least one member of the
+152 board must be 60 years of age or older.
+153 (4) All applicable provisions of chapter 456 relating to
+154 activities of regulatory boards that do not conflict with this
+155 chapter shall apply.
+156 Section 3. Subsection (1) of section 463.005, Florida
+157 Statutes, is amended to read:
+158 463.005 Authority of the board.—
+159 (1) The Board of Optometry shall has authority to adopt
+160 rules pursuant to ss. 120.536(1) and 120.54 to implement the
+161 provisions of this chapter conferring duties upon it. Such rules
+162 must shall include, but not be limited to, rules relating to all
+163 of the following:
+164 (a) Standards of practice, including, but not limited to,
+165 those provided for in s. 463.0135.
+166 (b) Minimum equipment that a certified optometrist, an
+167 optometrist certified in ophthalmic procedures, or which a
+168 licensed practitioner must shall at all times possess to
+169 lawfully engage in the practice of optometry.
+170 (c) Minimum procedures that which shall constitute a
+171 visual examination.
+172 (d) Procedures for the safekeeping and transfer of
+173 prescription files or case records upon the discontinuance of
+174 practice.
+175 (e) Supervision of supportive personnel.
+Page 7 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+176 (f) Courses and procedures for continuing education.
+177 (g) Practices and procedures related to the administration
+178 and prescription of ocular pharmaceutical agents.
+179 (h) Laser and nonlaser ophthalmic procedures and therapies
+180 an optometrist certified in ophthalmic procedures may perform,
+181 including, but not limited to, the standards of practice for
+182 such ophthalmic procedures and therapies.
+183 (i) The scope of practice of optometry, including
+184 ophthalmic procedures, as described in this chapter.
+185 (j) Required content, grading criteria, and passing scores
+186 for licensure examinations under s. 463.006.
+187 (k) The accredited schools or colleges of optometry that
+188 are approved by the board for the purpose of licensure under s.
+189 463.006.
+190 (l) Terms and titles permitted for use in advertisements
+191 by persons licensed under this section and providers registered
+192 under s. 456.47(4).
+193 (m) Standards for the use of telehealth by providers
+194 licensed under this section and providers registered under s.
+195 456.47(4).
+196 (n) Requirements to obtain and maintain an out-of-state
+197 telehealth provider registration as provided under s. 456.47(4),
+198 including, but not limited to, application requirements,
+199 continuing education requirements, scope of practice, standards
+200 of practice, and renewal process for registration.
+Page 8 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+201 Notwithstanding s. 456.47(4), the board may not approve any
+202 applicant for out-of-state telehealth registration who does not
+203 hold a license issued by another state, the District of
+204 Columbia, or a territory of the United States that is
+205 substantially similar to a license held by a certified
+206 optometrist under this chapter. Notwithstanding s. 456.47(4), an
+207 out-of-state telehealth provider registration as provided under
+208 s. 456.47(4) is not valid for more than 2 years.
+209 Section 4. Section 463.0055, Florida Statutes, is amended
+210 to read:
+211 463.0055 Administration and prescription of ocular
+212 pharmaceutical agents.—
+213 (1)(a) Certified optometrists may administer and prescribe
+214 ocular pharmaceutical agents as provided in this section for the
+215 diagnosis and treatment of ocular conditions of the human eye
+216 and its appendages without the use of surgery or other invasive
+217 techniques. However, a licensed practitioner who is not
+218 certified may use topically applied anesthetics solely for the
+219 purpose of glaucoma examinations, but is otherwise prohibited
+220 from administering or prescribing ocular pharmaceutical agents.
+221 (b) Before a certified optometrist may administer or
+222 prescribe oral ocular pharmaceutical agents, the certified
+223 optometrist must provide proof to the department of successful
+224 completion of a course and subsequent examination, approved by
+225 the board, on general and ocular pharmaceutical agents and the
+Page 9 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+226 side effects of those agents. The course shall consist of 20
+227 contact hours, all of which may be web-based. The first course
+228 and examination shall be presented by October 1, 2013, and shall
+229 be administered at least annually thereafter. The course and
+230 examination shall be developed and offered jointly by a
+231 statewide professional association of physicians in this state
+232 accredited to provide educational activities designated for the
+233 American Medical Association Physician's Recognition Award (AMA
+234 PRA) Category 1 credit and a statewide professional association
+235 of licensed practitioners which provides board-approved
+236 continuing education on an annual basis. The board shall review
+237 and approve the content of the initial course and examination if
+238 the board determines that the course and examination adequately
+239 and reliably satisfy the criteria set forth in this section. The
+240 board shall thereafter annually review and approve the course
+241 and examination if the board determines that the content
+242 continues to adequately and reliably satisfy the criteria set
+243 forth in this section. Successful completion of the board-
+244 approved course and examination may be used by a certified
+245 optometrist to satisfy 20 hours of the continuing education
+246 requirements in s. 463.007(3), only for the biennial period in
+247 which the board-approved course and examination are taken. If a
+248 certified optometrist does not complete a board-approved course
+249 and examination under this section, the certified optometrist is
+250 only authorized to administer and prescribe topical ocular
+Page 10 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+251 pharmaceutical agents. Beginning July 1, 2027, any person who
+252 submits an application for licensure under this chapter must
+253 successfully complete the course and examination as a
+254 requirement for licensure.
+255 (2)(a) The board shall establish a negative formulary of
+256 topical ocular pharmaceutical agents that may not be prescribed
+257 or and administered by a certified optometrist. The formulary
+258 shall consist of those topical ocular pharmaceutical agents that
+259 are appropriate to treat or diagnose ocular diseases and
+260 disorders and that the certified optometrist is qualified to use
+261 in the practice of optometry. The board shall establish, add to,
+262 delete from, or modify the topical formulary by rule.
+263 Notwithstanding any provision of chapter 120 to the contrary,
+264 the topical formulary rule becomes effective 60 days from the
+265 date it is filed with the Secretary of State.
+266 (b) The formulary may be added to, deleted from, or
+267 modified according to the procedure described in paragraph (a).
+268 Any person who requests an addition, deletion, or modification
+269 of an authorized topical ocular pharmaceutical agent shall have
+270 the burden of proof to show cause why such addition, deletion,
+271 or modification should be made.
+272 (c) The State Surgeon General shall have standing to
+273 challenge any rule or proposed rule of the board pursuant to s.
+274 120.56. In addition to challenges for any invalid exercise of
+275 delegated legislative authority, the administrative law judge,
+Page 11 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+276 upon such a challenge by the State Surgeon General, may declare
+277 all or part of a rule or proposed rule invalid if it:
+278 1. Does not protect the public from any significant and
+279 discernible harm or damages;
+280 2. Unreasonably restricts competition or the availability
+281 of professional services in the state or in a significant part
+282 of the state; or
+283 3. Unnecessarily increases the cost of professional
+284 services without a corresponding or equivalent public benefit.
+285
+286 However, there shall not be created a presumption of the
+287 existence of any of the conditions cited in this subsection in
+288 the event that the rule or proposed rule is challenged.
+289 (b)(d) Upon adoption of the negative formulary required by
+290 this section, and upon each addition, deletion, or modification
+291 to the formulary, the board shall mail a copy of the amended
+292 formulary to each certified optometrist and to each pharmacy
+293 licensed by the state.
+294 (3) In addition to the formulary of topical ocular
+295 pharmaceutical agents established by rule of the board, there is
+296 created a statutory formulary of oral ocular pharmaceutical
+297 agents, which includes the following agents:
+298 (a) The following analgesics or their generic or
+299 therapeutic equivalents, which may not be administered or
+300 prescribed for more than 72 hours without consultation with a
+Page 12 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+301 physician licensed under chapter 458 or chapter 459 who is
+302 skilled in diseases of the eye:
+303 1. Tramadol hydrochloride.
+304 2. Acetaminophen 300 mg with No. 3 codeine phosphate 30
+305 mg.
+306 (b) The following antibiotics or their generic or
+307 therapeutic equivalents:
+308 1. Amoxicillin with or without clavulanic acid.
+309 2. Azithromycin.
+310 3. Erythromycin.
+311 4. Dicloxacillin.
+312 5. Doxycycline/Tetracycline.
+313 6. Keflex.
+314 7. Minocycline.
+315 (c) The following antivirals or their generic or
+316 therapeutic equivalents:
+317 1. Acyclovir.
+318 2. Famciclovir.
+319 3. Valacyclovir.
+320 (d) The following oral anti-glaucoma agents or their
+321 generic or therapeutic equivalents, which may not be
+322 administered or prescribed for more than 72 hours:
+323 1. Acetazolamide.
+324 2. Methazolamide.
+325
+Page 13 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+326 Any oral ocular pharmaceutical agent that is listed in the
+327 statutory formulary set forth in this subsection and that is
+328 subsequently determined by the United States Food and Drug
+329 Administration to be unsafe for administration or prescription
+330 shall be considered to have been deleted from the formulary of
+331 oral ocular pharmaceutical agents. The oral ocular
+332 pharmaceutical agents on the statutory formulary set forth in
+333 this subsection may not otherwise be deleted by the board, the
+334 department, or the State Surgeon General.
+335 (3)(4) A certified optometrist shall be issued a
+336 prescriber number by the board. Any prescription written by a
+337 certified optometrist for an ocular pharmaceutical agent
+338 pursuant to this section shall have the prescriber number
+339 printed thereon. A certified optometrist may not administer or
+340 prescribe either of the following:
+341 (a) A controlled substance listed in Schedule II, Schedule
+342 III, Schedule IV, or Schedule V of s. 893.03, except for an oral
+343 analgesic placed on the formulary pursuant to this section for
+344 the relief of pain due to ocular conditions of the eye and its
+345 appendages; or.
+346 (b) A controlled substance for the treatment of chronic
+347 nonmalignant pain as defined in s. 456.44(1)(f).
+348 Section 5. Section 463.0056, Florida Statutes, is created
+349 to read:
+350 463.0056 Ophthalmic procedures and therapies.—
+Page 14 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+351 (1)(a) An optometrist certified in ophthalmic procedures
+352 may perform laser and nonlaser ophthalmic procedures and
+353 therapies as authorized by the board but may not perform an
+354 ophthalmic procedure or therapy that requires preoperative
+355 medications or drug-induced alteration of consciousness.
+356 However, such optometrist may use medication for minimal
+357 tranquilization of a patient and local or topical anesthesia if
+358 the chances of complications requiring hospitalization of the
+359 patient as a result are remote.
+360 (b)1. To be certified to perform ophthalmic procedures, a
+361 certified optometrist must first provide proof to the department
+362 of successful completion of a course and subsequent examination,
+363 approved by the board, on laser and nonlaser ophthalmic
+364 procedures and therapy. The course and examination shall be
+365 developed and offered jointly by a statewide professional
+366 association of physicians in this state accredited to provide
+367 educational activities designated for the American Medical
+368 Association Physician's Recognition Award Category 1 credit and
+369 a statewide professional association of licensed optometrists
+370 which provides board-approved continuing education annually.
+371 2. The statewide professional association of physicians
+372 and statewide professional association of licensed optometrists
+373 must establish a joint committee consisting of five persons who
+374 will be responsible for the development of the course and
+375 examination. The statewide professional association of
+Page 15 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+376 physicians shall appoint two persons to the committee who must
+377 be board-certified ophthalmologists licensed pursuant to chapter
+378 458 or chapter 459. The statewide professional association of
+379 licensed optometrists shall appoint three persons to the
+380 committee who must be certified optometrists licensed pursuant
+381 to chapter 463.
+382 3. The board shall review and approve the content of the
+383 initial course and examination if the board determines that the
+384 course and examination adequately and reliably satisfy the
+385 criteria provided in this section. The board shall thereafter
+386 annually review and approve the examination if the board
+387 determines that the content continues to adequately and reliably
+388 satisfy the criteria provided in this section. Successful
+389 completion of the board-approved course and examination may be
+390 used by a certified optometrist to satisfy the continuing
+391 education requirements in s. 463.007(3) only for the biennial
+392 period in which the board-approved course and examination are
+393 taken. If a certified optometrist does not complete a board-
+394 approved course and examination under this section, the
+395 certified optometrist may not perform ophthalmic procedures
+396 described in paragraph (a).
+397 (2) The following ophthalmic procedures are excluded from
+398 the scope of practice of optometry, except for the preoperative
+399 and postoperative care of these procedures:
+400 (a) Laser vision correction, penetrating keratoplasty, and
+Page 16 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+401 corneal or lamellar keratoplasty.
+402 (b) Laser of the vitreous chamber or retina of the eye to
+403 treat any vitreomacular or retinal disease.
+404 (c) Surgery of the eyelid for suspected eyelid
+405 malignancies or for incisional cosmetic or mechanical repair of
+406 blepharochalasis, ptosis, or tarsorrhaphy.
+407 (d) Surgery of the boney orbit, including, but not limited
+408 to, orbital implants or removal of the human eye.
+409 (e) Incisional or excisional surgery of the lacrimal
+410 system other than lacrimal probing or related procedures.
+411 (f) Surgery requiring full thickness incision or excision
+412 of the cornea or sclera other than paracentesis in an emergency
+413 situation requiring immediate reduction of elevated pressure
+414 inside the eye.
+415 (g) Surgery requiring incision or excision by scalpel of
+416 the iris and ciliary body, including, but not limited to, iris
+417 diathermy or cryotherapy.
+418 (h) Surgery requiring incision or excision of the vitreous
+419 or retina.
+420 (i) Surgery requiring incision or excision of the
+421 crystalline lens or an intraocular prosthetic implant.
+422 (j) Surgery involving incision or excision of the
+423 extraocular muscles.
+424 (k) Surgery requiring full thickness conjunctivoplasty
+425 with graft or flap.
+Page 17 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+426 (l) Pterygium surgery.
+427 (m) Any other procedure or therapy as determined by the
+428 board.
+429 Section 6. Section 463.006, Florida Statutes, is amended
+430 to read:
+431 463.006 Licensure and certification by examination.—
+432 (1) Any person desiring to be a certified optometrist
+433 licensed practitioner under this chapter must apply to the
+434 department, submit to background screening in accordance with s.
+435 456.0135, and submit proof to the department that she or he
+436 meets all of the following criteria:
+437 (a) Has completed the application forms as required by the
+438 board, remitted an application fee for certification not to
+439 exceed $250, remitted an examination fee for certification not
+440 to exceed $250, and remitted an examination fee for licensure
+441 not to exceed $325, all as set by the board.
+442 (b) Is at least 18 years of age.
+443 (c) Has graduated from an accredited school or college of
+444 optometry approved by rule of the board.
+445 (d) Is of good moral character.
+446 (e) Has successfully completed at least 110 hours of
+447 transcript-quality coursework and clinical training in general
+448 and ocular pharmacology as determined by the board, at an
+449 institution that:
+450 1. Has facilities for both didactic and clinical
+Page 18 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+451 instructions in pharmacology; and
+452 2. Is accredited by a regional or professional accrediting
+453 organization that is recognized and approved by the Commission
+454 on Recognition of Postsecondary Accreditation or the United
+455 States Department of Education.
+456 (f) Has completed at least 1 year of supervised experience
+457 in differential diagnosis of eye disease or disorders as part of
+458 the optometric training or in a clinical setting as part of the
+459 optometric experience.
+460 (g) Has successfully completed and passed a course and
+461 examination as provided in s. 463.0055(1)(b).
+462 (2) The board shall approve a licensure examination
+463 consisting of the appropriate subjects and including applicable
+464 state laws and rules and general and ocular pharmacology with
+465 emphasis on the use and side effects of ocular pharmaceutical
+466 agents. The board may by rule substitute a national examination
+467 as part or all of the examination and, notwithstanding chapter
+468 456, may by rule offer a practical examination in addition to a
+469 written examination. The board shall determine the required
+470 content, grading criteria, and passing score for the licensure
+471 examination.
+472 (3) Each applicant who submits proof satisfactory to the
+473 board that he or she has met the requirements of subsection (1),
+474 who successfully passes the licensure examination within 3 years
+475 before the date of application or after the submission of an
+Page 19 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+476 application, and who otherwise meets the requirements of this
+477 chapter is entitled to be licensed as a certified optometrist
+478 practitioner and to be certified to administer and prescribe
+479 ocular pharmaceutical agents in the diagnosis and treatment of
+480 ocular conditions.
+481 (4) All optometrists initially licensed on or after July
+482 1, 2027, must be licensed as a certified optometrist.
+483 Section 7. Subsection (4) of section 463.007, Florida
+484 Statutes, is renumbered as subsection (5), and a new subsection
+485 (4) is added to that section, to read:
+486 463.007 Renewal of license; continuing education.—
+487 (4) As of July 1, 2027, successful completion of the
+488 course and passage of the examination specified in s.
+489 463.0055(1)(b) is required as a condition of licensure renewal
+490 for any certified optometrist who has not already successfully
+491 completed the course and passed the examination.
+492 Section 8. Section 463.009, Florida Statutes, is amended
+493 to read:
+494 463.009 Supportive personnel.—A No person other than a
+495 licensed practitioner may not engage in the practice of
+496 optometry as defined in s. 463.002 s. 463.002(7). Except as
+497 provided in this section, under no circumstances shall
+498 nonlicensed supportive personnel be delegated diagnosis or
+499 treatment duties; however, such personnel may perform data
+500 gathering, preliminary testing, and prescribed visual therapy,
+Page 20 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+501 and may assist in the selection, preparation, designing,
+502 adapting, fitting, and dispensing of lenses, spectacles,
+503 eyeglasses, contact lenses, and other optical devices under the
+504 indirect supervision of a licensed optometrist. For the purposes
+505 of this section, the term "indirect supervision" means the
+506 availability of the supervising optometrist to the nonlicensed
+507 supportive personnel, including the ability to communicate by
+508 telecommunications or by being within reasonable physical
+509 proximity related duties under the direct supervision of the
+510 licensed practitioner. Nonlicensed personnel, who need not be
+511 employees of the licensed practitioner, may perform ministerial
+512 duties, tasks, and functions assigned to them by and performed
+513 under the general supervision of a licensed practitioner,
+514 including obtaining information from consumers for the purpose
+515 of making appointments for the licensed practitioner. The
+516 licensed practitioner shall be responsible for all delegated
+517 acts performed by persons under her or his direct and general
+518 supervision.
+519 Section 9. Subsection (10) of section 463.0135, Florida
+520 Statutes, is amended, and subsection (12) is added to that
+521 section, to read:
+522 463.0135 Standards of practice.—
+523 (10) A certified optometrist is authorized to perform any
+524 eye examination, including a dilated examination, required or
+525 authorized by chapter 548 or by rules adopted to implement that
+Page 21 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+526 chapter. A certified optometrist may remove superficial foreign
+527 bodies. For the purpose of this subsection, the term
+528 "superficial foreign bodies" means any foreign matter that is
+529 embedded in the conjunctiva or cornea that has not penetrated
+530 the globe. Notwithstanding the definition of surgery in s.
+531 463.002, a certified optometrist may provide any optometric care
+532 within the scope of practice of optometry, including, but not
+533 limited to, removing an eyelash, removing eyelid skin tags,
+534 removing styes, ophthalmic procedures as defined and approved by
+535 the board, probing an uninflamed tear duct in a patient 18 years
+536 of age or older, blocking the puncta, and superficial scraping
+537 for the purpose of removing damaged epithelial tissue or
+538 superficial foreign bodies or taking a culture of the surface of
+539 the cornea or conjunctiva.
+540 (12) A licensed practitioner who is not a certified
+541 optometrist is required to display at her or his place of
+542 practice a sign that states, "I am a licensed practitioner, not
+543 a certified optometrist, and I am not able to prescribe ocular
+544 pharmaceutical agents or perform ophthalmic procedures."
+545 Section 10. Subsections (1), (4), and (5) of section
+546 463.014, Florida Statutes, are amended to read:
+547 463.014 Certain acts prohibited.—
+548 (1)(a) A No corporation, lay body, organization, or
+549 individual other than a licensed practitioner may not shall
+550 engage in the practice of optometry through the means of
+Page 22 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+551 engaging the services, upon a salary, commission, or other means
+552 or inducement, of any person licensed to practice optometry in
+553 this state. Nothing in This section does not shall be deemed to
+554 prohibit the association of a licensed practitioner with a
+555 multidisciplinary group of licensed health care professionals,
+556 the primary objective of which is the diagnosis and treatment of
+557 the human body.
+558 (b) A No licensed practitioner may not shall engage in the
+559 practice of optometry with any corporation, organization, group,
+560 or lay individual. This paragraph does provision shall not
+561 prohibit licensed practitioners from employing, or from forming
+562 partnerships or professional associations with, licensed
+563 practitioners licensed in this state or with other licensed
+564 health care professionals, the primary objective of whom is the
+565 diagnosis and treatment of the human body.
+566 (c) A No rule of the board may not shall forbid the
+567 practice of optometry in or on the premises of a commercial or
+568 mercantile establishment. Notwithstanding this paragraph, a
+569 commercial or mercantile establishment or other such entity may
+570 not have any control over the manner in which a licensee under
+571 this chapter practices optometry. Any violation of this
+572 paragraph will be deemed unlicensed practice of optometry as
+573 specified in s. 463.015(1)(a). Individual owners, officers, or
+574 directors of any commercial or mercantile establishment or other
+575 such entity in violation of this paragraph are deemed to have
+Page 23 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+576 committed the unlicensed practice of optometry.
+577 (d) A No licensed practitioner may not practice under
+578 practice identification names, trade names, or service names,
+579 unless any dissemination of information by the practitioner to
+580 consumers contains the name under which the practitioner is
+581 licensed or that of the professional association in which the
+582 practitioner participates. Any advertisement or other
+583 dissemination of information to consumers may contain factual
+584 information as to the geographic location of licensed
+585 practitioners or of the availability of optometric services.
+586 (e) A No licensed practitioner may not shall adopt and
+587 publish or cause to be published any practice identification
+588 name, trade name, or service name which is, contains, or is
+589 intended to serve as an affirmation of the quality or
+590 competitive value of the optometric services provided at the
+591 identified practice.
+592 (4) Surgery of any kind is expressly prohibited. Certified
+593 optometrists may remove superficial foreign bodies. For the
+594 purposes of this subsection, the term "superficial foreign
+595 bodies" means any foreign matter that is embedded in the
+596 conjunctiva or cornea but that has not penetrated the globe.
+597 Notwithstanding the definition of surgery as provided in s.
+598 463.002(6), a certified optometrist is not prohibited from
+599 providing any optometric care within the practice of optometry
+600 as defined in s. 463.002(7), such as removing an eyelash by
+Page 24 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+601 epilation, probing an uninflamed tear duct in a patient 18 years
+602 of age or older, blocking the puncta by plug, or superficial
+603 scraping for the purpose of removing damaged epithelial tissue
+604 or superficial foreign bodies or taking a culture of the surface
+605 of the cornea or conjunctiva.
+606 (4)(5) A No rule of the board may not shall prohibit a
+607 licensed practitioner from authorizing a board-certified
+608 optician to fill, fit, adapt, or dispense a contact lens
+609 prescription as authorized under chapter 484.
+610 Section 11. Section 463.0185, Florida Statutes, is created
+611 to read:
+612 463.0185 Certified optometrist titles and abbreviations.—
+613 An optometrist licensed under chapter 463 may use the following
+614 titles and abbreviations as applicable to his or her license and
+615 certification, including "optometrist," "licensed optometrist,"
+616 "Doctor of Optometry," "O.D.," "optometric physician," "board-
+617 certified optometrist," "board certified optometric physician,"
+618 "American Board of Optometry (ABO) certified," "Fellow of the
+619 American Academy of Optometry," "Fellow of the College of
+620 Optometrists in Vision Development," "residency-trained,"
+621 "Diplomate of the American Board of Optometry," or other titles
+622 or abbreviations authorized under his or her practice act.
+623 Section 12. Section 463.0187, Florida Statutes, is created
+624 to read:
+625 463.0187 Financial responsibility.—
+Page 25 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+626 (1) As a condition of licensure and maintaining an active
+627 license, and before to the issuance or renewal of an active
+628 license or reactivation of an inactive license for the practice
+629 of optometry, an applicant must demonstrate to the satisfaction
+630 of the board financial responsibility to pay claims and costs
+631 ancillary thereto arising out of the rendering of, or the
+632 failure to render, optometric care or services, by one of the
+633 following methods:
+634 (a) Establishing and maintaining an escrow account
+635 consisting of cash or assets eligible for deposit in accordance
+636 with s. 625.52 in the amounts specified in paragraph (b). The
+637 required escrow amount provided in paragraph (b) may not be used
+638 for litigation costs or attorney fees for the defense of any
+639 malpractice claim;
+640 (b) Obtaining and maintaining professional liability
+641 coverage in an amount not less than $100,000 per claim, with a
+642 minimum annual aggregate of not less than $300,000, from an
+643 authorized insurer as defined in s. 624.09, from an eligible
+644 surplus lines insurer as defined in s. 626.914(2), from a risk
+645 retention group as defined in s. 627.942, or through a plan of
+646 self-insurance as provided in s. 627.357. The required coverage
+647 amount set forth in this paragraph may not be used for
+648 litigation costs or attorney fees for the defense of any
+649 malpractice claim; or
+650 (c) Obtaining and maintaining an unexpired, irrevocable
+Page 26 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+651 letter of credit, established pursuant to chapter 675, in an
+652 amount not less than $100,000 per claim, with a minimum
+653 aggregate availability of credit of not less than $300,000. The
+654 letter of credit must be payable to the optometrist as
+655 beneficiary upon presentment of a final judgment indicating
+656 liability and awarding damages to be paid by the optometrist or
+657 upon presentment of a settlement agreement signed by all parties
+658 to such agreement when such final judgment or settlement is a
+659 result of a claim arising out of the rendering of, or the
+660 failure to render, optometric care and services. The letter of
+661 credit may not be used for litigation costs or attorney fees for
+662 the defense of any malpractice claim. The letter of credit must
+663 be nonassignable and nontransferable and such letter of credit
+664 must be issued by any bank or savings association organized and
+665 existing under the laws of this state or any bank or savings
+666 association organized under the laws of the United States which
+667 has its principal place of business in this state or has a
+668 branch office that is authorized under the laws of this state or
+669 of the United States to receive deposits in this state.
+670 (2) This section applies to persons registered as an out-
+671 of-state telehealth provider under s. 456.47(4).
+672 Section 13. Paragraph (b) of subsection (1) of section
+673 624.27, Florida Statutes, is amended to read:
+674 624.27 Direct health care agreements; exemption from
+675 code.—
+Page 27 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+676 (1) As used in this section, the term:
+677 (b) "Health care provider" means a health care provider
+678 licensed under chapter 458, chapter 459, chapter 460, chapter
+679 461, chapter 463, chapter 464, chapter 466, chapter 490, or
+680 chapter 491, or a health care group practice, who provides
+681 health care services to patients.
+682 Section 14. Subsection (19) of section 641.31, Florida
+683 Statutes, is amended to read:
+684 641.31 Health maintenance contracts.—
+685 (19) Notwithstanding any other provision of law, health
+686 maintenance policies or contracts which provide coverage,
+687 benefits, or services as described in s. 463.002 s. 463.002(7),
+688 shall offer to the subscriber the services of an optometrist
+689 licensed pursuant to chapter 463.
+690 Section 15. Paragraph (b) of subsection (3) of section
+691 1002.394, Florida Statutes, is amended to read:
+692 1002.394 The Family Empowerment Scholarship Program.—
+693 (3) SCHOLARSHIP ELIGIBILITY.—
+694 (b) A parent of a student with a disability may apply for
+695 and receive from the state a scholarship for the purposes
+696 specified in paragraph (4)(b) if the student:
+697 1. Is a resident of this state or the dependent child of
+698 an active duty member of the United States Armed Forces who has
+699 received permanent change of station orders to this state or, at
+700 the time of renewal, whose home of record or state of legal
+Page 28 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
+
+F L O R I D A H O U S E O F R E P R E S E N T A T I V E S
+HB 65 2027
+701 residence is Florida;
+702 2. Is 3 or 4 years of age during the year in which the
+703 student applies for program participation or is eligible to
+704 enroll in kindergarten through grade 12 in a public school in
+705 this state;
+706 3. Has a disability as defined in subsection (2); and
+707 4. Is the subject of an IEP written in accordance with
+708 rules of the State Board of Education or with the applicable
+709 rules of another state or has received a diagnosis of a
+710 disability from a physician who is licensed under chapter 458 or
+711 chapter 459, an optometrist who is licensed under chapter 463, a
+712 psychologist who is licensed under chapter 490, or a physician
+713 who holds an active license issued by another state or territory
+714 of the United States, the District of Columbia, or the
+715 Commonwealth of Puerto Rico.
+716 Section 16. This act shall take effect July 1, 2027.
+Page 29 of 29
+CODING: Words stricken are deletions; words underlined are additions.
+hb65-00
