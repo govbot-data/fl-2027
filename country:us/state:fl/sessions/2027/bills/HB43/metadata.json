@@ -34,6 +34,40 @@
       "_processing": {
         "log_file_created": "2026-12-11T19:19:26Z"
       }
+    },
+    {
+      "description": "Referred to Municipal, County & Federal Administration Subcommittee",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T06:52:01Z"
+      }
+    },
+    {
+      "description": "Referred to State Affairs Committee",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T06:52:01Z"
+      }
+    },
+    {
+      "description": "Now in Municipal, County & Federal Administration Subcommittee",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T06:52:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -93,7 +127,7 @@
     "division_id": "ocd-division/country:us/state:fl"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T19:19:26Z",
+    "logs_latest_update": "2026-12-30T06:52:01Z",
     "text_extraction_latest_update": "2026-12-11T19:20:27.838574Z",
     "text_extraction_from_logs_update": "2026-12-11T19:19:26Z"
   }
