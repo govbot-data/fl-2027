@@ -34,6 +34,18 @@
       "_processing": {
         "log_file_created": "2026-12-30T06:52:01Z"
       }
+    },
+    {
+      "description": "Withdrawn prior to introduction",
+      "date": "2026-12-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "withdrawal"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:06:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -101,7 +113,7 @@
     "division_id": "ocd-division/country:us/state:fl"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-30T06:52:01Z",
+    "logs_latest_update": "2026-12-31T13:06:57Z",
     "text_extraction_latest_update": "2026-12-30T06:53:28.866269Z",
     "text_extraction_from_logs_update": "2026-12-30T06:52:01Z"
   }

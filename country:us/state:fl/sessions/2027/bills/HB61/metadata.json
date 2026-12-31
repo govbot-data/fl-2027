@@ -7,7 +7,7 @@
     "bill"
   ],
   "subject": [
-    "taxation and finance"
+    "public transportation"
   ],
   "abstracts": [
     {
@@ -132,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T06:52:01Z",
     "text_extraction_latest_update": "2026-12-30T06:53:22.163840Z",
-    "text_extraction_from_logs_update": "2026-12-30T06:52:01Z"
+    "text_extraction_from_logs_update": "2026-12-30T06:52:01Z",
+    "content_latest_update": "2026-12-31T13:06:57Z"
   }
 }

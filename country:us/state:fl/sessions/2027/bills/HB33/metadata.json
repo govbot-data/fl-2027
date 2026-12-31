@@ -12,12 +12,12 @@
     "civil rights",
     "county organization and intergovernmental relations",
     "criminal procedure and corrections",
+    "general relief bills and local relief bills (claims bills)",
     "insurance",
     "k-20 education code",
     "limitations",
     "military affairs and related matters",
     "motor vehicles",
-    "natural resources; conservation, reclamation, and use",
     "planning and development",
     "public business",
     "public health",
@@ -29,7 +29,6 @@
     "regulation of professions and occupations",
     "regulation of trade, commerce, investments, and solicitations",
     "social welfare",
-    "taxation and finance",
     "torts"
   ],
   "abstracts": [
@@ -651,6 +650,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T06:52:01Z",
     "text_extraction_latest_update": "2026-12-30T06:53:02.595561Z",
-    "text_extraction_from_logs_update": "2026-12-30T06:52:01Z"
+    "text_extraction_from_logs_update": "2026-12-30T06:52:01Z",
+    "content_latest_update": "2026-12-31T13:06:57Z"
   }
 }
